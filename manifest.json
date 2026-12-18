@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.2.0",
+  "version": "1.2.1",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist catalogue maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -17,12 +17,12 @@
     {
       "type": "movie",
       "id": "curtis-watchlist-movies",
-      "name": "Curtis's Watchlist \u2014 Movies"
+      "name": "Curtis's Watchlist"
     },
     {
       "type": "series",
       "id": "curtis-watchlist-series",
-      "name": "Curtis's Watchlist \u2014 Series"
+      "name": "Curtis's Watchlist"
     }
   ],
   "behaviorHints": {
