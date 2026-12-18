@@ -1,34 +1,51 @@
 {
   "metas": [
     {
-      "id": "curtis-1",
+      "id": "tt46665146",
       "type": "movie",
       "name": "Fresh Meat",
       "releaseInfo": "2026",
       "genres": [
-        "Independent horror anthology"
+        "Horror"
       ],
-      "description": "Thirteen horror shorts from emerging filmmakers are framed by a butcher-shop story about a girl watching tales on a screen that must be fed."
+      "description": "Thirteen horror shorts from emerging filmmakers are framed by a butcher-shop story about a girl watching tales on a screen that must be fed.",
+      "poster": "https://live.metahub.space/poster/medium/tt46665146/img",
+      "background": "https://live.metahub.space/background/medium/tt46665146/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
+      "imdbRating": "6.4",
+      "runtime": "116 min"
     },
     {
-      "id": "curtis-2",
+      "id": "tt35675558",
       "type": "movie",
       "name": "The Alice Paradox",
       "releaseInfo": "2026",
       "genres": [
-        "Sci-fi noir / thriller"
+        "Sci-Fi",
+        "Thriller"
       ],
-      "description": "Physicist Alice travels through a wormhole into an alternate past and encounters other versions of herself and her lab partner."
+      "description": "Physicist Alice travels through a wormhole into an alternate past and encounters other versions of herself and her lab partner.",
+      "poster": "https://live.metahub.space/poster/medium/tt35675558/img",
+      "background": "https://live.metahub.space/background/medium/tt35675558/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
+      "imdbRating": "5.9",
+      "runtime": "91 min"
     },
     {
-      "id": "curtis-3",
+      "id": "tt18270542",
       "type": "movie",
       "name": "Ray Gunn",
       "releaseInfo": "2026",
       "genres": [
-        "Animated sci-fi noir mystery"
+        "Animation",
+        "Sci-Fi",
+        "Mystery"
       ],
-      "description": "Brad Bird's retro-futuristic detective story: human private eye Ray Gunn and his alien partner Eye-Ra take a case involving pop star Venus Nova in Metropia."
+      "description": "Brad Bird's retro-futuristic detective story: human private eye Ray Gunn and his alien partner Eye-Ra take a case involving pop star Venus Nova in Metropia.",
+      "poster": "https://images.metahub.space/poster/medium/tt18270542/img",
+      "background": "https://images.metahub.space/background/medium/tt18270542/img",
+      "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
+      "runtime": "120 min"
     }
   ]
 }
