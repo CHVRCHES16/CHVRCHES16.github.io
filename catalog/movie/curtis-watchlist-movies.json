@@ -12,7 +12,7 @@
       "poster": "https://live.metahub.space/poster/medium/tt46665146/img",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.2",
+      "imdbRating": "6.4",
       "runtime": "116 min"
     },
     {
@@ -141,6 +141,22 @@
       "logo": "https://live.metahub.space/logo/medium/tt40047746/img",
       "imdbRating": "8.1",
       "runtime": "112 min"
+    },
+    {
+      "id": "tt34434461",
+      "type": "movie",
+      "name": "Tell Me Softly",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Kamila's life turns upside down when the Di Bianco brothers return after 7 years. Thiago gave her first kiss, Taylor was her protector. Now she's changed, but they still have a way of getting through to her like no one else can.",
+      "poster": "https://images.metahub.space/poster/medium/tt34434461/img",
+      "background": "https://images.metahub.space/background/medium/tt34434461/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34434461/img",
+      "imdbRating": "4.7",
+      "runtime": "119 min"
     }
   ]
 }
