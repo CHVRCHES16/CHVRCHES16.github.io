@@ -12,7 +12,7 @@
       "poster": "https://live.metahub.space/poster/medium/tt46665146/img",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "runtime": "116 min"
     },
     {
@@ -28,7 +28,7 @@
       "poster": "https://live.metahub.space/poster/medium/tt35675558/img",
       "background": "https://live.metahub.space/background/medium/tt35675558/img",
       "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "runtime": "91 min"
     },
     {
@@ -46,6 +46,101 @@
       "background": "https://images.metahub.space/background/medium/tt18270542/img",
       "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
       "runtime": "120 min"
+    },
+    {
+      "id": "tt43378732",
+      "type": "movie",
+      "name": "Pretty",
+      "releaseInfo": "2026",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "After contact with the ghost of a murdered young girl, Pretty becomes obsessed with uncovering what happened, as strange occurrences plague her home and village.",
+      "poster": "https://live.metahub.space/poster/medium/tt43378732/img",
+      "background": "https://live.metahub.space/background/medium/tt43378732/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43378732/img",
+      "imdbRating": "6.4",
+      "runtime": "123 min"
+    },
+    {
+      "id": "tt34204522",
+      "type": "movie",
+      "name": "Witches X",
+      "releaseInfo": "TBA",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Plot kept under wraps.",
+      "poster": "https://live.metahub.space/poster/medium/tt34204522/img",
+      "background": "https://live.metahub.space/background/medium/tt34204522/img",
+      "logo": "https://live.metahub.space/logo/medium/tt34204522/img",
+      "runtime": "120 min"
+    },
+    {
+      "id": "tt38077943",
+      "type": "movie",
+      "name": "Hexed",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "An awkward teen and her Type-A mother learn her peculiarities might be magical powers, transforming their lives and revealing a hidden magical realm.",
+      "poster": "https://images.metahub.space/poster/medium/tt38077943/img",
+      "background": "https://images.metahub.space/background/medium/tt38077943/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38077943/img",
+      "runtime": "103 min"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family"
+      ],
+      "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their chocolate fortune in the hands of children.",
+      "poster": "https://images.metahub.space/poster/medium/tt17055444/img",
+      "background": "https://images.metahub.space/background/medium/tt17055444/img",
+      "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
+      "runtime": "110 min"
+    },
+    {
+      "id": "tt8760666",
+      "type": "movie",
+      "name": "Truly Naked",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "An introverted teen who has only experienced sex through the lens while working for his father's pornography business must step out from behind the camera.",
+      "poster": "https://live.metahub.space/poster/medium/tt8760666/img",
+      "background": "https://live.metahub.space/background/medium/tt8760666/img",
+      "logo": "https://live.metahub.space/logo/medium/tt8760666/img",
+      "imdbRating": "6.2",
+      "runtime": "102 min"
+    },
+    {
+      "id": "tt40047746",
+      "type": "movie",
+      "name": "Namaslay",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A genre-smashing horror satire reimagining masala cinema, eviscerating the appropriation of yoga in the West.",
+      "poster": "https://live.metahub.space/poster/medium/tt40047746/img",
+      "background": "https://live.metahub.space/background/medium/tt40047746/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40047746/img",
+      "imdbRating": "8.1",
+      "runtime": "112 min"
     }
   ]
 }
