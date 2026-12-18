@@ -1,0 +1,12 @@
+{
+  "meta": {
+    "id": "curtis-2",
+    "type": "movie",
+    "name": "The Alice Paradox",
+    "releaseInfo": "2026",
+    "genres": [
+      "Sci-fi noir / thriller"
+    ],
+    "description": "Physicist Alice travels through a wormhole into an alternate past and encounters other versions of herself and her lab partner."
+  }
+}

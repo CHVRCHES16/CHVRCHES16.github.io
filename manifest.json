@@ -1,0 +1,32 @@
+{
+  "id": "ca.curtis.watchlist",
+  "version": "1.0.0",
+  "name": "Curtis's Watchlist",
+  "description": "Personal watchlist catalogue maintained by Fawkes. Catalogue and metadata only; no streams.",
+  "resources": [
+    "catalog",
+    "meta"
+  ],
+  "types": [
+    "movie",
+    "series"
+  ],
+  "idPrefixes": [
+    "curtis-"
+  ],
+  "catalogs": [
+    {
+      "type": "movie",
+      "id": "curtis-watchlist-movies",
+      "name": "Curtis's Watchlist \u2014 Movies"
+    },
+    {
+      "type": "series",
+      "id": "curtis-watchlist-series",
+      "name": "Curtis's Watchlist \u2014 Series"
+    }
+  ],
+  "behaviorHints": {
+    "configurable": false
+  }
+}
