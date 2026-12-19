@@ -212,211 +212,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt39390479",
-      "type": "series",
-      "name": "Physical 100: Mexico",
-      "releaseInfo": "2026",
-      "genres": [
-        "Reality-TV",
-        "Game-Show"
-      ],
-      "description": "One hundred contestants from diverse backgrounds and professions face impressive physical challenges to determine who will be crowned Mexico's ultimate athlete.",
-      "background": "https://image.tmdb.org/t/p/original/u1D8LJejEZA0HqoPYKg9MAgHfYc.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/iZWMGFIIYkNVwMQYrOKfeIn6yBM.png",
-      "imdbRating": "7.3",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39390479.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33023009",
-      "type": "series",
-      "name": "The Trial",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Follows a teenager and her father in their struggle for justice after she is sexually assaulted by the scion of a successful businessman. Not only will the father and daughter have to navigate a failed judicial system, but they must also contend with a wealthy adversary bent on using all his power to protect his son.",
-      "background": "https://image.tmdb.org/t/p/original/bLcF9mcinphgFlXEfk7RkCSfqCv.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt33023009/img",
-      "imdbRating": "7.1",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33023009.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38218082",
-      "type": "series",
-      "name": "Crew Girl",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama",
-        "Romance",
-        "Sport"
-      ],
-      "description": "After a family scandal, teen rower Teagan Tao moves to a small town and joins an elite prep school's all-boys crew, sparking rivalry and attraction.",
-      "background": "https://image.tmdb.org/t/p/original/lmtTtOjsIBxwKD7LsAD5eeyhq1g.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/yJIfdh0kwDhuoPQMI5gs5e96ReC.png",
-      "imdbRating": "6.6",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38218082.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36210894",
-      "type": "series",
-      "name": "The Drop: A Snowfall Saga",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Music"
-      ],
-      "description": "Set in \u201890s Los Angeles, the new series follows Snowfall characters Wanda and Leon as they fight to take West Coast rap mainstream while gang wars erupt and record labels move to exploit hip hop culture for their own gain.",
-      "background": "https://image.tmdb.org/t/p/original/ycLQYTgWfBq53fIkws0qIQOp62g.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/gRCpcpGrqCEthWWDDWv8ZvZaZPI.png",
-      "imdbRating": "7.0",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36210894.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44113382",
-      "type": "series",
-      "name": "Death of the Pastor\u2019s Wife",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "What happened to Mica Miller? This documentary series retraces her promising life, toxic marriage and the mysterious circumstances of her death.",
-      "background": "https://image.tmdb.org/t/p/original/gXX5VDz1jh0Adqo8a8QPHJthiEl.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/cy19xBHcZsQntoUZ27v3eSFPEU4.png",
-      "imdbRating": "6.7",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44113382.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38553367",
-      "type": "series",
-      "name": "Blood Sacrifice",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "As endless summer takes its hold over Stockholm, a different kind of darkness sets in. Clean cut, highly regarded lead investigator Thomas Berg has a serial killer on his hands. With the brutal murderer targeting his police colleagues, Thomas makes a desperate gamble, turning to a once well-regarded but now out of favour, misanthropic ex-detective for help. His estranged father, Alfred. If they\u2019re to stand any chance of protecting their fellow police officers, they must put their differences aside and find a way to work together. Only then will they catch one of the worst killers in Sweden\u2019s history.",
-      "background": "https://image.tmdb.org/t/p/original/z6mnJhvFbAgM1UTL87NWjJLhK26.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/kDR1yuINOx7IRdhpThrqLs88pa6.png",
-      "imdbRating": "6.3",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38553367.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38264832",
-      "type": "series",
-      "name": "Alley Cats",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Animation",
-        "Short",
-        "Comedy"
-      ],
-      "description": "Outrageous misadventures run wild as feral cats cause chaos on the streets in this no-holds-barred animated comedy from Ricky Gervais.",
-      "background": "https://image.tmdb.org/t/p/original/auLT0EPtqtt5MwryoC2MoAG595F.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/v8YBxYST6RIJ8H78inXZ4EdH5jt.png",
-      "imdbRating": "6.9",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38264832.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37692332",
-      "type": "series",
-      "name": "President Curtis",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Sci-Fi"
-      ],
-      "description": "Follow the Commander-in-Chief and his eccentric staff as they tackle the kind of crises that Rick Sanchez could never be bothered with - from interdimensional diplomacy to paranormal investigations and unexplained phenomena.",
-      "background": "https://image.tmdb.org/t/p/original/yoTP91XZZjSvE2gZgGvwNxVW96w.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/jOuXuVCAhDmYTU1VNBEs4zWbiK5.png",
-      "imdbRating": "7.1",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37692332.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41515375",
-      "type": "series",
-      "name": "Soy Luna: Let's Roll Again",
-      "releaseInfo": "2026",
-      "genres": [
-        "Family"
-      ],
-      "description": "After a mysterious accident that kept her away from the rink, Luna returns to her beloved Jam & Roller, the place where she grew up and became a renowned skater. Putting her skates back on will not be easy, especially when the scheme of a hidden villain begins to make her journey even more difficult. Amid new songs and unforgettable classics, adventures, reunions with friends, and old wounds reopening, Luna must face betrayals, obstacles, and a dilemma of the heart as she finds herself torn between loves from the past. In this new adventure, Luna will fight to leave behind what hurt her and understand that the stories we tell ourselves can change our destiny. And, with the help of her skates, she will do everything possible to feel those \u201cwings on her feet\u201d once again\u2014the feeling she has missed so much.",
-      "background": "https://image.tmdb.org/t/p/original/bATlRn3qaRgx49C6DkPCe8poU02.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/uPyK1Vkh25NG9DUuZo0j4JZixFK.png",
-      "imdbRating": "4.1",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41515375.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27497393",
-      "type": "series",
-      "name": "Stuart Fails to Save the Universe",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Fantasy",
-        "Sci-Fi"
-      ],
-      "description": "Comic book store owner Stuart Bloom is tasked with restoring reality after he breaks a device built by Sheldon and Leonard, accidentally bringing about a multiverse Armageddon. Stuart is aided in this quest by his girlfriend Denise, geologist friend Bert and quantum physicist/all-around pain in the ass Barry Kripke. Along the way, they meet alternate-universe versions of characters we\u2019ve come to know and love from The Big Bang Theory. As the title implies, things don\u2019t go well.",
-      "background": "https://image.tmdb.org/t/p/original/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/bLnszAIKG4YC6KBgS17aczxryDU.png",
-      "imdbRating": "6.9",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27497393.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35495063",
-      "type": "series",
-      "name": "Elite Force",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "After an unprecedented attack on his unit, a high-ranking officer set to leave the field leads a perilous mission that forces him to confront his past.",
-      "background": "https://image.tmdb.org/t/p/original/tMpfa73LmKpeZ3Fix1QmFGIUrKI.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/3t431Q0O1o8Yq81DzBNHaftC4S2.png",
-      "imdbRating": "6.4",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35495063.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39390494",
-      "type": "series",
-      "name": "My Daughter's Father",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Follows Julieta who, during her graduation party suffers a life-threatening health crisis that forces her mother, Maca, to face secrets from the past.",
-      "background": "https://image.tmdb.org/t/p/original/aQFeADnhJimn635owevcpwyaUAG.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/sAPww1sHj3M9cT7ysbIg5Z06y5c.png",
-      "imdbRating": "5.9",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39390494.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt37433759",
       "type": "series",
       "name": "Trinity",
@@ -431,108 +226,6 @@
       "imdbRating": "5.0",
       "runtime": "45 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27550719",
-      "type": "series",
-      "name": "The Hawk",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Sport"
-      ],
-      "description": "On the back nine of his career, golf legend Lonnie \"The Hawk\" Hawkins chases one final major \u2014 and drags everyone he loves into the chaos.",
-      "background": "https://image.tmdb.org/t/p/original/fBVNJL85Q60njpKPD6YaLi6tEsX.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/YnYh23AnbxT2BFiaDxEnwVDQ8U.png",
-      "imdbRating": "6.4",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27550719.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31849235",
-      "type": "series",
-      "name": "The Westies",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "In the early 1980s when the construction of the Jacob Javitz Convention Center on the Westies\u2019 home turf in Hell\u2019s Kitchen promises a financial windfall, the Westies\u2019 legendary brutality and cunning have given them the leverage necessary to share the spoils through a fragile d\u00e9tente. But internal conflict between the brash younger generation and the old-school leadership threatens to set a match to this powder keg, which will sweep the Westies into the FBI\u2019s ever-deepening investigation into the Italian mafia.",
-      "background": "https://image.tmdb.org/t/p/original/tT2MwxaST3Fx1Dg4u9v82sDrIu.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/9SSDfJOl6HS2DLTEyIfxQPspr5j.png",
-      "imdbRating": "7.2",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31849235.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36742917",
-      "type": "series",
-      "name": "I'm Not Afraid",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mini-Series",
-        "Drama",
-        "Suspense"
-      ],
-      "description": "When a 10-year-old boy stumbles upon a terrifying sight, he learns the brutal realities of life, survival and desperation in a town on the edge.",
-      "background": "https://image.tmdb.org/t/p/original/9eHQh4Ji4wWksUSln264LZt3NfL.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/rxOa0DEp8GdxXQYfTr4WEAnIo5u.png",
-      "imdbRating": "6.6",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36742917.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38734636",
-      "type": "series",
-      "name": "Oasis",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mystery",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Oasis is the most luxurious holiday resort in the country \u2014 a paradise reserved for the wealthiest families, featuring private beaches, VIP facilities, and impenetrable security. The perfect place to spend the best summer of your life. But everything falls apart when the police storm the resort to investigate a mysterious disappearance. In such an exclusive place, everyone is a suspect \u2014 and no one can leave until the culprit is found.",
-      "background": "https://image.tmdb.org/t/p/original/n4B2dVVScH4L4Scvy7mTboYcfGQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/yDseWCbxgl5IPFKTuzfANAJeWMF.png",
-      "imdbRating": "5.5",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38734636.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42543947",
-      "type": "series",
-      "name": "The Polygamist",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Social media darling, Joyce, is the picture of marital perfection \u2014 until her cheating husband's conquests ignite a scandalous emotional meltdown.",
-      "background": "https://image.tmdb.org/t/p/original/hGCQ0tsJMpKjfrnCyYY0kMY2kY1.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/4Sk0fU1nUlSsMtZM8ToCIaKDa8O.png",
-      "imdbRating": "6.6",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42543947.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41050785",
-      "type": "series",
-      "name": "Proud",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "The story of Filip, a young and irresponsible gay man who lives with the conviction that the world belongs to him and that this will never change. He is brazen, unpunished, thoughtless, impatient, beautiful, and young. He compensates for his inner lack of self-confidence with arrogance, admiration in others' eyes, and a job as a model. When a family tragedy strikes, his entire world is turned upside down.",
-      "background": "https://image.tmdb.org/t/p/original/xVdm4eAmypUH7gwGYqPARLKSaSb.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt41050785/img",
-      "imdbRating": "7.4",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41050785.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -555,111 +248,6 @@
       "imdbRating": "7.2",
       "runtime": "45 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28230655.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31631015",
-      "type": "series",
-      "name": "The Witness",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "With their 2-year-old as the sole witness to her murder, Rachel Nickell's partner fights to protect him amid a flawed investigation. Based on a true story.",
-      "background": "https://image.tmdb.org/t/p/original/fvcTpx2JFHzPTv5gf6ytlXhZXFQ.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/kRN0mkAF9UK8jqIiBsffVrx8hu1.png",
-      "imdbRating": "6.5",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31631015.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42873612",
-      "type": "series",
-      "name": "Michael Jackson: The Verdict",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "description": "Told by key players who were inside the courtroom, this comprehensive documentary dissects the trial of Michael Jackson and his complex legacy.",
-      "background": "https://image.tmdb.org/t/p/original/jaT8cc5VhOXO1JCbuNt8cgeu3ah.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/3k8ZF8tJNsgNCggyrqImaTxHFsb.png",
-      "imdbRating": "5.0",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42873612.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35768911",
-      "type": "series",
-      "name": "Tip Toe",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Leo and Clive live next door to each other in Manchester. Leo runs a bar, and Clive\u2019s an electrician with two teenage sons. But just as life should be settling down, the world around them is growing more tense.",
-      "background": "https://image.tmdb.org/t/p/original/8oPvHyKO9wjs8ZDyDlq270r3OKu.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/bmZgCIJqF1fh7mZtDg9I9ZeBoOI.png",
-      "imdbRating": "8.1",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35768911.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35052852",
-      "type": "series",
-      "name": "Rafa",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Sport",
-        "Biography"
-      ],
-      "description": "RAFA retraces Nadal's remarkable journey with cinematic scope, combining testimonies from those who know him best\u2014on and off the court\u2014with unseen moments that reveal what lies behind the legend.",
-      "background": "https://image.tmdb.org/t/p/original/gHPr19knxIUckVn2r11Jjb4WvjM.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/ps6rBaXStvJAR1KOQEgzgFxwvvD.png",
-      "imdbRating": "8.5",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35052852.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32140872",
-      "type": "series",
-      "name": "Star City",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama",
-        "Sci-Fi"
-      ],
-      "description": "Step into a thrilling chapter inspired by For All Mankind. Same alt-history universe. Different perspective: the Soviet Union's. Go behind the Iron Curtain with the cosmonauts, engineers, and intelligence officers who risked it all in the race for the Moon.",
-      "background": "https://image.tmdb.org/t/p/original/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/qIjt4TPsnmr6uPakkEjwGNZfmmu.png",
-      "imdbRating": "7.6",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32140872.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38821531",
-      "type": "series",
-      "name": "My 2 Cents",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "When his friend Wild Boar lands himself in hot water with organized crime, Zero and the gang unite to save him while barely coping with their own lives.",
-      "background": "https://image.tmdb.org/t/p/original/paQMPDcFDbuHT5noXwJsmIflHYN.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/5Npjx9Hx9qCJvgbNROEQDOHkVoL.png",
-      "imdbRating": "8.3",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38821531.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -686,39 +274,337 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt14690136",
+      "id": "tt33265765",
       "type": "series",
-      "name": "Mating Season",
+      "name": "Legends",
       "releaseInfo": "2026\u2013",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Romance",
-        "Family"
+        "Crime",
+        "Drama",
+        "Thriller"
       ],
-      "description": "Follows a cast of bears, raccoons, deer, foxes and a host of other horny, lovable forest critters, as they navigate love, sexual relationships and the universal need to hook up and find a partner.",
-      "background": "https://image.tmdb.org/t/p/original/zaDTnGcq3F5LocdmHJLP3Mf0kII.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/wFHYTkN4ihbNrjV67WFzqcLQ0bB.png",
-      "imdbRating": "6.5",
+      "description": "In the early 1990s, Her Majesty\u2019s Customs and Excise was losing its battle with illegal drug smuggling across Britain\u2019s borders. The solution was extraordinary. In a top-secret operation, a small team of Customs employees were sent undercover. Their task - to infiltrate Britain\u2019s most dangerous drug gangs. But these were not trained spies. They were normal men and women, plucked from ordinary lives around the UK, put through a basic training regime and tasked with building new identities in the criminal underworld. These identities were called Legends.",
+      "background": "https://image.tmdb.org/t/p/original/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jgN2pRkzfDr2rVCnzB92KvxB1Mr.png",
+      "imdbRating": "7.8",
       "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14690136.jpg?fallback=true",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33265765.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
-      "id": "tt40588829",
+      "id": "tt31810018",
       "type": "series",
-      "name": "Guardian Of My Life",
+      "name": "Jo Nesbo's Detective Hole",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When a series of ritualistic murders hits Oslo, a gifted detective must navigate a puzzle of patterns, corruption and his own demons to catch the killer.",
+      "background": "https://image.tmdb.org/t/p/original/e9HhOb3o22t89lnpN511GzZE0Fp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4TEU63rtuv1zrvF0fGoSiGkaBuJ.png",
+      "imdbRating": "7.6",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31810018.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385331",
+      "type": "series",
+      "name": "DTF St. Louis",
       "releaseInfo": "2026",
       "genres": [
+        "Comedy",
         "Drama",
-        "Romance"
+        "Mystery",
+        "Thriller"
       ],
-      "description": "Sof\u00eda Peralta-Avitia runs her family\u2019s powerful business empire while trapped in an unhappymarriage to Gonzalo Balmori-Ricci, a serial cheater obsessed with a much younger woman namedGrecia. Her life takes an unexpected turn when Franco Gallardo, a humble man from thecountryside, becomes her bodyguard. What begins as a professional relationship soon blossomsinto a love strong enough to challenge Gonzalo\u2019s ambition, jealousy, and desire for control.Meanwhile, Sof\u00eda\u2019s daughter, B\u00e1rbara \u201cBarbi,\u201d finds love with her new bodyguard, Salvador \u201cChava\u201dReyes, a man haunted by a troubled past. But prejudice, family secrets, and long-standing rivalriesthreaten to tear them apart. Amid deception, passion, and family conflict, Sof\u00eda and Franco will discover that finding happinessmay require risking everything.\u200b",
-      "background": "https://image.tmdb.org/t/p/original/gbOfqkrDx2yd6w5U3tVySnfmygk.jpg",
-      "logo": "https://live.metahub.space/logo/medium/tt40588829/img",
+      "description": "A darkly comedic tale of three middle-aged individuals entangled in a love triangle, leading to one's untimely demise.",
+      "background": "https://image.tmdb.org/t/p/original/7aWCYXHvnc9m71iTDmLF4DW4cr4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
+      "imdbRating": "7.3",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385331.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28093628",
+      "type": "series",
+      "name": "Common Side Effects",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Former high school lab partners Marshall and Frances begin to unravel a conspiracy involving big pharma and the federal government to suppress knowledge of a rare mushroom that may hold the key to curing all the world\u2019s diseases.",
+      "background": "https://image.tmdb.org/t/p/original/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/beYs9qUOtsv2GHzzVKfpsTBYRDt.png",
+      "imdbRating": "8.5",
+      "runtime": "23 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28093628.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26545355",
+      "type": "series",
+      "name": "Creature Commandos",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Follow the exploits of the Creature Commandos, a secret team of incarcerated monsters recruited for missions deemed too dangerous for humans. When all else fails... they're your last, worst option.",
+      "background": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/f3E57tdU78d7qR7yvZebGVGz7l8.png",
+      "imdbRating": "7.8",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545355.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11794812",
+      "type": "series",
+      "name": "Cross",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Alex Cross is a brilliant but flawed homicide detective and full of contradictions. A doting father and family man, Cross is single-minded to the point of obsession when he hunts killers. He is desperate for love, but his wife\u2019s murder has left him too damaged to receive it.",
+      "background": "https://image.tmdb.org/t/p/original/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7bMlHayTFER3SMiOY6rqZOHaA4v.png",
+      "imdbRating": "7.2",
+      "runtime": "57 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11794812.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story. One that exposes her darkest secret.",
+      "background": "https://image.tmdb.org/t/p/original/j7HEQlQoWA2weOR7jS1h5YbsEvM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/su86Rze3NLnt2uvPr2AhKRzrUiL.png",
+      "imdbRating": "7.5",
+      "runtime": "49 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16294384.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "releaseInfo": "2022\u20132026",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "background": "https://image.tmdb.org/t/p/original/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
+      "imdbRating": "7.6",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14379784.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "releaseInfo": "2022\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
+      "background": "https://image.tmdb.org/t/p/original/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
+      "imdbRating": "8.0",
+      "runtime": "49 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9288030.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "releaseInfo": "2021\u2013",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Three strangers who share an obsession with true crime suddenly find themselves wrapped up in one.",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
+      "imdbRating": "8.0",
+      "runtime": "35 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "releaseInfo": "2018\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+      "background": "https://image.tmdb.org/t/p/original/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
+      "imdbRating": "7.1",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7491982.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Strike",
+      "releaseInfo": "2017\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A war veteran turned private detective operates out of a tiny office in London\u2019s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "background": "https://image.tmdb.org/t/p/original/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ponGZSxvCrKKd6EPlMjJbG4rMtM.png",
+      "imdbRating": "7.9",
+      "runtime": "58 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4276618.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2805096",
+      "type": "series",
+      "name": "Chicago P.D.",
+      "releaseInfo": "2014\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond.",
+      "background": "https://image.tmdb.org/t/p/original/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mcwj8Di0nBdaraQrMji6VauMBeZ.png",
       "imdbRating": "8.1",
       "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40588829.jpg?fallback=true",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2805096.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1888075",
+      "type": "series",
+      "name": "Death in Paradise",
+      "releaseInfo": "2011\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
+      "background": "https://image.tmdb.org/t/p/original/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2h4iLrnHx2QXTBAWIenT0C2m9kV.png",
+      "imdbRating": "7.8",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1888075.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1844624",
+      "type": "series",
+      "name": "American Horror Story",
+      "releaseInfo": "2011\u2013",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "An anthology series centering on different characters and locations, including a house with a murderous past, an insane asylum, a witch coven, a freak show, a haunted hotel, a possessed farmhouse, a cult, the apocalypse and a slasher camp.",
+      "background": "https://image.tmdb.org/t/p/original/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tmv5tDVDD61wFQgqHm3zfSEVBCx.svg",
+      "imdbRating": "7.9",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1844624.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "releaseInfo": "2003\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "NCIS (Naval Criminal Investigative Service) is more than just an action drama. With liberal doses of humor, it\u2019s a show that focuses on the sometimes complex and always amusing dynamics of a team forced to work together in high-stress situations. From murder and espionage to terrorism and stolen submarines, these special agents investigate all crimes with Navy or Marine Corps ties.",
+      "background": "https://image.tmdb.org/t/p/original/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
+      "imdbRating": "7.8",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0364845.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0203259",
+      "type": "series",
+      "name": "Law & Order: Special Victims Unit",
+      "releaseInfo": "1999\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Delves into the dark side of the NYC underworld as the detectives investigate and prosecute various sexually oriented crimes, including rape, pedophilia, domestic violence, and the abuses of children, the disabled, and elderly victims of non-sexual crimes who require specialist handling, all while trying to balance the effects of the investigation on their own lives as they try not to let the dark side of these crimes affect them.",
+      "background": "https://image.tmdb.org/t/p/original/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/szjLl0J8n1ZWZC6UVJ4M20QPsgo.png",
+      "imdbRating": "8.1",
+      "runtime": "44 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0203259.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
