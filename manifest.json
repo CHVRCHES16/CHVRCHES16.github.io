@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.5.6",
+  "version": "1.6.0",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -27,42 +27,72 @@
     {
       "type": "movie",
       "id": "curtis-latest-movies",
-      "name": "Latest Movies"
+      "name": "Latest Movies",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "curtis-ai-recommendations-movie",
-      "name": "AI Recommendations"
+      "name": "AI Recommendations",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "series",
       "id": "curtis-latest-series",
-      "name": "Latest Series"
+      "name": "Latest Series",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "series",
       "id": "curtis-ai-recommendations-series",
-      "name": "AI Recommendations"
+      "name": "AI Recommendations",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Romantic Comedies to Fall in Love With"
+      "name": "Romantic Comedies to Fall in Love With",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Supernatural Horror"
+      "name": "Supernatural Horror",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Nightmares Await"
-    },
-    {
-      "type": "movie",
-      "id": "curtis-science-fiction-beyond-imagination",
-      "name": "Science Fiction Beyond Imagination"
+      "name": "Nightmares Await",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "movie",
