@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.5.1",
+  "version": "1.5.2",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -48,11 +48,6 @@
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
       "name": "Romantic Comedies to Fall in Love With"
-    },
-    {
-      "type": "movie",
-      "id": "curtis-mind-games",
-      "name": "Mind Games"
     },
     {
       "type": "movie",
