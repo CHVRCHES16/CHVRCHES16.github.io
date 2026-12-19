@@ -1,0 +1,364 @@
+{
+  "metas": [
+    {
+      "id": "tt36042156",
+      "type": "movie",
+      "name": "The Punisher: One Last Kill",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "As Frank Castle searches for meaning beyond revenge, an unexpected force pulls him back into the fight.",
+      "background": "https://image.tmdb.org/t/p/original/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lReCKrf9vGHcmhiqpsMgDgNzWPr.png",
+      "imdbRating": "7.0",
+      "runtime": "51 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36042156.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "background": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fQEXzveMjVP8n1QkcJVmwp43XvY.png",
+      "imdbRating": "7.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36482679.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 1: Knightfall",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Arkham Asylum has been destroyed, and all its inmates have been unleashed upon Gotham City. As Batman races to round up some of his greatest enemies, he is pushed to his physical and mental limits and into a final confrontation with a new threat: the man called Bane!",
+      "background": "https://image.tmdb.org/t/p/original/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/yH9NHHGZx4H5Zt7dZtCJqbUdViN.png",
+      "imdbRating": "7.8",
+      "runtime": "78 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32333324.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Good Luck, Have Fun, Don't Die",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
+      "background": "https://image.tmdb.org/t/p/original/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ld0RhC79kx3XNXFvqZa8Wi6Tgui.png",
+      "imdbRating": "7.0",
+      "runtime": "134 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1341338.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29567915",
+      "type": "movie",
+      "name": "Nuremberg",
+      "releaseInfo": "2025",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Thriller",
+        "War"
+      ],
+      "description": "In postwar Germany, an American psychiatrist must determine whether Nazi prisoners are fit to go on trial for war crimes, and finds himself in a complex battle of intellect and ethics with Hermann G\u00f6ring, Hitler's right-hand man.",
+      "background": "https://image.tmdb.org/t/p/original/bf5TG9RODkPXmtJSgf8Iymof1wl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/luBcOrF4OM4xZGKpgylTG5I3W7m.png",
+      "imdbRating": "7.3",
+      "runtime": "148 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29567915.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36491653",
+      "type": "movie",
+      "name": "It Was Just an Accident",
+      "releaseInfo": "2025",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "An unassuming mechanic is reminded of his time in an Iranian prison when he encounters a man he suspects to be his sadistic jailhouse captor.",
+      "background": "https://image.tmdb.org/t/p/original/zhoMwQofjgVec5Sin05hWECJtVQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/y92wc0DGq4VgcqjFAE1qqBAR24C.png",
+      "imdbRating": "7.4",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36491653.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29028515",
+      "type": "movie",
+      "name": "Wasteman",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Taylor's hopes for a fresh start post-parole are jeopardised by cellmate Dee's arrival. As Dee takes Taylor under his wing, a vicious attack tests their bond, forcing Taylor to choose between protecting Dee and his own chances at freedom.",
+      "background": "https://image.tmdb.org/t/p/original/qLp9td9ZfOe7G6wHhrepKtIH5Qe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/y7b1I84NvrSogfNOcB46ZXYxEnJ.png",
+      "imdbRating": "7.2",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29028515.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "background": "https://image.tmdb.org/t/p/original/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7XNW7hycEZzknkmhukJiGeBcqgH.png",
+      "imdbRating": "7.0",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32547691",
+      "type": "movie",
+      "name": "Pressure",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller",
+        "War"
+      ],
+      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice\u2014launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
+      "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jLkGGOmxqW4h5TDVXN4ejvme13N.png",
+      "imdbRating": "7.3",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32547691.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6262770",
+      "type": "movie",
+      "name": "Tenzing",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "description": "A determined man embarks on a high-stakes quest\u2014and defies seemingly impossible odds\u2014to fulfill his dream of being the first to reach the summit of Mount Everest.",
+      "background": "https://image.tmdb.org/t/p/original/tKvVgMfM6GS4AGZn2KhP8bX1mJm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oGcjxm8gwgOgRvZ5TAsrCiwdLoS.png",
+      "imdbRating": "7.4",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6262770.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35410859",
+      "type": "movie",
+      "name": "Fjord",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Following the deaths of Mihai's parents, Mihai and Lisbet Gheorghiu leave their life behind in Romania and move with their children to a remote village in Norway, hoping to rebuild their lives near Lisbet's family. There, they grow close to their neighbors, the Halbergs, whose warmth gives them hope for a fresh start. But the fragile peace begins to unravel when the Gheorghiu family\u2019s young daughter, Elia, arrives at school covered in bruises.",
+      "background": "https://image.tmdb.org/t/p/original/rCYzSP07jCA1HuFvrwgaEAPHitT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xop85vQfKsDbQZg6jheC62RpXVO.png",
+      "imdbRating": "7.5",
+      "runtime": "146 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35410859.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21272942",
+      "type": "movie",
+      "name": "I Was a Stranger",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A Syrian doctor and her daughter flee Aleppo, setting off a chain of events that binds five strangers together. A smuggler, a soldier, a poet, and a coast guard captain collide in a crisis that tests their courage, their choices, and their humanity.",
+      "background": "https://image.tmdb.org/t/p/original/yTYbKHC3f32iCNvdfvGblnPvJ6U.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aRGzRVxdQCwB74hrQCEirYitNZm.png",
+      "imdbRating": "8.0",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21272942.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42863533",
+      "type": "movie",
+      "name": "Maternal Instinct",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "When a Texas state trooper pulled over a woman driving erratically on the highway in 2020, she claimed she had just given birth \u2014 but her story didn\u2019t add up.",
+      "background": "https://image.tmdb.org/t/p/original/oGD1dZvojZssnd9Ua6RUalEEHQu.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lWjfJ0nxyVaip9UuX3yZ9uXAJZg.png",
+      "imdbRating": "7.2",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42863533.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31514146",
+      "type": "movie",
+      "name": "I Swear",
+      "releaseInfo": "2025",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "description": "Diagnosed with Tourette Syndrome at 15, John Davidson navigates his way against the odds through troubled teenage years and into adulthood, finding inspiration in the kindness of others to discover his true purpose in life.",
+      "background": "https://image.tmdb.org/t/p/original/4mKczHAW4XPDXGk7V5k7Ui3dgUk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fNGB1ayJR6WsJdvpqdbNIa8p8L0.png",
+      "imdbRating": "8.3",
+      "runtime": "121 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31514146.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31888477",
+      "type": "movie",
+      "name": "Downton Abbey: The Grand Finale",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama"
+      ],
+      "description": "When Mary finds herself at the center of a public scandal and the family faces financial strife, the entire household grapples with the threat of social disgrace. The Crawleys must embrace change as the staff prepares for a new chapter with the next generation leading Downton Abbey into the future.",
+      "background": "https://image.tmdb.org/t/p/original/jvzPTf0nhsqAXodYT6ILKb99IA2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ieHNn0HMzm0sAFsYwFR5WBd5C8X.png",
+      "imdbRating": "7.3",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31888477.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36580119",
+      "type": "movie",
+      "name": "The President's Cake",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "While people across 1990\u2019s Iraq struggle to survive, 9-year-old Lamia has been selected to prepare a cake to celebrate the President\u2019s birthday. In a landscape of fear and scarcity, where basic ingredients are nearly impossible to find, Lamia sets out on a determined journey throughout the big city in search of eggs, flour, and sugar. Accompanied by her grandmother, her loyal friend Saeed, and her pet rooster Hindi, she navigates vendors and police officers along the way.",
+      "background": "https://image.tmdb.org/t/p/original/vRdHKjKOpT1HoAp6JkfvdrnphH4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jcTZJLijO89o6HUZBjbwl0WPGrh.png",
+      "imdbRating": "7.5",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36580119.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33095251",
+      "type": "movie",
+      "name": "Tony",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Biography",
+        "Comedy"
+      ],
+      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
+      "background": "https://image.tmdb.org/t/p/original/uQvz6NdyhoWE6dMurFn0BriLIv9.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2FxtH9oC4p2ZUaO8Q656MSe0YD6.png",
+      "imdbRating": "7.2",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33095251.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "It's a matter of life and death for Alison, Mike, Mia and the Ghosts.",
+      "background": "https://image.tmdb.org/t/p/original/r87Uwf5yvL69fBWsZHGR2OTbD1A.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/n14MEzbFS8L9oNRSk1cq5GZO9Os.png",
+      "imdbRating": "7.5",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40311603.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42373968",
+      "type": "movie",
+      "name": "Gary",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Two friends go on a work trip and encounter unexpected challenges and local personalities as they navigate their assignment. Their efforts to adapt to unfamiliar surroundings highlights moments of humor, small-town culture and the unpredictable nature of work travel. As they troubleshoot problems, their experience leaves a lasting impression and offers new perspectives on their friendship.",
+      "background": "https://image.tmdb.org/t/p/original/dzoqvi7eiPGODZO0CsXRLPfmVAE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1gbYEyWWZ7fyT7x68iSugsl3CqL.png",
+      "imdbRating": "7.5",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42373968.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13609648",
+      "type": "movie",
+      "name": "Sense and Sensibility",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A charming, witty, and deeply relatable story of love and sisterhood.",
+      "background": "https://image.tmdb.org/t/p/original/tIcONOFK9D3F89ETK8DBS1hIwVF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eVS7HIjPjPHeCmTfkQTNQFCqbAg.png",
+      "imdbRating": "7.1",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13609648.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
