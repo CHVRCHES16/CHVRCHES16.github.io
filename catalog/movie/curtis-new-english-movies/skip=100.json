@@ -1,41 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Paper Tiger",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "background": "https://images.metahub.space/background/medium/tt34385689/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "imdbRating": "7.0",
-      "runtime": "115 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42851275",
-      "type": "movie",
-      "name": "Spirit Tasting",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "description": "On New Year's Eve, three former punks toast their late bandmate at a distillery. When a strange sommelier invites them to a top-shelf tasting, the trio discover there's only one catch: every bottle requires a 'wish'. But as each of their desires twist into doom, these old friends discover that every pour at the Red Bat Distillery comes at a deadly price.",
-      "background": "https://live.metahub.space/background/medium/tt42851275/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42851275/img",
-      "imdbRating": "8.0",
-      "runtime": "74 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42851275.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt38258118",
       "type": "movie",
       "name": "Best Pancakes in the County",
@@ -1654,6 +1619,40 @@
       "imdbRating": "7.2",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49487273.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44687176",
+      "type": "movie",
+      "name": "Seduced by an Amish Stranger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "TV Movie"
+      ],
+      "description": "A handsome young man arrives in an Amish community claiming to be homeless. He's taken in and treated with particular kindness by a widowed mother, but she soon discovers he isn't who he claims to be.",
+      "background": "https://live.metahub.space/background/medium/tt44687176/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44687176/img",
+      "imdbRating": "6.4",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44687176.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46070651",
+      "type": "movie",
+      "name": "Mr. & Mrs. Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "description": "Taylor Lewis, a single father and expert in holiday displays, moves to the picturesque town of Pineway with his two children just weeks before Christmas. While the family adjusts to a new home and school, Taylor also faces the realization that his teenage daughter may be growing out of some of their treasured Christmas traditions.  When Taylor becomes involved in reviving Pineway's Christmas Market, he's paired with Sophie Shaw, a practical accountant eager to prove herself as a potential leader. Their different approaches soon complement each other, bringing new life and festive spirit to the town.  As Taylor tries to hold onto the Christmas traditions his family once shared, he discovers that meaningful moments can't simply be recreated. Growing closer to Sophie along the way, he begins to see that embracing change can lead to new traditions, new memories, and perhaps an unexpected new beginning.",
+      "background": "https://live.metahub.space/background/medium/tt46070651/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46070651/img",
+      "imdbRating": "5.8",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46070651.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
