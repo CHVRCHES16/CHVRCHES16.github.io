@@ -1,0 +1,285 @@
+{
+  "metas": [
+    {
+      "id": "tt18270542",
+      "type": "movie",
+      "name": "Ray Gunn",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Family",
+        "Mystery",
+        "Sci-Fi",
+        "Action"
+      ],
+      "description": "In Metropia, a gigantic city in an alternate future as seen from 1939, private eye Raymond Gunn is drawn into a case involving aliens, murder and a multimedia star named Venus Nova.",
+      "background": "https://image.tmdb.org/t/p/original/hhBoWDKmq9u8V2qi0Rtm3XGiydn.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eddnqbuR4wCD8qLwHbtuDIgoCTE.png",
+      "imdbRating": "7.6",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42192423",
+      "type": "movie",
+      "name": "You Can't Leave",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Searching for a missing friend, a group enters a dark forest and discovers an abandoned cabin concealing an ancient evil. As night falls, they must survive the shadows and uncover the truth before it is too late.",
+      "background": "https://image.tmdb.org/t/p/original/funjffI3I0TcGLfekaqkYg8ZlMc.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/chB1LJbGrCpOi4J6vktJz1XfiT.png",
+      "imdbRating": "4.7",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42192423.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt17055444",
+      "type": "movie",
+      "name": "Hershey",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Family",
+        "History",
+        "Romance"
+      ],
+      "description": "Based on the life of Milton Hershey, founder of the iconic Hershey chocolate company. Milton's grit and determination to conquer the world of candy-making propel him from bankruptcy to monumental success, and the love of his life, Kitty, helps him build a legacy sweeter than any candy bar. But when Kitty falls ill, Milton\u2019s wild optimism teeters on the edge of destruction, and she sparks an even bolder dream: to leave their fortune in the hands of America\u2019s children in need.",
+      "background": "https://image.tmdb.org/t/p/original/mFAalGTR6PBJPPNbjVklMJ6OhSB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/AokS5vcC2c02vqbXlYbkaABYKkD.png",
+      "imdbRating": "6.8",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17055444.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36482679",
+      "type": "movie",
+      "name": "The Only Living Pickpocket in New York",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Harry Lehman is an aging pickpocket who plies his trade with ever-diminishing returns in a drastically changed New York. Wallets stuffed with cash have been replaced by easily cancelled credit cards, and Harry struggles to make ends meet as he cares for his disabled wife, Rosie. When he unwittingly purloins and fences a valuable USB stick, Harry finds himself in a race against time to return the loot or face the rage of a vengeful crime family.",
+      "background": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fQEXzveMjVP8n1QkcJVmwp43XvY.png",
+      "imdbRating": "7.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36482679.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
+      "background": "https://image.tmdb.org/t/p/original/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7XNW7hycEZzknkmhukJiGeBcqgH.png",
+      "imdbRating": "7.0",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8760666",
+      "type": "movie",
+      "name": "Truly Naked",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "An introverted teen, who has only ever experienced sex through the lens while working for his father\u2019s pornography business, must step out from behind the camera when a feisty classmate challenges him to embrace a real connection.",
+      "background": "https://image.tmdb.org/t/p/original/mN5HuZwSIueiA62F0LS3wBCFj55.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oHu2grzfUoo2jN0NUKxJrRrgFeU.png",
+      "imdbRating": "6.2",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8760666.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13652154",
+      "type": "movie",
+      "name": "Mouse",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "background": "https://image.tmdb.org/t/p/original/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fvsVxeBwvkysbRZwApie3xPSkHI.png",
+      "imdbRating": "7.9",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13652154.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38807532",
+      "type": "movie",
+      "name": "Batman: Knightfall Part 2: Knightquest",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Batman lies broken at the hands of the villainous mastermind Bane. With Bruce Wayne paralyzed from the waist down and unable to continue as Batman, a new successor must be chosen to defend Gotham City. Jean-Paul Valley, the man also known as Azrael, must take up the mantle of the Batman. But will his more violent methods be enough to stop Bane?",
+      "background": "https://image.tmdb.org/t/p/original/3yyo3GsKNYKoQ0MHYZGjsLTZyur.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tQ0ApEfNVf0tcISC1wGLfT7XNj0.png",
+      "imdbRating": "7.3",
+      "runtime": "76 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38807532.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38973703",
+      "type": "movie",
+      "name": "Proxies",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "A man walks into a police station with a confession, but soon reveals a larger scheme that sets off a twisted game connected to an impossible murder.",
+      "background": "https://image.tmdb.org/t/p/original/o8lwVSOsDpSrnxPi3C10lx1bPj3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hGE4ePHPNUHPJBtBusDB0q1tzyN.png",
+      "imdbRating": "7.5",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38973703.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt27672817",
+      "type": "movie",
+      "name": "In Waves",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Romance",
+        "Biography"
+      ],
+      "description": "Amid the sun-soaked surf culture of Southern California, two lovestruck teens face a tragic twist of fate but find strength in friends and the ocean.",
+      "background": "https://image.tmdb.org/t/p/original/w0NT4cX6nwFeOXnfyTO193phWdR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jm6O4HlSvsGwzsMQNr5ZTj9tV5i.png",
+      "imdbRating": "7.2",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27672817.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39396318",
+      "type": "movie",
+      "name": "Permafrost",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy"
+      ],
+      "description": "When a deadly virus falls into the wrong hands, two hopelessly mismatched cops must partner up to stop an attack during Stockholm's Nobel Prize ceremony.",
+      "background": "https://image.tmdb.org/t/p/original/bVH15dCOu7C0Z6nOWWyUVBIkB6e.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/z8yMHT2K3bbh9TtgTL0te0aMT4L.png",
+      "imdbRating": "5.9",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39396318.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10098420",
+      "type": "movie",
+      "name": "Drummer Boy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Family",
+        "Musical",
+        "Romance",
+        "War"
+      ],
+      "description": "As America\u2019s fight for independence begins, a young drummer boy, an enslaved woman, and a divided family search for freedom. Through battle and loss, music carries hope in a deeply human story of faith and forgiveness.",
+      "background": "https://image.tmdb.org/t/p/original/5KF459N6jOfRV7kV9XV7ZQdCLKK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bx056S0x0dp7qt5HSQFx5Sc0KAc.png",
+      "imdbRating": "7.1",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10098420.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35866986",
+      "type": "movie",
+      "name": "How to Rob a Bank",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A crew of social media-savvy bank robbers broadcasts their daring heists, unaware that their growing viral fame has put them in the crosshairs of a veteran FBI agent and a brilliant software engineer. Despite the unlikely duo closing in, the crime ring pushes past their limits, putting everything on the line for their most ambitious heist yet.",
+      "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2vFxYs7C5FnEFPT5l9EfLUOZ86p.png",
+      "imdbRating": "6.2",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35866986.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Drama",
+        "Family",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "Prue and her classmate Curtis are drawn into a magical forest filled with enchanted creatures, loyal allies, and formidable adversaries as they embark on a desperate quest to rescue Prue's abducted baby brother from a murder of crows led by a mysterious woman named Alexandra.",
+      "background": "https://image.tmdb.org/t/p/original/cf7cL3raEGYTGa3qT8LOas7QWgN.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/g9MoyXHtNgaR1UC2MoztL80iZl3.png",
+      "imdbRating": "8.4",
+      "runtime": "131 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2056785.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39386269",
+      "type": "movie",
+      "name": "Unholy Night",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree. As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
+      "background": "https://image.tmdb.org/t/p/original/n32q6TVuhIBacyCOGwfGULOKG95.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wt7japZY1SOwOwcOldepbfkskxS.png",
+      "imdbRating": "5.1",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39386269.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
