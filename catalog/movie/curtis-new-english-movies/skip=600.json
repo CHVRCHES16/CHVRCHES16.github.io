@@ -1,0 +1,548 @@
+{
+  "metas": [
+    {
+      "id": "tt32022863",
+      "type": "movie",
+      "name": "Jinx",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Three years ago she stole a secret worth killing for. And now that she's back, this thief for hire has his own reasons for revenge. But just how far can he trust her?",
+      "background": "https://live.metahub.space/background/medium/tt32022863/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32022863/img",
+      "imdbRating": "5.2",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32022863.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36809541",
+      "type": "movie",
+      "name": "Playground",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "A lonely teenage girl joins a school for promising killers and trains hard to become an professional assassin as she uncovers the mysteries of her parents' death.",
+      "background": "https://live.metahub.space/background/medium/tt36809541/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36809541/img",
+      "imdbRating": "5.7",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36809541.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34383465",
+      "type": "movie",
+      "name": "Nightborn",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbi...",
+      "background": "https://images.metahub.space/background/medium/tt34383465/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34383465/img",
+      "imdbRating": "5.6",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34383465.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43518493",
+      "type": "movie",
+      "name": "Big Buck Massacre",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A sales team's corporate hunting retreat turns deadly when a monstrous zombie deer forces the dysfunctional coworkers to fight for survival.",
+      "background": "https://live.metahub.space/background/medium/tt43518493/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43518493/img",
+      "imdbRating": "4.9",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43518493.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41201032",
+      "type": "movie",
+      "name": "Bound by Betrayal",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Crime"
+      ],
+      "description": "After stealing from his crime boss and framing his closest friend, Michael awakens chained in a dingy basement with no memory of how he got there. As his past unfolds, one of his betrayals finally catches up with him.",
+      "background": "https://live.metahub.space/background/medium/tt41201032/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41201032/img",
+      "imdbRating": "7.4",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41201032.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32515069",
+      "type": "movie",
+      "name": "A Crime Story",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A group of misfits employed at a rundown motel stumble upon a drug trafficking operation orchestrated by a powerful crime syndicate, thrusting them into a perilous situation.",
+      "background": "https://live.metahub.space/background/medium/tt32515069/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32515069/img",
+      "imdbRating": "4.2",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32515069.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40002751",
+      "type": "movie",
+      "name": "The Odyssey: The Real Story",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "After the fall of Troy, warrior-king Odysseus begins a perilous voyage home, only to be thrown into a decade of wandering across a world ruled by gods and monsters. He outwits cyclopes, resists enchantresses, and descends into the realm of the dead, while his family fights to survive in his absence.",
+      "background": "https://live.metahub.space/background/medium/tt40002751/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40002751/img",
+      "imdbRating": "3.7",
+      "runtime": "76 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40002751.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42246394",
+      "type": "movie",
+      "name": "Prophet of Ecstasy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "THE PROPHET OF ECSTASY explores themes of art, politics and consciousness through the improbable life of Michael Clegg, the former Catholic priest who introduced MDMA to the world - a drug he would later dub \u2018Ecstasy\u2019. The documentary will take viewers on a wild ride, from Clegg\u2019s life as an MDMA drug kingpin, to his present-day transformation as an enlightened yogi. It also examines how the destinies of Michael Clegg, chemist Carina Leveriza, and psychedelics advocate Rick Doblin, are inexorably bound with that of the socio-cultural explosion of MDMA through its epic journey of discovery, criminalization, and re-emergence from the shadows.",
+      "background": "https://live.metahub.space/background/medium/tt42246394/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42246394/img",
+      "imdbRating": "7.4",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42246394.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43587276",
+      "type": "movie",
+      "name": "NXT The Great American Bash 2026",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "The 2026 NXT The Great American Bash, also promoted as NXT The Great American Bash: Orlando, is a professional wrestling livestreaming event produced by WWE. It is the 14th Great American Bash under the WWE banner, the seventh annual produced specifically for its developmental brand NXT, and the 28th Great American Bash event overall.",
+      "background": "https://live.metahub.space/background/medium/tt43587276/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43587276/img",
+      "imdbRating": "7.1",
+      "runtime": "150 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43587276.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41693774",
+      "type": "movie",
+      "name": "TNA Slammiversary 2026",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "The 2026 Slammiversary is an upcoming professional wrestling pay-per-view (PPV) event produced by Total Nonstop Action Wrestling (TNA). It will take place on June 28, 2026, at the Agganis Arena in Boston, Massachusetts. It will be the 22nd event under the Slammiversary chronology, and will celebrate the promotion's 24th anniversary.",
+      "background": "https://live.metahub.space/background/medium/tt41693774/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41693774/img",
+      "imdbRating": "7.8",
+      "runtime": "170 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41693774.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39053701",
+      "type": "movie",
+      "name": "Raptor Attack",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A genetically engineered raptor escapes a secret lab and stalks a family visiting their grandmother's farmhouse, forcing them to fight for survival.",
+      "background": "https://live.metahub.space/background/medium/tt39053701/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39053701/img",
+      "imdbRating": "2.4",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39053701.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42278577",
+      "type": "movie",
+      "name": "A Castle of Our Own",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "description": "When an overworked architect takes an unexpected summer trip, a sandcastle contest and a contractor help her reconnect with her daughter, rediscover joy, and find love she never saw coming.",
+      "background": "https://live.metahub.space/background/medium/tt42278577/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42278577/img",
+      "imdbRating": "6.5",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42278577.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36391311",
+      "type": "movie",
+      "name": "Stan Lee: The Final Chapter",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "An insider look at Stan Lee's tumultuous final years, revealing how mistreatment and conflict threatened his life and legacy.",
+      "background": "https://live.metahub.space/background/medium/tt36391311/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36391311/img",
+      "imdbRating": "7.6",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36391311.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33293600",
+      "type": "movie",
+      "name": "Night of the Vamp-Friars",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A group of friends in a punk rock band discover a hidden cemetery in the woods where they accidentally raise a group of undead Friars.",
+      "background": "https://live.metahub.space/background/medium/tt33293600/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33293600/img",
+      "imdbRating": "6.0",
+      "runtime": "78 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33293600.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39127577",
+      "type": "movie",
+      "name": "Don\u2019t Miss the Bus",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "When a struggling single mother battles with her and her sons every day routine, a breakthrough and a missed bus push her into a dangerous night where luck might not be on her side.",
+      "background": "https://live.metahub.space/background/medium/tt39127577/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39127577/img",
+      "imdbRating": "7.1",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39127577.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41516436",
+      "type": "movie",
+      "name": "Summerween",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A former circus clown escapes a mental institution on the tenth anniversary of his first kills. Now, as unsuspecting high schoolers throw a Summerween party at the clown\u2019s abandoned mansion, a police officer and father to one of the party goers must rescue his daughter before the clown kills again.",
+      "background": "https://live.metahub.space/background/medium/tt41516436/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41516436/img",
+      "imdbRating": "2.7",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41516436.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt19035928",
+      "type": "movie",
+      "name": "Lucky Strike",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "An injured American soldier is trapped behind German lines during the Battle of the Bulge.",
+      "background": "https://images.metahub.space/background/medium/tt19035928/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19035928/img",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt19035928.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38226226",
+      "type": "movie",
+      "name": "CAMP",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "description": "Emily is the cause of two tragedies early in her life; her dad suggests she go to a Camp for troubled youth to ease her guilt. When Emily arrives, she is taken in by the other counsellors; they accept her as she is and wrap her in a veil of peace & forgiveness. Emily stands at the forefront of a new kind of life, but there\u2019s a voice out there in the woods she can\u2019t ignore, telling Emily to go home.",
+      "background": "https://live.metahub.space/background/medium/tt38226226/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38226226/img",
+      "imdbRating": "4.7",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38226226.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35856133",
+      "type": "movie",
+      "name": "De Gaulle: Libert\u00e9",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "description": "1943\u20131944. To free France, General de Gaulle must unite a divided Resistance. He also fights to establish his legitimacy with the Allies.",
+      "background": "https://images.metahub.space/background/medium/tt35856133/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35856133/img",
+      "imdbRating": "8.0",
+      "runtime": "159 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856133.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43619770",
+      "type": "movie",
+      "name": "Rik Mayall: Magnificent B'Stard",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Comedy"
+      ],
+      "description": "From early sketches to standout performances, Mayall's fearless comedy bursts with energy and intent, capturing a pivotal moment in British comedy while delivering pure entertainment.",
+      "background": "https://live.metahub.space/background/medium/tt43619770/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43619770/img",
+      "imdbRating": "7.6",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43619770.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt30494498",
+      "type": "movie",
+      "name": "Death on the Brandywine",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery"
+      ],
+      "description": "U.S. Senator Daniel Riley is found dead at his grand estate. While the police quickly rule his death a suicide, his daughter Jackie refuses to believe it. Suspecting murder, she asks her life partner, forensic psychologist and professor Millie Park, to investigate the case in secret. As Jackie and Millie dig into the family's past, they uncover a web of dark political secrets, bitter sibling rivalries, and dangerous ambitions. Set against the high-stakes backdrop of a tight election, the couple faces growing danger as they get closer to the truth. They must untangle the lies of a powerful family to expose the real killer before it is too late.",
+      "background": "https://live.metahub.space/background/medium/tt30494498/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30494498/img",
+      "imdbRating": "5.1",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30494498.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt24060916",
+      "type": "movie",
+      "name": "ForeFans",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A naive international student struggling to make ends meet decides to try webcam modeling to support herself financially. But within the lurid online world where every body is treated as a commodity, what will the ultimate price be?",
+      "background": "https://live.metahub.space/background/medium/tt24060916/img",
+      "logo": "https://live.metahub.space/logo/medium/tt24060916/img",
+      "imdbRating": "6.8",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24060916.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42576574",
+      "type": "movie",
+      "name": "The Hot Wives 8",
+      "releaseInfo": "2026",
+      "description": "When Charlotte invites her friend Melissa and her new boyfriend over for dinner, she discovers they are part of the \"hot-wifing\" community. Curiosity gets the better of her, and she starts to investigate further. Her curiosity soon turns to obsession however as she tries to persuade her husband Ryan to allow her to become a \"hot-wife\" too.",
+      "background": "https://live.metahub.space/background/medium/tt42576574/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42576574/img",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42576574.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32890033",
+      "type": "movie",
+      "name": "Minions & Monsters",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "Follows the Minions in 1920s Hollywood as they search for frightening creatures for their monster movie, partner with a green creature, and must save the planet after unleashing monsters.",
+      "background": "https://images.metahub.space/background/medium/tt32890033/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32890033/img",
+      "imdbRating": "6.3",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32890033.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43613537",
+      "type": "movie",
+      "name": "The Making of Mother Mary",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "This feature-length documentary offers an intimate, detailed look at the three-year production process behind the feature film \"Mother Mary.\" It provides a fascinating glimpse behind the scenes \u2014 spanning various departments and filming locations \u2014 from the costume department and dance rehearsals to sound mixing and the film\u2019s premiere. Featured in the documentary are director David Lowery, along with stars Michaela Coel, Hunter Schafer, Kaia Gerber, and FKA twigs.",
+      "background": "https://live.metahub.space/background/medium/tt43613537/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43613537/img",
+      "imdbRating": "7.8",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43613537.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41567845",
+      "type": "movie",
+      "name": "Alien Grindhouse Theatre",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Horror"
+      ],
+      "description": "Fear fuels the machine. Secrets keep it alive. In a shadowy world of hidden agendas and cosmic threats, ordinary lives collide with extraordinary horrors. UFO's, Aliens, Men in Black, Government conspiracies and agendas are everyday news now. Get ready to grind some Alien cinema where the abductions are real and the encounters are only of the 5th Kind. The deeper you look, the worse it gets and once you see the truth, there's no turning back. The invasion isn't coming... it's already here.",
+      "background": "https://live.metahub.space/background/medium/tt41567845/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41567845/img",
+      "runtime": "142 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41567845.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41568858",
+      "type": "movie",
+      "name": "Hangar 18 Files: The Lost UFO Encounters",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Strange craft hover without sound, vanish in flashes of light, and reappear miles away in an instant. Eyewitnesses, scientists, and insiders reveal a hidden reality where extraterrestrials monitor Earth and influence human behavior. As governments quietly acknowledge their presence, disturbing evidence suggests humanity is caught in a larger game. From alien abductions to secret exchange programs, insiders claim governments have traded human access for advanced technology. As communication between worlds becomes plausible, chilling testimony suggests humanity may not be in charge of its own destiny, and that Earth is part of a much larger, hidden system of power.",
+      "background": "https://live.metahub.space/background/medium/tt41568858/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41568858/img",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41568858.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42907611",
+      "type": "movie",
+      "name": "The Welcome Table",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Drama"
+      ],
+      "description": "Tells the story of climate refugees across six continents, celebrating the voices and experiences of people living at the forefront of the climate crisis, displaced from their homes by climate disasters.",
+      "background": "https://live.metahub.space/background/medium/tt42907611/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42907611/img",
+      "imdbRating": "5.2",
+      "runtime": "131 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42907611.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32333324",
+      "type": "movie",
+      "name": "Batman: Knightfall - Part 1: Knightfall",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure"
+      ],
+      "description": "When the mysterious behemoth known only as Bane frees Batman's entire rogue's gallery from Arkham Asylum, the Caped Crusader is pushed to his mental and physical breaking point.",
+      "background": "https://images.metahub.space/background/medium/tt32333324/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32333324/img",
+      "imdbRating": "7.8",
+      "runtime": "79 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32333324.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32166005",
+      "type": "movie",
+      "name": "Chapter 51",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "An elusive serial killer known as the Hollywood Killer turns a high-profile film production into a grisly crime scene, murdering three actresses and casting a dark shadow over the troubled project. As fear, speculation, and chaos spread behind the cameras, the production becomes forever linked to a case that shocks Hollywood and remains unresolved. Years later, former FBI agent Thomas Scott reopens the cold case, revisiting the events surrounding the murders and uncovering secrets that refuse to stay buried.",
+      "background": "https://live.metahub.space/background/medium/tt32166005/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32166005/img",
+      "imdbRating": "3.5",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32166005.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42804668",
+      "type": "movie",
+      "name": "Signed, Sealed & Delivered: Inside the Billion-Dollar World of Sports Collectibles",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "What was once considered a childhood hobby has evolved into a billion-dollar global marketplace. Signed, Sealed & Delivered takes audiences inside the high-stakes world of sports collectibles, where rare trading cards, signed jerseys, and historic memorabilia have become status symbols, emotional investments, and financial assets. Through exclusive access, interviews, and behind-the-scenes footage, the documentary explores the personalities and businesses driving the hobby's modern explosion. Featuring appearances and commentary tied to sports and business icons including Lionel Messi, Kevin O'Leary, and Gary Vaynerchuk, the film uncovers the culture, psychology, risks, and financial opportunities behind the booming collectibles industry \u2014 while asking what people are truly chasing when they spend fortunes trying to own a piece of sports history.",
+      "background": "https://live.metahub.space/background/medium/tt42804668/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42804668/img",
+      "imdbRating": "9.6",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42804668.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42363445",
+      "type": "movie",
+      "name": "The Maintenance Man 2 The Bayou Killer",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "The Maintenance Man (Kaamel \"Diezel\" Hasaun) remains on the loose, using Houston's bayous as dumping grounds while staying two steps ahead of the law and targeting new victims without leaving a trace.",
+      "background": "https://live.metahub.space/background/medium/tt42363445/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42363445/img",
+      "imdbRating": "5.7",
+      "runtime": "74 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42363445.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15731728",
+      "type": "movie",
+      "name": "Married Alive",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Single dad Mack & his soon-to-be-married son Tony may not survive their off-road camping trip when their Jeep overturns, trapping Tony underneath. With a storm coming, Mack has to find help to save his son from drowning.",
+      "background": "https://live.metahub.space/background/medium/tt15731728/img",
+      "logo": "https://live.metahub.space/logo/medium/tt15731728/img",
+      "imdbRating": "6.3",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15731728.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
