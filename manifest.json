@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.5.2",
+  "version": "1.5.3",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -63,6 +63,11 @@
       "type": "movie",
       "id": "curtis-science-fiction-beyond-imagination",
       "name": "Science Fiction Beyond Imagination"
+    },
+    {
+      "type": "movie",
+      "id": "curtis-new-english-movies",
+      "name": "New English Movies"
     }
   ],
   "behaviorHints": {
