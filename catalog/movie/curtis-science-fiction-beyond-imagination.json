@@ -370,6 +370,4013 @@
       "runtime": "122 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9873892.jpg?fallback=true",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt2194499",
+      "type": "movie",
+      "name": "About Time",
+      "releaseInfo": "2013",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "The night after another unsatisfactory New Year's party, Tim's father reveals to him that the men in their family have the ability to travel through time. They can't change history, but they can change what happens and has happened in their own lives. Thus begins the start of a lesson in learning to appreciate life itself as it is, as it comes, and most importantly, the people living alongside us.",
+      "background": "https://image.tmdb.org/t/p/original/fUmbOLgASynNe4nSoLCciMyC17t.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mHozi3OlnznzgY6KZhJAT6L2ekq.png",
+      "imdbRating": "7.8",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2194499.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1219289",
+      "type": "movie",
+      "name": "Limitless",
+      "releaseInfo": "2011",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "The life of an unsuccessful writer is transformed by a top-secret 'smart drug' that allows him to use 100% of his brain and become a perfect version of himself. His enhanced abilities soon attract shadowy forces that threaten his new life.",
+      "background": "https://image.tmdb.org/t/p/original/9V6Yq2ZVUmyAPcPyDcCBPnkluKF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3fhwNaVNUMn91BQzV4xB33OglhL.png",
+      "imdbRating": "7.4",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1219289.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1286130",
+      "type": "movie",
+      "name": "Battlestar Galactica: The Plan",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "When the initial Cylon attack against the Twelve Colonies fails to achieve complete extermination of human life as planned, twin Number Ones (Cavils) embedded on Galactica and Caprica must improvise to destroy the human survivors.",
+      "background": "https://image.tmdb.org/t/p/original/snSFUEA5ftPfrXVb0xphitD2VrP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jiraSpv0FRElIouNQxIJN8wY9s8.png",
+      "imdbRating": "7.0",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1286130.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2908446",
+      "type": "movie",
+      "name": "Insurgent",
+      "releaseInfo": "2015",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Beatrice Prior must confront her inner demons and continue her fight against a powerful alliance which threatens to tear her society apart.",
+      "background": "https://image.tmdb.org/t/p/original/8YNNyQiPZlF9qv5EGOUK20mnXVk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9IziQxPU9nQA6Zs1YUIeucWZFeu.png",
+      "imdbRating": "6.2",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2908446.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8752474",
+      "type": "movie",
+      "name": "Justice League vs. the Fatal Five",
+      "releaseInfo": "2019",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "The Justice League faces a powerful new threat \u2014 the Fatal Five! Superman, Batman and Wonder Woman seek answers as the time-traveling trio of Mano, Persuader and Tharok terrorize Metropolis in search of budding Green Lantern, Jessica Cruz. With her unwilling help, they aim to free remaining Fatal Five members Emerald Empress and Validus to carry out their sinister plan. But the Justice League has also discovered an ally from another time in the peculiar Star Boy \u2014 brimming with volatile power, could he be the key to thwarting the Fatal Five? An epic battle against ultimate evil awaits!",
+      "background": "https://image.tmdb.org/t/p/original/LJzyrq1ixZE8o10DbLkuEDYc7M.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8kneRU0ujA0fFgQqcciLB4Ov2dh.png",
+      "imdbRating": "6.5",
+      "runtime": "77 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8752474.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1161418",
+      "type": "movie",
+      "name": "Gentlemen Broncos",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "A teenager attends a fantasy writers' convention where he discovers his idea has been stolen by an established novelist.",
+      "background": "https://image.tmdb.org/t/p/original/ypEJQtPUsqb4oD4Z3qpbDfwekup.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6I1U57b3PDK77Xp1RWmaoyT6NYe.png",
+      "imdbRating": "6.2",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1161418.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1286126",
+      "type": "movie",
+      "name": "A.R.O.G",
+      "releaseInfo": "2008",
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Commander Logar escapes from the planet G.O.R.A. to Earth and finds Arif. Arif gets tricked by the evil Commander Logar into thinking that his intentions have changed but Commander Logar sends Arif 1.000.000 years into the past. After finding himself in the stone age, Arif begins to help the local tribe to defend themselves against a different, much more violent tribe and tries to find a way back to his time.",
+      "background": "https://image.tmdb.org/t/p/original/4KY72eR8E4VveOZ97hO7GyYuXD9.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1286126/img",
+      "imdbRating": "7.4",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1286126.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12474056",
+      "type": "movie",
+      "name": "New Order",
+      "releaseInfo": "2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In the near future, a popular uprising in Mexico City interrupts a wedding held at the home of a wealthy family. After the riots have been quashed, they discover the bride has gone missing and plea with the military to help locate her.",
+      "background": "https://image.tmdb.org/t/p/original/rCQp2lOfGeiUnXxRk3B3FEq59rC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fA1mcQCFPyra4kGFtmzm0hsB4bL.png",
+      "imdbRating": "6.5",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12474056.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12820524",
+      "type": "movie",
+      "name": "Helsreach",
+      "releaseInfo": "2017",
+      "genres": [
+        "Sci-Fi"
+      ],
+      "description": "When the world of Armageddon faces invasion by Orks, Chaplain Grimaldus and a group of Black Templars Space Marines are among those sent to defend it. Charged with the defense of Hive Helsreach in one of many onsets, the task seems forlorn. - A Warhammer 40,000 fan film.",
+      "background": "https://image.tmdb.org/t/p/original/82vPLHC0mo3wBxLAPzKd9dfvWNl.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt12820524/img",
+      "imdbRating": "8.6",
+      "runtime": "150 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12820524.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1990314",
+      "type": "movie",
+      "name": "Robot & Frank",
+      "releaseInfo": "2012",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Curmudgeonly old Frank lives by himself. His routine involves daily visits to his local library, where he has a twinkle in his eye for the librarian. His grown children are concerned about their father\u2019s well-being and buy him a caretaker robot. Initially resistant to the idea, Frank soon appreciates the benefits of robotic support \u2013 like nutritious meals and a clean house \u2013 and eventually begins to treat his robot like a true companion. With his robot\u2019s assistance, Frank\u2019s passion for his old, unlawful profession is reignited, for better or worse.",
+      "background": "https://image.tmdb.org/t/p/original/mV2UZZHYiWPKH0AwtMSil1T7DUH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lnLAutrdjiAnG3voUaoQu4O67UR.png",
+      "imdbRating": "7.0",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1990314.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1536537",
+      "type": "movie",
+      "name": "What Happened to Monday",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Crime",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a world where families are limited to one child due to overpopulation, a set of identical septuplets must avoid being put to a long sleep by the government and dangerous infighting while investigating the disappearance of one of their own.",
+      "background": "https://image.tmdb.org/t/p/original/j7ij93mtHXAF8D3PjRSEaKPHpIE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qAuRqn5uAxiebyCmjL0RGZHz3pI.png",
+      "imdbRating": "6.8",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1536537.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1483013",
+      "type": "movie",
+      "name": "Oblivion",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Jack Harper is one of the last few drone repairmen stationed on Earth. Part of a massive operation to extract vital resources after decades of war with a terrifying threat known as the Scavs, Jack\u2019s mission is nearly complete. His existence is brought crashing down when he rescues a beautiful stranger from a downed spacecraft. Her arrival triggers a chain of events that forces him to question everything he knows and puts the fate of humanity in his hands.",
+      "background": "https://image.tmdb.org/t/p/original/2kVt8oj1cSz4GAP0Hi8SESOiH0T.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dZmN2zjB1ehI6GxHs2DgXeSBeA6.png",
+      "imdbRating": "7.0",
+      "runtime": "124 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1483013.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1798709",
+      "type": "movie",
+      "name": "Her",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "In the not so distant future, Theodore, a lonely writer, purchases a newly developed operating system designed to meet the user's every need. To Theodore's surprise, a romantic relationship develops between him and his operating system. This unconventional love story blends science fiction and romance in a sweet tale that explores the nature of love and the ways that technology isolates and connects us all.",
+      "background": "https://image.tmdb.org/t/p/original/1YnZchmaGc8dchgRPDpR1KGrixA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/euFg9ZE59r6tWTq2vtjENupUdk7.svg",
+      "imdbRating": "7.9",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1798709.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14636186",
+      "type": "movie",
+      "name": "The Venture Bros.: Radiant Is the Blood of the Baboon Heart",
+      "releaseInfo": "2023",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "A nationwide manhunt for Hank Venture leads to untold dangers and unexpected revelations, while The Monarch is literally out for Dr Venture's blood. An imposing evil from the past reemerges to wreak havoc on the Ventures, The Guild, and even the Monarch marriage\u2014it will take friends and foes alike to restore the Ventures' world to order\u2026 or end it once and for all.",
+      "background": "https://image.tmdb.org/t/p/original/AfDHUjLraHBvBSRoM6G30Ng2gSx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/iSyD9VtvV7Cz8loUY4D7T4pX3In.png",
+      "imdbRating": "7.8",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14636186.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9495224",
+      "type": "movie",
+      "name": "Black Mirror: Bandersnatch",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In 1984, a young programmer begins to question reality as he adapts a dark fantasy novel into a video game. A mind-bending tale with multiple endings.",
+      "background": "https://image.tmdb.org/t/p/original/1qSo3zT9XAQYcbZaLBn46mTeTHZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eoqO9Comi045tDovMY8It4RYGv0.png",
+      "imdbRating": "7.1",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9495224.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2396224",
+      "type": "movie",
+      "name": "It's Such a Beautiful Day",
+      "releaseInfo": "2012",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Bill struggles to put together his shattered psyche.",
+      "background": "https://image.tmdb.org/t/p/original/rA9QYI7yTV2F2AvaqBcq1vL3MOr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1ymIXnMynVxC8uy78z3Yxr3dqVb.png",
+      "imdbRating": "8.2",
+      "runtime": "62 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2396224.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1231587",
+      "type": "movie",
+      "name": "Hot Tub Time Machine",
+      "releaseInfo": "2010",
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Four pals are stuck in a rut in adulthood: Adam has just been dumped, Lou is a hopeless party animal, Nick is a henpecked husband, and Jacob does nothing but play video games in his basement. But they get a chance to brighten their future by changing their past after a night of heavy drinking in a ski-resort hot tub results in their waking up in 1986.",
+      "background": "https://image.tmdb.org/t/p/original/wwzuxanisjA7GhZOPYaWlfmlCKY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vtSQd3GtKoncMcoBOK9GwNHjIVX.png",
+      "imdbRating": "6.4",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1231587.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0121766",
+      "type": "movie",
+      "name": "Star Wars: Episode III - Revenge of the Sith",
+      "releaseInfo": "2005",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "When the sinister Sith unveil a thousand-year-old plot to rule the galaxy, the Republic crumbles and from its ashes rises the evil Galactic Empire. Jedi hero Anakin Skywalker must choose a side.",
+      "background": "https://image.tmdb.org/t/p/original/5vDuLrjJXFS9PTF7Q1xzobmYKR9.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uqVHXsqPzsLyq1M4xfsglaZSN7l.png",
+      "imdbRating": "7.7",
+      "runtime": "140 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121766.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1136608",
+      "type": "movie",
+      "name": "District 9",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Thirty years ago, aliens arrive on Earth. Not to conquer or give aid, but to find refuge from their dying planet. Separated from humans in a South African area called District 9, the aliens are managed by Multi-National United, which is unconcerned with the aliens' welfare but will do anything to master their advanced technology. When a company field agent contracts a mysterious virus that begins to alter his DNA, there is only one place he can hide: District 9.",
+      "background": "https://image.tmdb.org/t/p/original/jhM3wgWUrrOkz9r4xwV5cV5RhI4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gneH6YMq0WKVBLBXO8rzf1YBerp.png",
+      "imdbRating": "7.9",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1136608.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0457572",
+      "type": "movie",
+      "name": "Fido",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "Timmy Robinson's best friend in the whole wide world is a six-foot tall rotting zombie named Fido. But when Fido eats the next-door neighbor, Mom and Dad hit the roof, and Timmy has to go to the ends of the earth to keep Fido a part of the family. A boy-and-his-dog movie for grown ups, \"Fido\" will rip your heart out.",
+      "background": "https://image.tmdb.org/t/p/original/bWukUgej8vZTRF9YFi2NWmswZie.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0457572/img",
+      "imdbRating": "6.7",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0457572.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1054486",
+      "type": "movie",
+      "name": "Futurama: Bender's Game",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "When Leela is insulted by a group of space-rednecks (like regular rednecks, but in space), she enters the Planet Express ship in a demolition derby. Leela emerges victorious, but when she brings the damaged ship home, and the Professor sees the fuel gauge, he's enraged by the hit he's going to take at the Dark Matter pump. Now the crew have to find a way to break Mom's stranglehold on starship fuel, even if they have to wade through a Lord of the Rings-inspired fantasy-land to do it!",
+      "background": "https://image.tmdb.org/t/p/original/uZzVtRO2aV9gtFx9WHNZ2nR9z55.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9E6579aSmDr2htNLWxWzlfTW9jo.png",
+      "imdbRating": "7.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1054486.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1307068",
+      "type": "movie",
+      "name": "Seeking a Friend for the End of the World",
+      "releaseInfo": "2012",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "As an asteroid nears Earth, a man finds himself alone after his wife leaves in a panic. He decides to take a road trip to reunite with his high school sweetheart. Accompanying him is a neighbor who inadvertently puts a wrench in his plan.",
+      "background": "https://image.tmdb.org/t/p/original/tEJ3nvnp520AvNPbhCegHMo1EfM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/nUM6CK7NrDlZJbnwQEdpqTmtFwu.png",
+      "imdbRating": "6.7",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1307068.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1270798",
+      "type": "movie",
+      "name": "X-Men: First Class",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "Before Charles Xavier and Erik Lensherr took the names Professor X and Magneto, they were two young men discovering their powers for the first time. Before they were arch-enemies, they were closest of friends, working together with other mutants (some familiar, some new), to stop the greatest threat the world has ever known.",
+      "background": "https://image.tmdb.org/t/p/original/yhp5Pt4GugkCs5mz63qWz5khHXe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/AbyvHmfBLOWjA0vL29hK83KnLFc.png",
+      "imdbRating": "7.7",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1270798.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3395184",
+      "type": "movie",
+      "name": "Spring",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "A young man in a personal tailspin flees the US to Italy, where he sparks up a romance with a woman harboring a dark, primordial secret.",
+      "background": "https://image.tmdb.org/t/p/original/buSmHVJZSIwDrPbvWZN2f9FvPs8.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fBO9eAoibbhFgtPfG6puhtA8t1d.png",
+      "imdbRating": "6.7",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3395184.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0780607",
+      "type": "movie",
+      "name": "The Signal",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A horror film told in three parts, from three perspectives, in which a mysterious transmission that turns people into killers invades every cell phone, radio, and television.",
+      "background": "https://image.tmdb.org/t/p/original/vguQyReCAYJg6EVwokOLPWAZwuH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zIUnpoZQAwTzaJeitfwl1QBoaKP.png",
+      "imdbRating": "6.0",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0780607.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35674521",
+      "type": "movie",
+      "name": "Rose of Nevada",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "When a fishing boat, the Rose of Nevada, lost with all hands 30 years ago, mysteriously reappears in the old harbour of a forgotten Cornish village, for those who remember, it\u2019s surely a sign. The boat must go out to sea again and maybe then the luck of the devastated village will turn. Young father Nick and enigmatic newcomer Liam join captain Murgey, and they head to sea. But when they return, satisfied with their haul, something is amiss \u2013 they\u2019ve slipped back in time, and the villagers greet them as if they are the original crew.",
+      "background": "https://image.tmdb.org/t/p/original/8nchwqjrC1YGT8aNNsHtGz87VTT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lLWsh0TwmQt7NaFz1KA1kCXf6a5.png",
+      "imdbRating": "6.2",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35674521.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1494772",
+      "type": "movie",
+      "name": "Justice League: Crisis on Two Earths",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Action",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "A heroic version of Lex Luthor from an alternate universe appears to recruit the Justice League to help save his Earth from the Crime Syndicate, an evil version of the League. What ensues is the ultimate battle of good versus evil in a war that threatens both planets and, through a devious plan launched by Batman's counterpart Owlman, puts the balance of all existence in peril.",
+      "background": "https://image.tmdb.org/t/p/original/okRY6YHbakM9cQz08EfcaLfzDoX.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gVUx8onydCc3RGvYWyeygPvyd9w.png",
+      "imdbRating": "7.2",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1494772.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3118452",
+      "type": "movie",
+      "name": "Circle",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a massive, mysterious chamber, fifty strangers awaken to find themselves trapped with no memory of how they got there. Organized in an inward-facing circle and unable to move, they quickly learn that every two minutes, one of them must die\u2026executed by a strange device in the center of the room.",
+      "background": "https://image.tmdb.org/t/p/original/1IHkPbGG3eOU5Qiu2dJqiaXZHc1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8BIRqLKEUfuOfOfa3d0ZGtJEEZq.png",
+      "imdbRating": "6.0",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3118452.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4324302",
+      "type": "movie",
+      "name": "Justice League: Gods and Monsters",
+      "releaseInfo": "2015",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "In an alternate universe, very different versions of DC's Trinity fight against the government after they are framed for an embassy bombing.",
+      "background": "https://image.tmdb.org/t/p/original/biu21pZCpfe6dv9rrl23k6m6MXJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tHzzEK2zOzqwKOqUGaRZxQNlwWb.png",
+      "imdbRating": "7.0",
+      "runtime": "76 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4324302.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1976009",
+      "type": "movie",
+      "name": "Victor Frankenstein",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "While searching for animal body parts at a London circus, radical scientist Victor Frankenstein meets gifted surgeon Igor Strausman. Not only does the brilliant doctor offer Strausman his friendship, but also a chance to work with him on groundbreaking research that could change the world forever. When Victor's experiments with life and death go too far, only Igor can bring him back from the brink of madness and save him from his monstrous creation.",
+      "background": "https://image.tmdb.org/t/p/original/byMyHJvhiIMKEYqO4I3UhIPEm7G.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jWmSXNLobjNOUPErXPfinExMiZB.png",
+      "imdbRating": "6.0",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1976009.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0485947",
+      "type": "movie",
+      "name": "Mr. Nobody",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "Nemo Nobody leads an ordinary existence with his wife and 3 children; one day, he wakes up as a mortal centenarian in the year 2092.",
+      "background": "https://image.tmdb.org/t/p/original/y9zcjxEilWr44c4vJbEaLTgE0Uw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/yZgjTXSy7hL9BUcCqwdOofeASNt.png",
+      "imdbRating": "7.7",
+      "runtime": "141 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0485947.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2779318",
+      "type": "movie",
+      "name": "Doctor Who: The Day of the Doctor",
+      "releaseInfo": "2013",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In 2013, something terrible is awakening in London's National Gallery; in 1562, a murderous plot is afoot in Elizabethan England; and somewhere in space an ancient battle reaches its devastating conclusion. All of reality is at stake as the Doctor's own dangerous past comes back to haunt him.",
+      "background": "https://image.tmdb.org/t/p/original/tbF57JNof8j3X14GhZtqafkrziU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/92CfrnPLCn75HVRL66Bhqxp8jO6.png",
+      "imdbRating": "9.3",
+      "runtime": "77 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2779318.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3839880",
+      "type": "movie",
+      "name": "Infinity Chamber",
+      "releaseInfo": "2016",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A man trapped in an automated prison must outsmart a computer in order to escape and try and find his way back to the outside world that may already be wiped out.",
+      "background": "https://image.tmdb.org/t/p/original/iYXLgv5NjRn00nyYahnkdaXCm6M.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/f8P3V9sAOXh7IuYqgUWa9EIqS15.png",
+      "imdbRating": "6.2",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3839880.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1795369",
+      "type": "movie",
+      "name": "National Theatre Live: Frankenstein",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "Childlike in his innocence but grotesque in form, Frankenstein\u2019s bewildered creature is cast out into a hostile universe by his horror-struck maker. Meeting with cruelty wherever he goes, the friendless Creature, increasingly desperate and vengeful, determines to track down his creator and strike a terrifying deal. Urgent concerns of scientific responsibility, parental neglect, cognitive development and the nature of good and evil are embedded within this thrilling and deeply disturbing tale.",
+      "background": "https://image.tmdb.org/t/p/original/1W6zwX287HJU7jVoUQIMpoSnwWi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mjGLvoS5cXWIZI3amB4DXA0f0VY.png",
+      "imdbRating": "8.5",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1795369.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0343818",
+      "type": "movie",
+      "name": "I, Robot",
+      "releaseInfo": "2004",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In 2035, where robots are commonplace and abide by the three laws of robotics, a technophobic cop investigates an apparent suicide. Suspecting that a robot may be responsible for the death, his investigation leads him to believe that humanity may be in danger.",
+      "background": "https://image.tmdb.org/t/p/original/jpFcZH2eyh6gcoxCa637TrGe4bT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xE6kNnCyS7zjPNDWvqJMM8OrEbV.png",
+      "imdbRating": "7.1",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0343818.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0435651",
+      "type": "movie",
+      "name": "The Giver",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a seemingly perfect community, without war, pain, suffering, differences or choice, a young boy is chosen to learn from an elderly man about the true pain and pleasure of the \"real\" world.",
+      "background": "https://image.tmdb.org/t/p/original/1wX0Xgs316QapQXjmqrAY9UixgN.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lvTNaOEz01InBCJ5N7cTcRF7JDr.png",
+      "imdbRating": "6.4",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0435651.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12298506",
+      "type": "movie",
+      "name": "Black Box",
+      "releaseInfo": "2020",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After losing his wife and his memory in a car accident, a single father undergoes an experimental treatment that causes him to question who he really is.",
+      "background": "https://image.tmdb.org/t/p/original/1fOwb62XudDlevVyu1rqUlHUrES.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ehg4RObpTuuQq1fq7T47SUmnboY.png",
+      "imdbRating": "6.2",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12298506.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1384590",
+      "type": "movie",
+      "name": "Green Lantern: First Flight",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "Test pilot Hal Jordan finds himself recruited as the newest member of the intergalactic police force, The Green Lantern Corps.",
+      "background": "https://image.tmdb.org/t/p/original/zYARGakIhHUvPuVJzlbqU40FrnV.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pEQQpZANlPsTe8LvCZj46yeyetx.png",
+      "imdbRating": "7.0",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1384590.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0562994",
+      "type": "movie",
+      "name": "Doctor Who: The Christmas Invasion",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "The newly regenerated 10th Doctor falls to Earth on Christmas Eve bringing the Doctor home to Rose's family. But while his regenerated body lies comatose, Santa-shaped assassins and deadly Christmas trees herald the approach of a terrible danger from the stars. The Sycorax are coming, and without the Doctor, the human race is helpless.",
+      "background": "https://image.tmdb.org/t/p/original/u5YR0ABEcuh92r2nvEEcIzdVjMz.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0562994/img",
+      "imdbRating": "8.0",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0562994.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0438488",
+      "type": "movie",
+      "name": "Terminator Salvation",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "All grown up in post-apocalyptic 2018, John Connor must lead the resistance of humans against the increasingly dominating militaristic robots. But when Marcus Wright appears, his existence confuses the mission as Connor tries to determine whether Wright has come from the future or the past -- and whether he's friend or foe.",
+      "background": "https://image.tmdb.org/t/p/original/uifaXfJxjTMeNttw5u04nHx1G5w.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cYyXsXAR0meLfrT6Iv0M7zGJt75.png",
+      "imdbRating": "6.5",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0438488.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0145487",
+      "type": "movie",
+      "name": "Spider-Man",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "After being bitten by a genetically altered spider at Oscorp, nerdy but endearing high school student Peter Parker is endowed with amazing powers to become the superhero known as Spider-Man.",
+      "background": "https://image.tmdb.org/t/p/original/jHxCeXnSchAuwHnmVatTgqMYdX8.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kNPXwReF35JpWBqGw8HadykznPT.png",
+      "imdbRating": "7.5",
+      "runtime": "121 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0145487.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1092026",
+      "type": "movie",
+      "name": "Paul",
+      "releaseInfo": "2011",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "For the past 60 years, a space-traveling smart-ass named Paul has been locked up in a top-secret military base, advising world leaders about his kind. But when he worries he\u2019s outlived his usefulness and the dissection table is drawing uncomfortably close, Paul escapes on the first RV that passes by his compound in Area 51. Fortunately, it contains the two earthlings who are most likely to rescue and harbor an alien on the run.",
+      "background": "https://image.tmdb.org/t/p/original/kl3rMfydlxyLDsZidSUCEWm8K0M.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ntIpb9ELkY6CHu2V8aXmB1eExxu.png",
+      "imdbRating": "6.9",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1092026.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt18411622",
+      "type": "movie",
+      "name": "In Space with Markiplier",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "When the star-ship Invincible II seemingly becomes trapped in an inescapable time loop, it is up to you, its captain, to save the entire crew and the multiverse.",
+      "background": "https://image.tmdb.org/t/p/original/tkphZEBMQSXceItPL8aZIh1AfOK.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt18411622/img",
+      "imdbRating": "8.9",
+      "runtime": "255 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18411622.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1082868",
+      "type": "movie",
+      "name": "Quarantine",
+      "releaseInfo": "2008",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A television reporter and her cameraman are trapped inside a building quarantined by the CDC after the outbreak of a mysterious virus which turns humans into bloodthirsty killers.",
+      "background": "https://image.tmdb.org/t/p/original/v3yQYRScLl8WIqS1DnPub3hPuiE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/e9fscHg0SLPZH6CcDBFlpmqCEj0.png",
+      "imdbRating": "6.0",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1082868.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0426459",
+      "type": "movie",
+      "name": "Feast",
+      "releaseInfo": "2005",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "When a motley crew of strangers find themselves trapped in an isolated tavern, they must band together in a battle for survival against a family of flesh-hungry creatures.",
+      "background": "https://image.tmdb.org/t/p/original/td9sPSL7plsJuuMEJR3dXd0WRYq.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/o0TU62fNV4q4UezUkPSF69CbyeR.png",
+      "imdbRating": "6.2",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0426459.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2395427",
+      "type": "movie",
+      "name": "Avengers: Age of Ultron",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "When Tony Stark tries to jumpstart a dormant peacekeeping program, things go awry and Earth\u2019s Mightiest Heroes are put to the ultimate test as the fate of the planet hangs in the balance. As the villainous Ultron emerges, it is up to The Avengers to stop him from enacting his terrible plans, and soon uneasy alliances and unexpected action pave the way for an epic and unique global adventure.",
+      "background": "https://image.tmdb.org/t/p/original/kIBK5SKwgqIIuRKhhWrJn3XkbPq.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/20LDr1XcZV7e9vIDZadm8iRsDcx.png",
+      "imdbRating": "7.3",
+      "runtime": "141 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2395427.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0411477",
+      "type": "movie",
+      "name": "Hellboy II: The Golden Army",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "Hellboy, his pyrokinetic girlfriend, Liz, and aquatic empath, Abe Sapien, face their biggest battle when an underworld elven prince plans to reclaim Earth for his magical kindred. Tired of living in the shadow of humans, Prince Nuada tries to awaken an ancient force of killing machines, the all-powerful Golden Army, to clear the way for fantasy creatures to roam free. Only Hellboy can stop the dark prince and prevent humanity's annihilation.",
+      "background": "https://image.tmdb.org/t/p/original/gqQKxYVIaYv53Qoy72nQqQxdXYF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/91dY2oAylteFcEtgpPAnJlVmN16.png",
+      "imdbRating": "7.0",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0411477.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0800080",
+      "type": "movie",
+      "name": "The Incredible Hulk",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "Scientist Bruce Banner scours the planet for an antidote to the unbridled force of rage within him: the Hulk. But when the military masterminds who dream of exploiting his powers force him back to civilization, he finds himself coming face to face with a new, deadly foe.",
+      "background": "https://image.tmdb.org/t/p/original/xfBnQ4mgf1jYZsscJGJjr6ce0Ar.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kwyyhOH6UT7Dq4yYVGUKk1irNT4.png",
+      "imdbRating": "6.6",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0800080.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1413314",
+      "type": "movie",
+      "name": "Doctor Who: The Waters of Mars",
+      "releaseInfo": "2009",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In a Mars base, the inhabitants are being infected by a mysterious water creature which takes over its victims. The Doctor is thrust into the middle of this catastrophe, knowing a larger one is waiting around the corner.",
+      "background": "https://image.tmdb.org/t/p/original/zjx8V9rTkJ1O6O1wpjTQ4NysRQS.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1413314/img",
+      "imdbRating": "8.8",
+      "runtime": "62 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1413314.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3060952",
+      "type": "movie",
+      "name": "Justice League: War",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "The world is under attack by an alien armada led by the powerful Apokoliptian, Darkseid. A group of superheroes consisting of Superman, Batman, Wonder Woman, The Flash, Green Lantern, Cyborg, and Shazam must set aside their differences and gather together to defend Earth.",
+      "background": "https://image.tmdb.org/t/p/original/uD6AG36ykWAwKfSrLBuaVmpRC0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8ciTJvRe2YbtamCEzTXqytxAiel.png",
+      "imdbRating": "7.2",
+      "runtime": "79 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3060952.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1034385",
+      "type": "movie",
+      "name": "Cold Skin",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A young man who arrives at a remote island finds himself trapped in a battle for his life.",
+      "background": "https://image.tmdb.org/t/p/original/rt5cSUj5RuwgQnCuj6eHvmFQG3l.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1034385/img",
+      "imdbRating": "6.0",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1034385.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2975590",
+      "type": "movie",
+      "name": "Batman v Superman: Dawn of Justice",
+      "releaseInfo": "2016",
+      "genres": [
+        "Sci-Fi"
+      ],
+      "description": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City\u2019s own formidable, forceful vigilante takes on Metropolis\u2019s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs. And with Batman and Superman at war with one another, a new threat quickly arises, putting mankind in greater danger than it\u2019s ever known before.",
+      "background": "https://image.tmdb.org/t/p/original/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7zho6LupdgxIsXieDTN8JrQ0Jx5.png",
+      "imdbRating": "6.4",
+      "runtime": "152 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2975590.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2884206",
+      "type": "movie",
+      "name": "I Origins",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "A molecular biologist's study of the human eye has far-reaching implications about humanity's scientific and spiritual beliefs.",
+      "background": "https://image.tmdb.org/t/p/original/cr8pv3Iel9T5Z3WTJX5VqvdIpAm.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt2884206/img",
+      "imdbRating": "7.3",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2884206.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3860916",
+      "type": "movie",
+      "name": "Cargo",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After being infected in the wake of a violent pandemic and with only 48 hours to live, a father struggles to find a new home for his baby daughter.",
+      "background": "https://image.tmdb.org/t/p/original/tiIpajUBpLMNWMEzpjRBxo0jCbD.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uPRvzlnku3wbEajmYy9uzx6H3KF.png",
+      "imdbRating": "6.3",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3860916.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2660888",
+      "type": "movie",
+      "name": "Star Trek Beyond",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "The USS Enterprise crew explores the furthest reaches of uncharted space, where they encounter a mysterious new enemy who puts them and everything the Federation stands for to the test.",
+      "background": "https://image.tmdb.org/t/p/original/nkr43pY7ZzUt9b0kDFwJLVuDP8G.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/nCsO4ugUR8sURIaMDICvOH0Anzh.png",
+      "imdbRating": "7.0",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2660888.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1598642",
+      "type": "movie",
+      "name": "Z for Zachariah",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In the wake of a nuclear war, a young woman survives on her own, fearing she may actually be the proverbial last woman on earth, until she discovers the most astonishing sight of her life: another human being. A distraught scientist, he\u2019s nearly been driven mad by radiation exposure and his desperate search for others. A fragile, imperative strand of trust connects them. But when a stranger enters the valley, their precarious bond begins to unravel.",
+      "background": "https://image.tmdb.org/t/p/original/muAlT7ip6t7DhsVjOJiFuPQHNU1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rLGmfPnZPFQumyd78wdR0OyAq8d.png",
+      "imdbRating": "6.0",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1598642.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15090124",
+      "type": "movie",
+      "name": "Mad God",
+      "releaseInfo": "2021",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "A silent figure known as The Assassin travels through a nightmare underworld of tortured souls, ruined cities and wretched monstrosities forged from the primordial horrors of the unconscious mind of Phil Tippett, the world's preeminent stop-motion animator.",
+      "background": "https://image.tmdb.org/t/p/original/eMDQdKeoWTrCm2wEs7I7OD3bTQl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vu2Yz965Jem8Konk5vnS1wDuBrG.png",
+      "imdbRating": "6.8",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15090124.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1731141",
+      "type": "movie",
+      "name": "Ender's Game",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Based on the classic novel by Orson Scott Card, Ender's Game is the story of the Earth's most gifted children training to defend their homeplanet in the space wars of the future.",
+      "background": "https://image.tmdb.org/t/p/original/zWvOs6lepfOI0dPa1ANVcdbkBuY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/iiF5B0bQUU1NStaRUFVjuKxovv6.png",
+      "imdbRating": "6.6",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1731141.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0259711",
+      "type": "movie",
+      "name": "Vanilla Sky",
+      "releaseInfo": "2001",
+      "genres": [
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "David Aames has it all: wealth, good looks and gorgeous women on his arm. But just as he begins falling for the warmhearted Sofia, his face is horribly disfigured in a car accident. That's just the beginning of his troubles as the lines between illusion and reality, between life and death, are blurred.",
+      "background": "https://image.tmdb.org/t/p/original/wwLufumafJojc59hgIamHyJSTO9.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pYJXEXRNVXBJTRyosXe2XOlE8OV.png",
+      "imdbRating": "6.9",
+      "runtime": "136 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0259711.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2820466",
+      "type": "movie",
+      "name": "Justice League: The Flashpoint Paradox",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "The Flash finds himself in a war-torn alternate timeline and teams up with alternate versions of his fellow heroes to restore the timeline.",
+      "background": "https://image.tmdb.org/t/p/original/35RYg50KXsenD4TrpZzzBm2X4cK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/b7TvyTPuI96YqJmXcuDKv0NMijj.png",
+      "imdbRating": "8.1",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2820466.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1182345",
+      "type": "movie",
+      "name": "Moon",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "With only three weeks left in his three-year contract, Sam Bell is eager to return to Earth. Stationed alone at a Moon-based facility with his computer assistant GERTY, an unexpected accident sets off a series of unsettling events that shake his isolation.",
+      "background": "https://image.tmdb.org/t/p/original/mvUAo9ACgmLpS4Ofc2IwD4n7WCt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qMP5h6CTp5VC0weghwL0vE4t1pX.png",
+      "imdbRating": "7.8",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1182345.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2669336",
+      "type": "movie",
+      "name": "Time Lapse",
+      "releaseInfo": "2014",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Three friends discover a mysterious machine that takes pictures 24 hours into the future and conspire to use it for personal gain, until disturbing and dangerous images begin to develop.",
+      "background": "https://image.tmdb.org/t/p/original/dmiyWvFdoId9CJ0fCLQRKruRkBt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eNmXwj5Dx3QjOVeqSzs8o6zliKH.png",
+      "imdbRating": "6.5",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2669336.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1631867",
+      "type": "movie",
+      "name": "Edge of Tomorrow",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "A man fighting in a war against aliens must relive the same day every time he dies until he can find a way to stop their power source with the help of an elite soldier.",
+      "background": "https://image.tmdb.org/t/p/original/4V1yIoAKPMRQwGBaSses8Bp2nsi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vneUSXt4O70P3I2kBrKi5BE09AV.png",
+      "imdbRating": "7.9",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1631867.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6341826",
+      "type": "movie",
+      "name": "In the Blink of an Eye",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Three storylines, spanning thousands of years, intersect and reflect on hope, connection and the circle of life.",
+      "background": "https://image.tmdb.org/t/p/original/uM5i623wwNfoGD97iwwQWQ7GlZL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/23dw0N1PsZUUAkLOdtaiJJoO6Na.png",
+      "imdbRating": "6.1",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6341826.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0942903",
+      "type": "movie",
+      "name": "Stargate: The Ark of Truth",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "SG-1 searches for an ancient weapon which could help them defeat the Ori, and discover it may be in the Ori's own home galaxy. As the Ori prepare to send ships through to the Milky Way to attack Earth, SG-1 travels to the Ori galaxy aboard the Odyssey. The International Oversight committee have their own plans and SG-1 finds themselves in a distant galaxy fighting two powerful enemies.",
+      "background": "https://image.tmdb.org/t/p/original/hPHahVM3JDlE0Zexu6avavypk0g.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fvXieatFFH17H1YCnuLnVONSysq.png",
+      "imdbRating": "7.2",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0942903.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1951264",
+      "type": "movie",
+      "name": "The Hunger Games: Catching Fire",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After surviving the Hunger Games, Katniss and Peeta struggle with the consequences of their victory as unrest spreads across Panem. Forced back into the spotlight, they become symbols of hope and resistance while the Capitol prepares a new and deadly challenge that will change the future of the nation forever.",
+      "background": "https://image.tmdb.org/t/p/original/eHaazLxM5LRMh0ySkVy7SK6wUWt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/AutwsZ0Y3iZqK5eZtuLkh2MaVtB.png",
+      "imdbRating": "7.5",
+      "runtime": "146 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1951264.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1325753",
+      "type": "movie",
+      "name": "Hulk Vs.",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "Two stories featuring Marvel's anti-hero: .................. For ages, Odin has protected his kingdom of Asgard. But every winter, the All-Father must rest and regain his strength for one week. During this time, all of Asgard's foes try to claim the realm for their own, but they are always stopped by the mighty Thor. Loki, god of mischief, has kidnapped Dr. Bruce Banner and brought him to Asgard with the help of Amora the Enchantress. .................. Department H sends in Wolverine to track down a mysterious beast known by the US Military as the Hulk, who is rampaging across the Canadian wilderness. Surveying the extent of the damage to a destroyed town, Wolverine notices a toxic scent as well as the smell of gunpowder. He is then deployed to the wilderness to resume tracking the creature.",
+      "background": "https://image.tmdb.org/t/p/original/svlnTWj4DS21Xwe9ieb2Q5islNt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uY4CJ8UR6X58sSmKjosnuqvlkLO.png",
+      "imdbRating": "6.9",
+      "runtime": "78 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1325753.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0348150",
+      "type": "movie",
+      "name": "Superman Returns",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Superman returns to discover his 5-year absence has allowed Lex Luthor to walk free, and that those he was closest to felt abandoned and have moved on. Luthor plots his ultimate revenge that could see millions killed and change the face of the planet forever, as well as ridding himself of the Man of Steel.",
+      "background": "https://image.tmdb.org/t/p/original/8eRscFbRYl681zDfkjv1jjW1KAA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kLZbi3mLBsVmfGruJwEhB9anr8P.png",
+      "imdbRating": "6.1",
+      "runtime": "154 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0348150.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0316654",
+      "type": "movie",
+      "name": "Spider-Man 2",
+      "releaseInfo": "2004",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Peter Parker is going through a major identity crisis. Burned out from being Spider-Man, he decides to shelve his superhero alter ego, which leaves the city suffering in the wake of carnage left by the evil Doc Ock. In the meantime, Parker still can't act on his feelings for Mary Jane Watson, a girl he's loved since childhood. A certain anger begins to brew in his best friend Harry Osborn as well...",
+      "background": "https://image.tmdb.org/t/p/original/6al048Lat3eLVQOuKtc9h6Tu94d.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mSYIoj4eNWMDdxaTIf7xzDqvYDm.png",
+      "imdbRating": "7.5",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0316654.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0418819",
+      "type": "movie",
+      "name": "Land of the Dead",
+      "releaseInfo": "2005",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "The living dead have taken over the world, and the remaining humans live in a walled city to protect themselves as they cope with the situation.",
+      "background": "https://image.tmdb.org/t/p/original/oOZtWMhJft0QvPcnJXFgGlt0Jn7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xK4C82yhqWNTcJV9hZljuzRn4BY.svg",
+      "imdbRating": "6.2",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0418819.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0796366",
+      "type": "movie",
+      "name": "Star Trek",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "The fate of the galaxy rests in the hands of bitter rivals. One, James Kirk, is a delinquent, thrill-seeking Iowa farm boy. The other, Spock, a Vulcan, was raised in a logic-based society that rejects all emotion. As fiery instinct clashes with calm reason, their unlikely but powerful partnership is the only thing capable of leading their crew through unimaginable danger, boldly going where no one has gone before. The human adventure has begun again.",
+      "background": "https://image.tmdb.org/t/p/original/cqXEwYFcwyKPZCKl1jAPaG3cMsl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7uaXgLu3hkkS7ci0l0tc9SPHfER.png",
+      "imdbRating": "7.9",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0796366.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3385516",
+      "type": "movie",
+      "name": "X-Men: Apocalypse",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "After the re-emergence of the world's first mutant, world-destroyer Apocalypse, the X-Men must unite to defeat his extinction level plan.",
+      "background": "https://image.tmdb.org/t/p/original/sTQNRqLbfCXolrb5CizAW1dj528.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rvVpfnBzNUL3xiFQxyndjDXPJsO.png",
+      "imdbRating": "6.8",
+      "runtime": "144 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3385516.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9775360",
+      "type": "movie",
+      "name": "Batman vs Teenage Mutant Ninja Turtles",
+      "releaseInfo": "2019",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Sci-Fi"
+      ],
+      "description": "Batman, Batgirl, and Robin forge an alliance with the Teenage Mutant Ninja Turtles to fight against the Turtles' sworn enemy, The Shredder, who has apparently teamed up with Ra's Al Ghul and The League of Assassins.",
+      "background": "https://image.tmdb.org/t/p/original/sA50fD5aLbYPRU0fMCHIZ88gc5g.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/w8p5epaqapNYr26wBqGoO4HOY0q.png",
+      "imdbRating": "7.1",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9775360.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0453467",
+      "type": "movie",
+      "name": "D\u00e9j\u00e0 Vu",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Crime",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Called in to recover evidence in the aftermath of a horrific explosion on a New Orleans ferry, Federal agent Doug Carlin gets pulled away from the scene and taken to a top-secret government lab that uses a time-shifting surveillance device to help prevent crime.",
+      "background": "https://image.tmdb.org/t/p/original/mhi2fRCbEXtN43FNiq45WQg0DFe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dUQ5eLOkd5AXF29k3pmvs14M6Zx.png",
+      "imdbRating": "7.1",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0453467.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2380513",
+      "type": "movie",
+      "name": "Doctor Who: The Snowmen",
+      "releaseInfo": "2012",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "The Doctor has retired to 1892 London. Despite the protests of his allies, he is determined to keep out of mankind's affairs. However, a governess named Clara has stumbled upon a plot which only the Doctor can unravel, involving the death of her predecessor in ice and the sinister Dr. Simeon, who controls monsters made of sentient snow. And there is another mystery afoot: Clara is the spitting image of Oswin Oswald, whom the Doctor saw die in the Dalek asylum...",
+      "background": "https://image.tmdb.org/t/p/original/lOeiDYq9aZrgLKZy7Sh2hO1ElNX.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt2380513/img",
+      "imdbRating": "8.3",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2380513.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0902272",
+      "type": "movie",
+      "name": "Justice League: The New Frontier",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "The human race is threatened by a powerful creature, and only the combined power of Superman, Batman, Wonder Woman, Green Lantern, Martian Manhunter and The Flash can stop it. But can they overcome their differences to thwart this enemy using the combined strength of their newly formed Justice League?",
+      "background": "https://image.tmdb.org/t/p/original/aKQqtcdgFOQ1WsDi0g2FCtxMTnr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vbetUAz1N0DhrzXrRrnTApYUxt8.png",
+      "imdbRating": "6.8",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0902272.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1054487",
+      "type": "movie",
+      "name": "Futurama: Into the Wild Green Yonder",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Leela becomes an outlaw when she and a group of ecologically-minded feminists attempt to save an asteroid of primitive life forms and the Violet Dwarf star from being destroyed, while Fry joins a secret society and attempts to stop a mysterious species known as the \"Dark Ones\" from destroying all life in the universe.",
+      "background": "https://image.tmdb.org/t/p/original/xe4IIhJ0r3QjrKNPNEjVu3UtcZh.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kaKI5RmZNTczkwmJoGDi7flUcFY.png",
+      "imdbRating": "7.2",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1054487.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0376994",
+      "type": "movie",
+      "name": "X-Men: The Last Stand",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "When a cure is found to treat mutations, lines are drawn amongst the X-Men led by Professor Charles Xavier, and Magneto's Brotherhood of Mutants.",
+      "background": "https://image.tmdb.org/t/p/original/nLMXULCGLnzRxz11txPzPqbOHSz.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1FcmNONT3OOKJandZ8bePwfmefv.png",
+      "imdbRating": "6.6",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0376994.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0432021",
+      "type": "movie",
+      "name": "Resident Evil: Extinction",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "Years after the Racoon City catastrophe, survivors travel across the Nevada desert, hoping to make it to Alaska. Alice joins the caravan and their fight against hordes of zombies and the evil Umbrella Corp.",
+      "background": "https://image.tmdb.org/t/p/original/mcEMCgoTCr7EGv64y2CyUSTlRlA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sKKNNop1Uwta37ZlbsVS2JKltsm.png",
+      "imdbRating": "6.2",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0432021.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1179933",
+      "type": "movie",
+      "name": "10 Cloverfield Lane",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After a catastrophic car crash, a young woman wakes up in a survivalist's underground bunker, where he claims to have saved her from an apocalyptic attack that has left the outside world uninhabitable.",
+      "background": "https://image.tmdb.org/t/p/original/dMERTVrObB7TkRVIFmcndR2sZFH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bwdKa4eSyTj7OlzRIzrbxBscz6t.png",
+      "imdbRating": "7.2",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1179933.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29002950",
+      "type": "movie",
+      "name": "Resurrection",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In a world where humanity has lost the ability to dream in exchange for eternal life, one creature remains entranced by the fading illusions of the dreamworld. This monster, adrift in reverie, clings to visions no one else can see - until a woman appears. As she allows him to dream one final time, his life of different identities is replayed as they journey through his century of existence.",
+      "background": "https://image.tmdb.org/t/p/original/gry8VX2ssomFFv0ogcmlv3ZGUWd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cCbthUe4NssaLy4hoIOKEaYvKwy.png",
+      "imdbRating": "7.2",
+      "runtime": "160 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29002950.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0433362",
+      "type": "movie",
+      "name": "Daybreakers",
+      "releaseInfo": "2010",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In the year 2019, a plague has transformed almost every human into a vampire. Faced with a dwindling blood supply, the fractured dominant race plots their survival; meanwhile, a researcher works with a covert band of vampires on a way to save humankind.",
+      "background": "https://image.tmdb.org/t/p/original/rNzLD5dTUoISDeo10qJDiUdwVNh.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2J3aErf1q6JZQBunp2SKGpzK02u.png",
+      "imdbRating": "6.4",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0433362.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0458339",
+      "type": "movie",
+      "name": "Captain America: The First Avenger",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "During World War II, Steve Rogers is a sickly man from Brooklyn who's transformed into super-soldier Captain America to aid in the war effort. Rogers must stop the Red Skull \u2013 Adolf Hitler's ruthless head of weaponry, and the leader of an organization that intends to use a mysterious device of untold powers for world domination.",
+      "background": "https://image.tmdb.org/t/p/original/yFuKvT4Vm3sKHdFY4eG6I4ldAnn.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1GPeoEcMOUvkgwRXY76s9zE57I9.png",
+      "imdbRating": "6.9",
+      "runtime": "124 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0458339.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1186373",
+      "type": "movie",
+      "name": "Wonder Woman",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "On the mystical island of Themyscira, a proud and fierce warrior race of Amazons have raised a daughter of untold beauty, grace and strength: Princess Diana. When an Army fighter pilot, Steve Trevor, crash-lands on the island, the rebellious and headstrong Diana defies Amazonian law by accompanying Trevor back to civilization.",
+      "background": "https://image.tmdb.org/t/p/original/8Er8fTBLOOr592swueawTKe3WFy.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sWGfgn4ZMqn37ZQ8TBTc48hqynL.png",
+      "imdbRating": "7.2",
+      "runtime": "74 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1186373.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1408101",
+      "type": "movie",
+      "name": "Star Trek Into Darkness",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "When the crew of the Enterprise is called back home, they find an unstoppable force of terror from within their own organization has detonated the fleet and everything it stands for, leaving our world in a state of crisis. With a personal score to settle, Captain Kirk leads a manhunt to a war-zone world to capture a one man weapon of mass destruction. As our heroes are propelled into an epic chess game of life and death, love will be challenged, friendships will be torn apart, and sacrifices must be made for the only family Kirk has left: his crew.",
+      "background": "https://image.tmdb.org/t/p/original/npDrIM6ZbuD7nUxI7ZzNBxs4IRF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/j8XtLQC8kH5xPJrvRhz8MaLKvPR.png",
+      "imdbRating": "7.7",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1408101.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt19783734",
+      "type": "movie",
+      "name": "U Are the Universe",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After the explosion of the Earth, the Ukrainian space trucker Andriy becomes the only human in the Universe until French woman Catherine calls him from the faraway space station. Andriy decides to see her despite all the obstacles.",
+      "background": "https://image.tmdb.org/t/p/original/lCuRY9QF821VOOV8IJyeLfIuhTI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/b3E71rDOtHrH6KnKxG9F6NJ0rTl.png",
+      "imdbRating": "7.7",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt19783734.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0434409",
+      "type": "movie",
+      "name": "V for Vendetta",
+      "releaseInfo": "2006",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a world in which Great Britain has become a fascist state, a masked vigilante known only as \u201cV\u201d conducts guerrilla warfare against the oppressive British government. When V rescues a young woman from the secret police, he finds in her an ally with whom he can continue his fight to free the people of Britain.",
+      "background": "https://image.tmdb.org/t/p/original/sFEYsEfzTx7hhjetlNrme8B5OUo.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/k8CKzJZfNryFXyCfAhP0rpXNEij.png",
+      "imdbRating": "8.1",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0434409.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7390588",
+      "type": "movie",
+      "name": "Little Monsters",
+      "releaseInfo": "2019",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "A washed-up musician teams up with a teacher and a kids show personality to protect young children from a sudden outbreak of zombies.",
+      "background": "https://image.tmdb.org/t/p/original/q9sYdqlB7zkp2KUD4MvSJgoY7xl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wE00H8HaSlhmDIvUMgFYEhA9DEX.png",
+      "imdbRating": "6.3",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7390588.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32768323",
+      "type": "movie",
+      "name": "The Assessment",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In a climate change-ravaged world, a utopian society optimizes life, including parenthood assessments. A successful couple faces scrutiny by an evaluator over seven days to determine their fitness for childbearing.",
+      "background": "https://image.tmdb.org/t/p/original/96w2p3xKIgvuSTJsNVnvNFqOhPJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/PCavShC9W77fjRpz2rdhuw8zg5.svg",
+      "imdbRating": "6.6",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32768323.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2910814",
+      "type": "movie",
+      "name": "The Signal",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "On a road trip, Nic and two friends are drawn to an isolated area by a computer genius. When everything suddenly goes dark, Nic regains consciousness \u2013 only to find himself in a waking nightmare.",
+      "background": "https://image.tmdb.org/t/p/original/oxZh9qhkxfOczKmTang0j9a06Bx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cpYEIyy3axGOLeaDNX8RhL5RHqO.png",
+      "imdbRating": "6.0",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2910814.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4050552",
+      "type": "movie",
+      "name": "Doctor Who: Last Christmas",
+      "releaseInfo": "2014",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "The Doctor and Clara face their Last Christmas. Trapped on an Arctic base, under attack from terrifying creatures, who are you going to call? Santa Claus!",
+      "background": "https://image.tmdb.org/t/p/original/A0h4y7TdMJOQN3C4G9D8qNJlnom.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt4050552/img",
+      "imdbRating": "8.1",
+      "runtime": "57 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4050552.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1276104",
+      "type": "movie",
+      "name": "Looper",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In the year 2044, time travel has not yet been invented but in 30 years it will have been. When the mob wants to get rid of someone, they will send their target into the past where a looper, a hired gun, like Joe is waiting to mop up. Joe is getting rich and life is good until the day the mob decides to close the loop, sending back Joe's future self for assassination.",
+      "background": "https://image.tmdb.org/t/p/original/4GPCnwvTbsDleH5QIOyDLMsK8a2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/f0OXLXGguk82Klko7m81JvVzahI.png",
+      "imdbRating": "7.4",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1276104.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0121765",
+      "type": "movie",
+      "name": "Star Wars: Episode II - Attack of the Clones",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "Following an assassination attempt on Senator Padm\u00e9 Amidala, Jedi Knights Anakin Skywalker and Obi-Wan Kenobi investigate a mysterious plot into the heart of the Separatist movement and the beginning of the Clone Wars.",
+      "background": "https://image.tmdb.org/t/p/original/cxvr2IOTwHcQa3EqMoQ8RHCkqBG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xj4sihWTwI2JxrwsT3SeeIHK073.png",
+      "imdbRating": "6.6",
+      "runtime": "142 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0121765.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1104001",
+      "type": "movie",
+      "name": "TRON: Legacy",
+      "releaseInfo": "2010",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Sam Flynn, the tech-savvy and daring son of Kevin Flynn, investigates his father's disappearance and is pulled into The Grid. With the help of a mysterious program named Quorra, Sam quests to stop evil dictator Clu from crossing into the real world.",
+      "background": "https://image.tmdb.org/t/p/original/uUa6jgSr5BQpcBhhaz1PV1JhSa4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eLKars9d7u2z7YeGM3I7TXVHqm4.png",
+      "imdbRating": "6.8",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1104001.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2414766",
+      "type": "movie",
+      "name": "Frequencies",
+      "releaseInfo": "2013",
+      "genres": [
+        "Mystery",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "The story of the forbidden relationship between a 'low born' boy and a 'high born' girl in an alternate reality where every person's relationships and life worth are determined by their innate 'frequencies'.",
+      "background": "https://image.tmdb.org/t/p/original/71TAboo7x1IQn45CmWWfRn6aDAP.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt2414766/img",
+      "imdbRating": "6.7",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2414766.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0234215",
+      "type": "movie",
+      "name": "The Matrix Reloaded",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "The Resistance builds in numbers as humans are freed from the Matrix and brought to the city of Zion. Neo discovers his superpowers, including the ability to see the code inside the Matrix. With machine sentinels digging to Zion in 72 hours, Neo, Morpheus and Trinity must find the Keymaker to ultimately reach the Source.",
+      "background": "https://image.tmdb.org/t/p/original/ihOJcrorpDQtHTzIOrobbOhpJsj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bntQzTkFZzghbCT0U4VyLUiGeyd.png",
+      "imdbRating": "7.2",
+      "runtime": "138 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0234215.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3731562",
+      "type": "movie",
+      "name": "Kong: Skull Island",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "Explore the mysterious and dangerous home of the king of the apes as a team of explorers ventures deep inside the treacherous, primordial island.",
+      "background": "https://image.tmdb.org/t/p/original/nVodCGKYLpqNC8YwQAbivKlWCgZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rehl4VwSffE5xkfO16MjXOcam4.png",
+      "imdbRating": "6.7",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3731562.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0286106",
+      "type": "movie",
+      "name": "Signs",
+      "releaseInfo": "2002",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A family living on a farm finds mysterious crop circles in their fields which suggests something more frightening to come.",
+      "background": "https://image.tmdb.org/t/p/original/rsPjEr7o02mo8ex6wD2PbRwasUe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aAdmGtS9WM9Wc2PyopPIdOTVmGo.png",
+      "imdbRating": "6.8",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0286106.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5155780",
+      "type": "movie",
+      "name": "The Discovery",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In the near future, due to a breakthrough scientific discovery by Dr. Thomas Harbor, there is now definitive proof of an afterlife. While countless people have chosen suicide to reset their existence, others try to decide what it all means. Among them is Dr. Harbor's son Will, who has arrived at his father's isolated compound with a mysterious young woman named Isla. There, they discover the strange acolytes who help Dr. Harbor with his experiments.",
+      "background": "https://image.tmdb.org/t/p/original/dA7YLnc5ztTGiVPWz3GsaMRRz9r.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rb5giIlJ6IKl3d23NDLkQdQmf7s.png",
+      "imdbRating": "6.2",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5155780.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1054485",
+      "type": "movie",
+      "name": "Futurama: The Beast with a Billion Backs",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "Fresh off ripping space-time a new one at the end of \"Bender's Big Score,\" the Planet Express crew is back to mend the tear in reality, or (hopefully) at least not make it worse. Beyond the tear, though, lurks a being of inconceivable...tentacularity. What will become of Earth, and indeed, our universe, when faced with the Beast with a Billion Backs?",
+      "background": "https://image.tmdb.org/t/p/original/vpviitHyakuHAGlVJOR3fvzN0YP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5pYmu1F7Ig3kxVIsDwI0TW9kuqF.png",
+      "imdbRating": "7.1",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1054485.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0468492",
+      "type": "movie",
+      "name": "The Host",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "A teenage girl is captured by a giant mutated squid-like creature that appears from Seoul's Han River after toxic waste was dumped in it, prompting her family into a frantic search for her.",
+      "background": "https://image.tmdb.org/t/p/original/m0wczZyNfWpu5q9wNuhFUGGiLxG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cIW3ppQFTOzHHEqTCi0bftyPcnc.png",
+      "imdbRating": "7.1",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0468492.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5688932",
+      "type": "movie",
+      "name": "Sorry to Bother You",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "In an alternate present-day version of Oakland, black telemarketer Cassius Green discovers a magical key to professional success \u2013 which propels him into a macabre universe.",
+      "background": "https://image.tmdb.org/t/p/original/htbWYT0oQDsttfs8LLmz8I2pbve.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gmiyYPO6jG20wgcD53VPKsvBcym.png",
+      "imdbRating": "6.9",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5688932.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0948470",
+      "type": "movie",
+      "name": "The Amazing Spider-Man",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "A teenage Peter Parker grapples with both high school and amazing super-human crises as his alter-ego Spider-Man.",
+      "background": "https://image.tmdb.org/t/p/original/sxskOU71CO8LaNX2LOtjYFUtKv7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9DrXX51CGNld8uZl9x1phNWx9Tj.png",
+      "imdbRating": "7.0",
+      "runtime": "136 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0948470.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1337072",
+      "type": "movie",
+      "name": "Doctor Who: Planet of the Dead",
+      "releaseInfo": "2009",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "A meeting in a London bus with jewel thief Lady Christina takes a turn for the worse for the Doctor when the bus takes a detour to a desert-like planet, where the deadly Swarm awaits.",
+      "background": "https://image.tmdb.org/t/p/original/umWItKKGIVcI9iq2IlIrQp0s9F4.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1337072/img",
+      "imdbRating": "7.4",
+      "runtime": "59 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1337072.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1569923",
+      "type": "movie",
+      "name": "Batman: Under the Red Hood",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "One part vigilante, one part criminal kingpin, Red Hood begins cleaning up Gotham with the efficiency of Batman, but without following the same ethical code.",
+      "background": "https://image.tmdb.org/t/p/original/jFEy7DClkMm8nGXAwmpe577Vlq0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lL5BqvpM4gpP9nsD2vS95QCcAJL.png",
+      "imdbRating": "8.0",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1569923.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0242653",
+      "type": "movie",
+      "name": "The Matrix Revolutions",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "The human city of Zion defends itself against the massive invasion of the machines as Neo fights to end the war at another front while also opposing the rogue Agent Smith.",
+      "background": "https://image.tmdb.org/t/p/original/533xAMhhVyjTy8hwMUFEt5TuDfR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4rDr2YbPGhNDRd6qfL6fjhOIQJJ.png",
+      "imdbRating": "6.8",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0242653.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0963194",
+      "type": "movie",
+      "name": "Repo! The Genetic Opera",
+      "releaseInfo": "2008",
+      "genres": [
+        "Horror",
+        "Musical",
+        "Sci-Fi"
+      ],
+      "description": "By the year 2056, an epidemic of organ failures has devastated the planet. The megacorporation GeneCo provides organ transplants on a payment plan \u2014 and those unable to fulfill their plans have their organs repossessed. In the midst of this, a sickly teenager discovers a shocking secret about herself, her father, and their connection to GeneCo.",
+      "background": "https://image.tmdb.org/t/p/original/xLH9jvY4tNzcKvopgEGYI7YeAy7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dkmu6uQVm79Lkm3XoINw6ry4R4f.png",
+      "imdbRating": "6.4",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0963194.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0480669",
+      "type": "movie",
+      "name": "Timecrimes",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A man accidentally gets into a time machine and travels back in time nearly an hour. Finding himself will be the first of a series of disasters of unforeseeable consequences.",
+      "background": "https://image.tmdb.org/t/p/original/anA2hEvG5SWrYETwcJ1SUPUfKDz.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lZROoehKIyXC17QJpMysoZiB27D.png",
+      "imdbRating": "7.1",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0480669.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0290334",
+      "type": "movie",
+      "name": "X2",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Professor Charles Xavier and his team of genetically gifted superheroes face a rising tide of anti-mutant sentiment led by Col. William Stryker. Storm, Wolverine and Jean Grey must join Magneto and Mystique to unhinge Stryker's scheme to exterminate all mutants.",
+      "background": "https://image.tmdb.org/t/p/original/s8ftvFvafWWEhApISamHx32bx6h.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2KtE1fv735Yz6BsZXQhKHdPWPxY.png",
+      "imdbRating": "7.4",
+      "runtime": "133 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0290334.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0458525",
+      "type": "movie",
+      "name": "X-Men Origins: Wolverine",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "After seeking to live a normal life after 200 years, Logan sets out to avenge a death by undergoing the mutant Weapon X program and becoming Wolverine.",
+      "background": "https://image.tmdb.org/t/p/original/p4GzAzjlL7lXIVGvayg7zvzGTSi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2qLN4LfDyVSjXIK6QBsizmsyAxo.png",
+      "imdbRating": "6.5",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0458525.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15428940",
+      "type": "movie",
+      "name": "Jules",
+      "releaseInfo": "2023",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "A flying saucer lands in the backyard of an elderly suburbanite with memory problems, who forms a bond with the scared alien inside.",
+      "background": "https://image.tmdb.org/t/p/original/xCXMHUMQJess3GACbR2PQI7sjeH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/txFLFL4uFwSnC7utSEKZ83PE1g.png",
+      "imdbRating": "6.8",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15428940.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1329665",
+      "type": "movie",
+      "name": "Family Guy Presents: Something, Something, Something, Dark Side",
+      "releaseInfo": "2009",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Science Fiction",
+        "TV Movie",
+        "Action"
+      ],
+      "description": "Peter makes good on another power outage at home by retelling \"Star Wars Episode V: The Empire Strikes Back\".",
+      "background": "https://image.tmdb.org/t/p/original/6zI33gbXLAfPIZPepmZe2WEIosn.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aKl2nh3IxyiKwUTqTjBcu316Kld.png",
+      "imdbRating": "7.7",
+      "runtime": "54 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1329665.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36164099",
+      "type": "movie",
+      "name": "Beyond the Drumlins",
+      "releaseInfo": "2025",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "The leaves have started to change, but Professor Jonathan Rust is still woefully ill prepared for the coming semester. With the help of a fellow professor, his teaching assistant, an old friend and a hired hand, the team searches for a suitable dig site for the archeology department's field work. The expedition is quickly derailed when a member of the team mysteriously vanishes.",
+      "background": "https://image.tmdb.org/t/p/original/vtfxurymOnYIUMcFIPzy0JKCx6b.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt36164099/img",
+      "imdbRating": "6.4",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36164099.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0455326",
+      "type": "movie",
+      "name": "Aqua Teen Hunger Force Colon Movie Film for Theaters",
+      "releaseInfo": "2007",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "An action epic that explores the origins of the Aqua Teen Hunger Force (better known as Master Shake, Frylock, and Meatwad,) who somehow become pitted in a battle over an immortal piece of exercise equipment.",
+      "background": "https://image.tmdb.org/t/p/original/ngQbmCeL2LZLrOoEJxnFxgz9JGO.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rtsANj41FYe2aLxFZS931x06tAK.png",
+      "imdbRating": "6.7",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0455326.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1525366",
+      "type": "movie",
+      "name": "Grabbers",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Something sinister has come to the shores of Erin Island, unbeknownst to the quaint population of this sleepy fishing village resting somewhere off Ireland\u2019s coast. First, some fishermen go missing. Then there is the rash of whale carcasses suddenly washing up on the beach. When the murders start, it\u2019s up to two mismatched cops \u2013 an irresponsible alcoholic and his new partner, a by-the-book woman from the mainland \u2013 to protect the townsfolk from the giant, bloodsucking, tentacled aliens that prey upon them. Their only weapon, they discover, is booze. If they want to survive the creatures\u2019 onslaught, everyone will have to get very, very drunk!",
+      "background": "https://image.tmdb.org/t/p/original/hWeYv8YG1aWA3OJG2Hpa0dIqPuI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fKUigzkZKx6zHqLfacruiEAY8BL.png",
+      "imdbRating": "6.3",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1525366.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3464902",
+      "type": "movie",
+      "name": "The Lobster",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a dystopian near future, single people, according to the laws of The City, are taken to The Hotel, where they are obliged to find a romantic partner in forty-five days or are transformed into animals and sent off into The Woods.",
+      "background": "https://image.tmdb.org/t/p/original/s48CvFbWoWHhSPgz2wW9Rffw04q.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/AbEtgMEOZc9S9TJvbrO9EpmKRQh.png",
+      "imdbRating": "7.1",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3464902.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2103281",
+      "type": "movie",
+      "name": "Dawn of the Planet of the Apes",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A group of scientists in San Francisco struggle to stay alive in the aftermath of a plague that is wiping out humanity, while Caesar tries to maintain dominance over his community of intelligent apes.",
+      "background": "https://image.tmdb.org/t/p/original/3SozaNPOYUadcmTPgndDibMyDNC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rE0f4rYCkAOEjzfUvAgqtd2sE88.png",
+      "imdbRating": "7.6",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2103281.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0181689",
+      "type": "movie",
+      "name": "Minority Report",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Crime",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "John Anderton is a top 'Precrime' cop in the late-21st century, when technology can predict crimes before they're committed. But Anderton becomes the quarry when another investigator targets him for a murder charge.",
+      "background": "https://image.tmdb.org/t/p/original/PrMb3oeEluauy0q9ZO5xL33A6C.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1nCg8xpWmsPipB93a4ht8ZUYemh.png",
+      "imdbRating": "7.6",
+      "runtime": "145 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0181689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1701991",
+      "type": "movie",
+      "name": "Family Guy Presents: It's a Trap!",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Science Fiction",
+        "TV Movie",
+        "Action"
+      ],
+      "description": "With the Griffins stuck again at home during a blackout, Peter tells the story of \u201cStar Wars Episode VI: Return of the Jedi.\u201d",
+      "background": "https://image.tmdb.org/t/p/original/jbYJbHBsCtcewKM68YIyIzjvdhP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mtiRjllxmbkHzEgxd1ZNISuFVu.png",
+      "imdbRating": "7.3",
+      "runtime": "43 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1701991.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt30827810",
+      "type": "movie",
+      "name": "I Love Boosters",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A group of shoplifters take aim at a cutthroat fashion maven by stealing from her stores and reselling them at a lower price \u2014 what they call 'fashion-forward philanthropy'.",
+      "background": "https://image.tmdb.org/t/p/original/2fuXHiUrCMp100jC6e4k2H222Jn.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bffuNBl0nUHIoMo4nq7pFxuzUbB.png",
+      "imdbRating": "6.6",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30827810.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0181852",
+      "type": "movie",
+      "name": "Terminator 3: Rise of the Machines",
+      "releaseInfo": "2003",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "It's been 10 years since John Connor saved Earth from Judgment Day, and he's now living under the radar, steering clear of using anything Skynet can trace. That is, until he encounters T-X, a robotic assassin ordered to finish what T-1000 started. Good thing Connor's former nemesis, the Terminator, is back to aid the now-adult Connor \u2026 just like he promised.",
+      "background": "https://image.tmdb.org/t/p/original/voVkSwgFYv9GOpRNfUAwj6qYRTL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/u81kRWsWCFY1wwTsDLxTQp9apxH.png",
+      "imdbRating": "6.3",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0181852.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2965412",
+      "type": "movie",
+      "name": "Comet",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "When a chance encounter brings together the cynical Dell and the quick-witted Kimberly, the stage is set for a tempestuous love affair that unfolds like a puzzle. As the film zigzags back and forth in time \u2014 from a meteor shower in LA, to an encounter in a Paris hotel room, to a fateful phone call \u2014 an unforgettable portrait of a relationship emerges.",
+      "background": "https://image.tmdb.org/t/p/original/znDbUAz0uPgc329iHBiobnnYA2P.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt2965412/img",
+      "imdbRating": "6.7",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2965412.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0120903",
+      "type": "movie",
+      "name": "X-Men",
+      "releaseInfo": "2000",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Two mutants, Rogue and Wolverine, come to a private academy for their kind whose resident superhero team, the X-Men, must oppose a terrorist organization with similar powers.",
+      "background": "https://image.tmdb.org/t/p/original/3QUVzbcNyfGe3ocWkYAT8emK8Co.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bfUbOGdmttSCvar958KkUJlEOiQ.png",
+      "imdbRating": "7.3",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120903.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13804084",
+      "type": "movie",
+      "name": "Justice Society: World War II",
+      "releaseInfo": "2021",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "When the Flash finds himself dropped into the middle of World War II, he joins forces with Wonder Woman and her top-secret team known as the Justice Society of America.",
+      "background": "https://image.tmdb.org/t/p/original/8LHSDyRizQ4kQz5rEHPKyXPvMG3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4mRoKlppmVCwecl1ANn9ISIjVj2.png",
+      "imdbRating": "6.4",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13804084.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2866360",
+      "type": "movie",
+      "name": "Coherence",
+      "releaseInfo": "2014",
+      "genres": [
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Four couples gather for dinner the night a mysterious and powerful comet passes overhead.",
+      "background": "https://image.tmdb.org/t/p/original/cvGE73s935bXEAVt2W0zADPPegG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/49gHKjAe0oXzMaxGBRhHFFJ4CfQ.png",
+      "imdbRating": "7.1",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2866360.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1179794",
+      "type": "movie",
+      "name": "TiMER",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "When implanted in a person's wrist, a TiMER counts down to the day the wearer finds true love. But Oona O'Leary faces the rare dilemma of a blank TiMER. Her soul mate - whoever and wherever he is - has yet to have a TiMER implanted. Staring down the barrel of thirty and tired of waiting for her would-be life partner to get off the dime, Oona breaks her own rules and falls for Mikey, a charming and inappropriately young supermarket clerk with a countdown of four months.",
+      "background": "https://image.tmdb.org/t/p/original/fYrWYtAQoeW00vflpeVbvJjkEjb.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eRMAOoAzQpzwFnROrV4uWWRusi7.png",
+      "imdbRating": "6.4",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1179794.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4695012",
+      "type": "movie",
+      "name": "It Comes at Night",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Secure within a desolate home as an unnatural threat terrorizes the world, a man has established a tenuous domestic order with his wife and son, but this will soon be put to test when a desperate young family arrives seeking refuge.",
+      "background": "https://image.tmdb.org/t/p/original/6h9pjTsWzaUWuUszHHbeI1JWE1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rD6jzcQzqQBTbBLAFzEsnaNpZCV.png",
+      "imdbRating": "6.1",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4695012.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3450958",
+      "type": "movie",
+      "name": "War for the Planet of the Apes",
+      "releaseInfo": "2017",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Caesar and his apes are forced into a deadly conflict with an army of humans led by a ruthless Colonel. After the apes suffer unimaginable losses, Caesar wrestles with his darker instincts and begins his own mythic quest to avenge his kind. As the journey finally brings them face to face, Caesar and the Colonel are pitted against each other in an epic battle that will determine the fate of both their species and the future of the planet.",
+      "background": "https://image.tmdb.org/t/p/original/ulMscezy9YX0bhknvJbZoUgQxO5.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xgLWDAx4iZPoyhUYrFQyxxbNHTP.png",
+      "imdbRating": "7.4",
+      "runtime": "140 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3450958.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1483803",
+      "type": "movie",
+      "name": "Stargate SG-1: Children of the Gods",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "An alien similar to Ra appears out of the Stargate, killing five soldiers and kidnapping another, a year after the original Stargate mission. A new team is assembled, including some old members, and they go in search of the missing soldier in order to find out how Ra could still be alive. Meanwhile, the alien Goa'uld kidnap Sha're and Skaara, implanting them with symbiotes and making them Goa'uld hosts.",
+      "background": "https://image.tmdb.org/t/p/original/bEYwyRRZNCTpMgyxi0bO89O76W8.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1483803/img",
+      "imdbRating": "8.0",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1483803.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0407304",
+      "type": "movie",
+      "name": "War of the Worlds",
+      "releaseInfo": "2005",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Ray Ferrier is a divorced dockworker and less-than-perfect father. Soon after his ex-wife and her new husband drop off his teenage son and young daughter for a rare weekend visit, a strange and powerful lightning storm touches down.",
+      "background": "https://image.tmdb.org/t/p/original/bInicBgSHfQiWLbnRT5jxw9Grvm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uoc6Y77GtrLNgYzAlZCPkAHrlvI.png",
+      "imdbRating": "6.6",
+      "runtime": "117 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0407304.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15940132",
+      "type": "movie",
+      "name": "War Machine",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
+      "background": "https://image.tmdb.org/t/p/original/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/blz9cHsWGjt4abdqKDdZLQEczN8.png",
+      "imdbRating": "6.3",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15940132.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1318514",
+      "type": "movie",
+      "name": "Rise of the Planet of the Apes",
+      "releaseInfo": "2011",
+      "genres": [
+        "Animation",
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A highly intelligent chimpanzee named Caesar has been living a peaceful suburban life ever since he was born. But when he gets taken to a cruel primate facility, Caesar decides to revolt against those who have harmed him.",
+      "background": "https://image.tmdb.org/t/p/original/6cCF0KMUO2QmrVsQFujkQduREXX.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1SqeMqYkxWudb3obeysTpbxoI9d.png",
+      "imdbRating": "7.6",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1318514.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7589524",
+      "type": "movie",
+      "name": "Aniara",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "A ship carrying settlers to a new home on Mars after Earth is rendered uninhabitable is knocked off-course, causing the passengers to consider their place in the universe.",
+      "background": "https://image.tmdb.org/t/p/original/mz8xBEIl1l18e2ToNlV1Tt5HVmJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6ovbVY3wCez382f02ZHkZKqyYR8.png",
+      "imdbRating": "6.3",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7589524.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13623136",
+      "type": "movie",
+      "name": "The Guardians of the Galaxy Holiday Special",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "On a mission to make Christmas unforgettable for Quill, the Guardians head to Earth in search of the perfect present.",
+      "background": "https://image.tmdb.org/t/p/original/rfnmMYuZ6EKOBvQLp2wqP21v7sI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/utDENl1QHZ9HdtnCpekZswsFsCn.png",
+      "imdbRating": "6.9",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13623136.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0379786",
+      "type": "movie",
+      "name": "Serenity",
+      "releaseInfo": "2005",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A group of rebels travel the outskirts of space evading the sinister Alliance regime. Their lives of smuggling and cargo-running are interrupted by a psychic passenger who harbours a dangerous secret. Soon, the crew find themselves being pursued by an Alliance agent who will stop at nothing to find them.",
+      "background": "https://image.tmdb.org/t/p/original/3aGsZdB5ud6LmU9lppwTLh2fqH1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/88ogksqgyIzZtjldzq4JpqiuyGf.svg",
+      "imdbRating": "7.8",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0379786.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0418279",
+      "type": "movie",
+      "name": "Transformers",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Young teenager Sam Witwicky becomes involved in the ancient struggle between two extraterrestrial factions of transforming robots \u2013 the heroic Autobots and the evil Decepticons. Sam holds the clue to unimaginable power and the Decepticons will stop at nothing to retrieve it.",
+      "background": "https://image.tmdb.org/t/p/original/iCDMBi6WLjUBnt24dNwHqqF81UL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ozzvPYVLxYwXgspOrF5CyDP2A8S.png",
+      "imdbRating": "7.1",
+      "runtime": "144 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0418279.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1981115",
+      "type": "movie",
+      "name": "Thor: The Dark World",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Sci-Fi"
+      ],
+      "description": "Thor fights to restore order across the cosmos\u2026 but an ancient race led by the vengeful Malekith returns to plunge the universe back into darkness. Faced with an enemy that even Odin and Asgard cannot withstand, Thor must embark on his most perilous and personal journey yet, one that will reunite him with Jane Foster and force him to sacrifice everything to save us all.",
+      "background": "https://image.tmdb.org/t/p/original/5o88bbqcV5STn56jqOeovaaWbAE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/z9QOY91ablajk9tuBN6XO7I6GES.png",
+      "imdbRating": "6.7",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1981115.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1672218",
+      "type": "movie",
+      "name": "Doctor Who: A Christmas Carol",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Amy Pond and Rory Williams are trapped on a crashing space liner, and the only way the Eleventh Doctor can rescue them is to save the soul of a lonely old miser. But is Kazran Sardick, the richest man in Sardicktown, beyond redemption? And what is lurking in the fogs of Christmas Eve?",
+      "background": "https://image.tmdb.org/t/p/original/1qmefUkrzXW4XDKVtEGFFxHPBeI.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1672218/img",
+      "imdbRating": "8.5",
+      "runtime": "62 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1672218.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14230388",
+      "type": "movie",
+      "name": "Asteroid City",
+      "releaseInfo": "2023",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "In an American desert town circa 1955, the itinerary of a Junior Stargazer/Space Cadet convention is spectacularly disrupted by world-changing events.",
+      "background": "https://image.tmdb.org/t/p/original/dExUxMWt0UjS93waeCGYeDr1D7m.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dOs0HXN3USbO6WJBFUDXkMrXXkM.png",
+      "imdbRating": "6.4",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14230388.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1951266",
+      "type": "movie",
+      "name": "The Hunger Games: Mockingjay - Part 2",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "As the war between the Capitol and the districts reaches its peak, Katniss Everdeen embarks on a perilous mission to liberate Panem and confront President Snow. Joined by a team of trusted allies, she navigates deadly traps, shifting loyalties, and the heavy cost of rebellion, determined to bring freedom to her people and end the Hunger Games once and for all.",
+      "background": "https://image.tmdb.org/t/p/original/qVgLMRVNB5bHU0inmRa0ueShacN.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8oCA5IU0kAaBaFOz404s4Ro8p8l.png",
+      "imdbRating": "6.6",
+      "runtime": "137 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1951266.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1226681",
+      "type": "movie",
+      "name": "Pontypool",
+      "releaseInfo": "2009",
+      "genres": [
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "When disc jockey Grant Mazzy reports to his basement radio station in the Canadian town of Pontypool, he thinks it's just another day at work. But when he hears reports of a virus that turns people into zombies, Mazzy barricades himself in the radio booth and tries to figure out a way to warn his listeners about the virus and its unlikely mode of transmission.",
+      "background": "https://image.tmdb.org/t/p/original/yxBmRVQ2Sa6P5Acqu3Ts32QudZC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kearPB94ViZrhcxUQJMKmUSpm2z.png",
+      "imdbRating": "6.5",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1226681.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13270424",
+      "type": "movie",
+      "name": "Brian and Charles",
+      "releaseInfo": "2022",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "An endearing outlier, Brian lives alone in a Welsh valley, inventing oddball contraptions that seldom work. After finding a discarded mannequin head, Brian gets an idea. Three days, a washing machine, and sundry spare parts later, he\u2019s invented Charles, an artificially intelligent robot who learns English from a dictionary and proves a charming, cheeky companion. Before long, however, Charles also develops autonomy. Intrigued by the wider world \u2014 or whatever lies beyond the cottage where Brian has hidden him away \u2014 Charles craves adventure.",
+      "background": "https://image.tmdb.org/t/p/original/sT0c22syDUXXz85Gg0E7dzZzCaA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wY1sjUwUBG0G7aVyZGnsxuN6N87.png",
+      "imdbRating": "6.7",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13270424.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4815122",
+      "type": "movie",
+      "name": "Time Trap",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "A group of students become trapped inside a mysterious cave where they discover time passes differently underground than on the surface.",
+      "background": "https://image.tmdb.org/t/p/original/b99d8ye8eT5k0inDHhdqINkiFrd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6DqmnjcKCNYIDcsoxS1rE2ag70C.png",
+      "imdbRating": "6.2",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4815122.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0163025",
+      "type": "movie",
+      "name": "Jurassic Park III",
+      "releaseInfo": "2001",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In need of funds for research, Dr. Alan Grant accepts a large sum of money to accompany Paul and Amanda Kirby on an aerial tour of the infamous Isla Sorna. It isn't long before all hell breaks loose and the stranded wayfarers must fight for survival as a host of new -- and even more deadly -- dinosaurs try to make snacks of them.",
+      "background": "https://image.tmdb.org/t/p/original/8v8x4vVbRgrsdU3M4drnD7HQbfe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4FtcsSLKmuTKlL9IlHM5O0N8mFn.png",
+      "imdbRating": "6.0",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0163025.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1267379",
+      "type": "movie",
+      "name": "Dead Space: Downfall",
+      "releaseInfo": "2008",
+      "genres": [
+        "Animation",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "On a deep space mining mission to a remote planet, an ancient religious relic - thought to be proof of the existence of God - is unearthed and brought aboard. When the unholy artifact unleashes a long-dormant alien race, its glimpse of Heaven transforms the ship into a living Hell. A prequel to the events of the 2008 video game Dead Space.",
+      "background": "https://image.tmdb.org/t/p/original/aFnF8gvNedNWHoCNTjZWphebecd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/48jxo0czqowORcfynVKxzqhiwqP.png",
+      "imdbRating": "6.3",
+      "runtime": "74 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1267379.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6063090",
+      "type": "movie",
+      "name": "Light of My Life",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Parent and child journey through the outskirts of society a decade after a pandemic has wiped out half the world's population. As a father struggles to protect his child, their bond\u2014and the character of humanity\u2014is tested.",
+      "background": "https://image.tmdb.org/t/p/original/aBqbubKhglCkD8riJddlXsQDF2N.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/QX6nLR54UvSNlWBTkAntLFqGyE.png",
+      "imdbRating": "6.6",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6063090.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0770828",
+      "type": "movie",
+      "name": "Man of Steel",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.",
+      "background": "https://image.tmdb.org/t/p/original/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qBtAryVKg11iEOmxeb31fxIHuvN.png",
+      "imdbRating": "7.1",
+      "runtime": "143 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0770828.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5501104",
+      "type": "movie",
+      "name": "Border",
+      "releaseInfo": "2018",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "When a border guard with a sixth sense for identifying smugglers encounters the first person she cannot prove is guilty, she is forced to confront terrifying revelations about herself and humankind.",
+      "background": "https://image.tmdb.org/t/p/original/blHx3LrXsIfefFggOk4gjwdX73i.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/yc179qtuDc3FLlzKFRPEiRsM6wn.svg",
+      "imdbRating": "7.0",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5501104.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1061123",
+      "type": "movie",
+      "name": "Doctor Who: Voyage of the Damned",
+      "releaseInfo": "2007",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "When disaster hits the Titanic, the Doctor uncovers a threat to the whole human race. Battling alongside aliens, saboteurs, robot Angels and a new friend called Astrid, can he stop the Christmas inferno?",
+      "background": "https://image.tmdb.org/t/p/original/iQI6H6X2cmltgtzPrrXgnV7CwsF.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1061123/img",
+      "imdbRating": "7.6",
+      "runtime": "72 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1061123.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1650062",
+      "type": "movie",
+      "name": "Super 8",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In late 1970s Ohio, a group of friends filming a homemade zombie movie witness a devastating train derailment. Soon after, their quiet town is gripped by unexplained disappearances, strange phenomena, and a growing sense of fear, as they uncover that something terrifying has been set loose.",
+      "background": "https://image.tmdb.org/t/p/original/x6Dr9i6vhWICxs7hnX2BakcMtPd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gWuYqiYZ38fX4wUTq0UvwY5Eu7R.png",
+      "imdbRating": "7.0",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1650062.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1951265",
+      "type": "movie",
+      "name": "The Hunger Games: Mockingjay - Part 1",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After surviving the Quarter Quell, Katniss finds herself in the hidden stronghold of District 13, where the rebellion against the Capitol is gaining momentum. Struggling with the weight of becoming the symbol of resistance, she must navigate fragile alliances while trying to protect those she loves. As propaganda battles rage and Panem moves closer to full-scale war, Katniss is forced to confront the true cost of revolution.",
+      "background": "https://image.tmdb.org/t/p/original/lV1P1Q5gLDXVG1ZYCxZHStkcQC3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kQzZ9i5e2uHJ1ayT72Q4qetdnf2.png",
+      "imdbRating": "6.6",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1951265.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0893402",
+      "type": "movie",
+      "name": "Franklyn",
+      "releaseInfo": "2008",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Set between the parallel worlds of contemporary London and the futuristic faith dominated metropolis of Meanwhile City, Franklyn weaves a tale of four souls, whose lives are intertwined by fate, romance and tragedy. As these worlds collide, a single bullet determines the destiny of these four characters.",
+      "background": "https://image.tmdb.org/t/p/original/6hQgTpZVNHrLafE6IeSAoThQwkH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zrM9CHVFzFp3ziDaIZZwxx7vOU4.png",
+      "imdbRating": "6.0",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0893402.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0439815",
+      "type": "movie",
+      "name": "Slither",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "A small town is taken over by an alien plague, turning residents into zombies and all forms of mutant monsters.",
+      "background": "https://image.tmdb.org/t/p/original/wd0bjZUmaa4doKwDnKn3ldXDha9.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/veZb2qlNW3ChSimNRcs7C7dALED.svg",
+      "imdbRating": "6.5",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0439815.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3469416",
+      "type": "movie",
+      "name": "Doctor Who: Deep Breath",
+      "releaseInfo": "2014",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "The newly-regenerated Doctor arrives in Victorian London, and Clara Oswald struggles to embrace the man he has become. All the while, they reunite with the Paternoster Gang to investigate a series of combustions that have been occurring all around the city.",
+      "background": "https://image.tmdb.org/t/p/original/8PIypV3aPk5Pfs5W08qsmUQ5bGn.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt3469416/img",
+      "imdbRating": "7.8",
+      "runtime": "76 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3469416.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8399288",
+      "type": "movie",
+      "name": "Memoria",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "After hearing a loud 'bang' at daybreak, a Scottish woman begins experiencing a mysterious sensory syndrome while traversing the jungles of Colombia.",
+      "background": "https://image.tmdb.org/t/p/original/nvTD2DO96mEwOga34lQZgBKpdEQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8xHKgioIRzjoP2klO0a6SMzGJ9l.png",
+      "imdbRating": "6.4",
+      "runtime": "136 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8399288.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1228705",
+      "type": "movie",
+      "name": "Iron Man 2",
+      "releaseInfo": "2010",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "With the world now aware of his dual life as the armored superhero Iron Man, billionaire inventor Tony Stark faces pressure from the government, the press and the public to share his technology with the military. Unwilling to let go of his invention, Stark, with Pepper Potts and James 'Rhodey' Rhodes at his side, must forge new alliances \u2013 and confront powerful enemies.",
+      "background": "https://image.tmdb.org/t/p/original/7lmBufEG7P7Y1HClYK3gCxYrkgS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/e7jxjQ7zFnCaTSMuZGlMXmmrmA1.png",
+      "imdbRating": "6.9",
+      "runtime": "124 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1228705.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1374992",
+      "type": "movie",
+      "name": "Upside Down",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In an alternate universe where twinned worlds have opposite gravities, a young man battles interplanetary prejudice and the laws of physics in his quest to reunite with the long-lost girl of his dreams in this visually stunning romantic adventure that poses the question: what if love was stronger than gravity?",
+      "background": "https://image.tmdb.org/t/p/original/sKWh9hF0ekVhHHyGuJwdA3fnMGZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/n0KT678hKSnacZjIFjOf862dSzw.png",
+      "imdbRating": "6.3",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1374992.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6087226",
+      "type": "movie",
+      "name": "Coma",
+      "releaseInfo": "2020",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "A young and talented architect comes to his senses after a horrific accident only to find himself in the odd dystopian world. A world that is filled with the memories of all current coma patients. Just like a human memory this world is fragmental, chaotic and unstable. This is COMA: icecaps, rivers and cities can all exist in a space of a single room and laws of physics are no longer laws as they can be bent.",
+      "background": "https://image.tmdb.org/t/p/original/ozUfK85XsZE6pQnU9vuz3vDADIJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gaLsBJEBkH0yBKNsJy3urW8esSp.png",
+      "imdbRating": "6.3",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6087226.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1321969",
+      "type": "movie",
+      "name": "Doctor Who: The Next Doctor",
+      "releaseInfo": "2008",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "The Doctor arrives in Victorian London. It's Christmas, but snow isn't the only thing descending on the tranquil and jubilant civilization, as familiar silver giants from an alternate reality are amassing in numbers. The Cybermen are on the move again, and the only beings who can stop them are the Doctor and... another Doctor?",
+      "background": "https://image.tmdb.org/t/p/original/lbjFL4zFzloqZPySgoIDuWgLzto.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1321969/img",
+      "imdbRating": "7.4",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1321969.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1790864",
+      "type": "movie",
+      "name": "The Maze Runner",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A teenager with no memory of his past finds himself among a group of boys living in a walled enclosure surrounded by a massive, ever-changing maze. As he struggles to adapt to their rules and society, he begins to uncover clues that may lead to escape and the truth behind their confinement.",
+      "background": "https://image.tmdb.org/t/p/original/eTlcNXGv32zkVI7ZDHhfeaKHXKQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mBzSW4vQJOkRbN9L1siz3VvZTzT.png",
+      "imdbRating": "6.8",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1790864.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2649554",
+      "type": "movie",
+      "name": "Midnight Special",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A father and son go on the run after the dad learns his child possesses special powers.",
+      "background": "https://image.tmdb.org/t/p/original/23COMNwqP8q4rWPtLGTBuCD3LnT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oT2oboDD8QgS8mzsnjJZawiE5uA.png",
+      "imdbRating": "6.6",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2649554.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3289728",
+      "type": "movie",
+      "name": "Equals",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "A futuristic love story set in a world where emotions have been eradicated.",
+      "background": "https://image.tmdb.org/t/p/original/jdaZ4QUC3YajBIUrqwdxv5YasD3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rGFisrlvQbEQH0U0RRw0K3NE6o3.png",
+      "imdbRating": "6.0",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3289728.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2051879",
+      "type": "movie",
+      "name": "Europa Report",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A crew travels to Europa, Jupiter\u2019s icy moon, to investigate signs of life in its subsurface ocean, but disaster cuts them off from Earth, leading to a tense and dangerous exploration.",
+      "background": "https://image.tmdb.org/t/p/original/9qngWwy9ijFgpz8JqdadOSgKcWR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/adknvDZWMZSYe89CcquazFKt7op.png",
+      "imdbRating": "6.4",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2051879.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0991178",
+      "type": "movie",
+      "name": "Battlestar Galactica: Razor",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "The history and adventures of the Battlestar Pegasus, from shortly before the Cylon invasion to shortly after Lee Adama is made commander. The story is told through the eyes of and largely focuses on one particular member of Pegasus's crew, Kendra Shaw.",
+      "background": "https://image.tmdb.org/t/p/original/eij2EOXCmX8wqmwH7ppd5nCzErz.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1n44ZZ43zNA3Izx4SVMydEqbpyy.png",
+      "imdbRating": "7.6",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0991178.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0371724",
+      "type": "movie",
+      "name": "The Hitchhiker's Guide to the Galaxy",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Mere seconds before the Earth is to be demolished by an alien construction crew, Arthur Dent is swept off the planet by his friend Ford Prefect, a researcher penning a new edition of \"The Hitchhiker's Guide to the Galaxy.\"",
+      "background": "https://image.tmdb.org/t/p/original/1xl1CkAdUdBF9ZjO4N3BZBxpI0h.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cebMKQPbMAeOoF6mgPCpxJUlqAZ.png",
+      "imdbRating": "6.7",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0371724.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15552142",
+      "type": "movie",
+      "name": "Caddo Lake",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "When an 8-year-old girl mysteriously vanishes on Caddo Lake, a series of past deaths and disappearances begin to link together, forever altering a broken family\u2019s history.",
+      "background": "https://image.tmdb.org/t/p/original/jcpUCn3oFKitAnbwosoPqaMFccj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uXGJSmW6T1Qfe3UvTStN0zJQ90C.png",
+      "imdbRating": "6.8",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15552142.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1213663",
+      "type": "movie",
+      "name": "The World's End",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Five friends who reunite in an attempt to top their epic pub crawl from 20 years earlier unwittingly become humankind's only hope for survival.",
+      "background": "https://image.tmdb.org/t/p/original/stAPkorBeBkvEZ6DQs30Ke4cPyr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/chGgbg1rB4Sgf9UYwomoaDQRi8p.png",
+      "imdbRating": "6.9",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1213663.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2986512",
+      "type": "movie",
+      "name": "Doctor Who: The Time of the Doctor",
+      "releaseInfo": "2013",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Orbiting a quiet backwater planet, the massed forces of the universe's deadliest species gather, drawn to a mysterious message that echoes out to the stars. And amongst them, the Doctor. Rescuing Clara from a family Christmas dinner, the Time Lord and his best friend must learn what this enigmatic signal means for his own fate and that of the universe.",
+      "background": "https://image.tmdb.org/t/p/original/1a1ZpkbE5IkjWnALugYjiU2qij3.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt2986512/img",
+      "imdbRating": "8.4",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2986512.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0120912",
+      "type": "movie",
+      "name": "Men in Black II",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "Kay and Jay reunite to provide our best, last and only line of defense against a sinister seductress who levels the toughest challenge yet to the MIB's untarnished mission statement \u2013 protecting Earth from the scum of the universe. It's been four years since the alien-seeking agents averted an intergalactic disaster of epic proportions. Now it's a race against the clock as Jay must convince Kay \u2013 who not only has absolutely no memory of his time spent with the MIB, but is also the only living person left with the expertise to save the galaxy \u2013 to reunite with the MIB before the earth submits to ultimate destruction.",
+      "background": "https://image.tmdb.org/t/p/original/o1l6OCqA3pYDZHIc5L1s7CEzCMv.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fjIxz8laWR3WJsxMpsnXeFnq5Sb.png",
+      "imdbRating": "6.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120912.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0405296",
+      "type": "movie",
+      "name": "A Scanner Darkly",
+      "releaseInfo": "2006",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "An undercover cop in a not-too-distant future becomes involved with a dangerous new drug and begins to lose his own identity as a result.",
+      "background": "https://image.tmdb.org/t/p/original/8e6wpVNmlP2rIwJ1iGCYjicQz7T.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/o3BLZF78VicXtTyOp7JuBq5DwP5.png",
+      "imdbRating": "7.0",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0405296.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1998643",
+      "type": "movie",
+      "name": "Doctor Who: The Doctor, the Widow and the Wardrobe",
+      "releaseInfo": "2011",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "It's Christmas Eve, 1938, when Madge Arwell comes to the aid of an injured Spaceman Angel as she cycles home. He promises to repay her kindness - all she has to do is make a wish.",
+      "background": "https://image.tmdb.org/t/p/original/boNaEszXjsJbItM4SYJrWizSRUb.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1998643/img",
+      "imdbRating": "7.1",
+      "runtime": "59 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1998643.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13087796",
+      "type": "movie",
+      "name": "I'm Your Man",
+      "releaseInfo": "2021",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "Alma is a scientist coerced into participating in an extraordinary study in order to obtain research funds for her work. For three weeks, she has to live with a humanoid robot tailored to her character and needs, whose artificial intelligence is designed to be the perfect life partner for her. Enter Tom, a machine in human form in a class of its own, created solely to make her happy.",
+      "background": "https://image.tmdb.org/t/p/original/5AlTT97P209obOB9zRoyYDrzLkZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pLYlJu3nsxyXvRN07rcwo9ScnSf.png",
+      "imdbRating": "7.0",
+      "runtime": "108 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13087796.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1483025",
+      "type": "movie",
+      "name": "Planet Hulk",
+      "releaseInfo": "2010",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "When the Hulk's presence on Earth becomes too great a risk, the Illuminati trick him to board a shuttle destined for a planet where he will be able to live in peace, and launch it into space. The Hulk's struggle to escape causes the shuttle to malfunction and crash land on the planet Sakaar, however, where he is sold into slavery and trained as a gladiator.",
+      "background": "https://image.tmdb.org/t/p/original/bXpGsWpNuIL1GfxU9oakKv2a0Dx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dSJ0Ezz1Ow7tUtXf6ClyVlGtfz.png",
+      "imdbRating": "6.7",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1483025.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0369610",
+      "type": "movie",
+      "name": "Jurassic World",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Twenty-two years after the events of Jurassic Park, Isla Nublar now features a fully functioning dinosaur theme park, Jurassic World, as originally envisioned by John Hammond.",
+      "background": "https://image.tmdb.org/t/p/original/dF6FjTZzRTENfB4R17HDN20jLT2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vleUbBFlEGdxaazvzBMoZ5dHDoY.png",
+      "imdbRating": "6.9",
+      "runtime": "124 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0369610.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35340614",
+      "type": "movie",
+      "name": "The Blue Trail",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "To maximize economic productivity, the Brazilian government orders elderly people to move to remote housing colonies. A 77-year-old woman refuses and embarks on a journey through the Amazon that will change her destiny forever.",
+      "background": "https://image.tmdb.org/t/p/original/Am2T4CauyiYXyGGFiOccMm7rcVr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gPsMYw460TQbgPGQaeIbjQkWKmn.png",
+      "imdbRating": "7.0",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35340614.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21308888",
+      "type": "movie",
+      "name": "Paradise",
+      "releaseInfo": "2023",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A man sees the dark side of the time-manipulating biotech company he works for when a crushing debt forces his wife to give up 40 years of her own life.",
+      "background": "https://image.tmdb.org/t/p/original/df8ya9FKghk0U45G2nJru6ZOuUK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wsFNOxqBMedYcF7Zhto6y20pXCZ.png",
+      "imdbRating": "6.3",
+      "runtime": "117 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21308888.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2106651",
+      "type": "movie",
+      "name": "Spectral",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "A special-ops team is dispatched to fight supernatural beings that have taken over a European city.",
+      "background": "https://image.tmdb.org/t/p/original/cBrzOqgAJv1YG4Jww9dt1B54Sv8.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cMAgLV9Gu5nZgxKjAcsFxp6wXPy.png",
+      "imdbRating": "6.3",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2106651.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0910554",
+      "type": "movie",
+      "name": "Frequently Asked Questions About Time Travel",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "Follows three social outcasts -- two geeks and a cynic -- as they attempt to navigate a time-travel conundrum in the middle of a British pub.",
+      "background": "https://image.tmdb.org/t/p/original/hw3XpVWJ0XJlnevjpDHIHO2bY7p.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5y1W01IkQa9e6JGOWr8WSyT6fjT.png",
+      "imdbRating": "6.9",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0910554.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8633464",
+      "type": "movie",
+      "name": "After Yang",
+      "releaseInfo": "2022",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "When his young daughter's beloved companion \u2014 an android named Yang \u2014 malfunctions, Jake searches for a way to repair him. In the process, Jake discovers the life that has been passing in front of him, reconnecting with his wife and daughter across a distance he didn't know was there.",
+      "background": "https://image.tmdb.org/t/p/original/2kj6FOo0B9NtCen1Ta7LoaPW9wG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rMeqoccEKc1uNmQlFHa0ok2VJRU.png",
+      "imdbRating": "6.6",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8633464.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1470827",
+      "type": "movie",
+      "name": "Monsters",
+      "releaseInfo": "2010",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Six years ago NASA discovered the possibility of alien life within our solar system. A probe was launched to collect samples, but crashed upon re-entry over Central America. Soon after, new life forms began to appear and half of Mexico was quarantined as an infected zone. Today, the American and Mexican military still struggle to contain \"the creatures,\" while a journalist agrees to escort a shaken tourist through the infected zone in Mexico to the safety of the U.S. border.",
+      "background": "https://image.tmdb.org/t/p/original/imiBIsvNU3TbMB3sbqKanKODS33.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hgqG6e3AQg6RKTFbAupY9obAUhg.png",
+      "imdbRating": "6.3",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1470827.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1971325",
+      "type": "movie",
+      "name": "Automata",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Jacq Vaucan, an insurance agent of ROC robotics corporation, routinely investigates the case of manipulating a robot. What he discovers will have profound consequences for the future of humanity.",
+      "background": "https://image.tmdb.org/t/p/original/kVChi7qHX9UMcpAh7J6fGBCCH2c.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jQ8TLJDrnFFMAYtCZy5QVhnHKtV.png",
+      "imdbRating": "6.0",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1971325.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2268458",
+      "type": "movie",
+      "name": "These Final Hours",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "With the end of the world only hours away, self-absorbed James heads to the ultimate party-to-end-all-parties. On his way there, he saves the life of a young girl named Rose who is searching desperately for her missing father. This simple act sets James on a path to redemption.",
+      "background": "https://image.tmdb.org/t/p/original/gWq9lRzvjNEhFW5P0FNLfh21hE4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cLjkm5Va94PsaSms5CB7Pg8WJb3.png",
+      "imdbRating": "6.6",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2268458.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8664988",
+      "type": "movie",
+      "name": "The Blackout",
+      "releaseInfo": "2019",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Contact between most towns on Earth has been severed. A small ring-like area in Eastern Europe still has electricity, and maybe even life is being reported from space. What military forces find outside the ring is shocking.",
+      "background": "https://image.tmdb.org/t/p/original/4phMeITqEnShF5C3ZD0Q8YQFMAB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7wZWiQQBpsAN2DHV9M3Nn4iiJzz.png",
+      "imdbRating": "6.0",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8664988.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2333804",
+      "type": "movie",
+      "name": "The Zero Theorem",
+      "releaseInfo": "2013",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "A computer hacker's goal to discover the reason for human existence continually finds his work interrupted thanks to the Management; this time, they send a teenager and lusty love interest to distract him.",
+      "background": "https://image.tmdb.org/t/p/original/6RcWkHz1LT8wJBlAwYRoq2nOzG6.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rUrMP4ZxK3oWJP0eaxVRoaqS7dF.png",
+      "imdbRating": "6.0",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2333804.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14145426",
+      "type": "movie",
+      "name": "Beavis and Butt-Head Do the Universe",
+      "releaseInfo": "2022",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "In 1998, Beavis and Butt-Head are sentenced to Space Camp by a \u201ccreative\u201d judge. Their obsession with a docking simulator (huh huh) leads to a trip on the Space Shuttle, with predictably disastrous results. After going through a black hole, they re-emerge in our time, where they look for love, misuse iPhones, and are hunted by the Deep State. Spoiler: They don\u2019t score.",
+      "background": "https://image.tmdb.org/t/p/original/35xpwiUhgdXofUZe9RCtk0jn6RW.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9gFuDspldq8dI6n2tp1cvrrCdwr.png",
+      "imdbRating": "7.0",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14145426.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4701546",
+      "type": "movie",
+      "name": "Doctor Who: The Husbands of River Song",
+      "releaseInfo": "2015",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "It\u2019s Christmas Day on a remote human colony and the Doctor is hiding from Christmas Carols and Comedy Antlers. But when a crashed spaceship calls upon the Doctor for help, he finds himself recruited into River Song\u2019s squad and hurled into a fast and frantic chase across the galaxy. King Hydroflax is furious, and his giant Robot bodyguard is out-of-control and coming for them all! Will Nardole survive? And when will River Song work out who the Doctor is? All will be revealed on a starliner full of galactic super-villains and a destination the Doctor has been avoiding for a very long time.",
+      "background": "https://image.tmdb.org/t/p/original/gXIcwtfL9vFdYDTNnoQLSzIYiOC.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt4701546/img",
+      "imdbRating": "8.5",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4701546.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34548722",
+      "type": "movie",
+      "name": "Sore: A Wife from the Future",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "A young man living alone in Croatia encounters a woman who claims to be his wife from the future, sent on a mission to help him correct his bad habits and improve his lifestyle.",
+      "background": "https://image.tmdb.org/t/p/original/qSn03vfLRhsaje74b6B2d3vZEcU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/slPbUWoZciFznczOo0mn0ZFxxXr.png",
+      "imdbRating": "7.5",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34548722.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2209764",
+      "type": "movie",
+      "name": "Transcendence",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Two leading computer scientists work toward their goal of Technological Singularity, as a radical anti-technology organization fights to prevent them from creating a world where computers can transcend the abilities of the human brain.",
+      "background": "https://image.tmdb.org/t/p/original/ypuD6ZsupyVV1ElNSIPz2BooIlX.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/A2gZxelAHHfWJMfh7mSQziX0FSe.png",
+      "imdbRating": "6.2",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2209764.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7542168",
+      "type": "movie",
+      "name": "Doctor Who: The Woman Who Fell to Earth",
+      "releaseInfo": "2018",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In a South Yorkshire city, Ryan Sinclair, Yasmin Khan and Graham O'Brien are about to have their lives changed forever, as a mysterious woman, unable to remember her own name, falls from the night sky. Can they believe a word she says? And can she help solve the strange events taking place across the city?",
+      "background": "https://image.tmdb.org/t/p/original/jSbiqxdDrabFM1hD1JIrVkZtx66.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt7542168/img",
+      "imdbRating": "6.9",
+      "runtime": "64 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7542168.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5397194",
+      "type": "movie",
+      "name": "Anon",
+      "releaseInfo": "2018",
+      "genres": [
+        "Crime",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Set in a near-future world where there is no privacy, ignorance or anonymity, our private memories are recorded and crime almost ceases to exist. In trying to solve a series of unsolved murders, Sal Frieland stumbles onto a young woman who appears to have subverted the system and disappeared. She has no identity, no history and no record. Sal realizes it may not be the end of crime but the beginning. Known only as 'The Girl', Sal must find her before he becomes the next victim.",
+      "background": "https://image.tmdb.org/t/p/original/uugcOIfnh8Gz0nxUbduWCoxjWct.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3yuOHtGgXtlty6hoxXZxl6FV9Uy.png",
+      "imdbRating": "6.1",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5397194.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1055369",
+      "type": "movie",
+      "name": "Transformers: Revenge of the Fallen",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Sam Witwicky leaves the Autobots behind for a normal life. But when his mind is filled with cryptic symbols, the Decepticons target him and he is dragged back into the Transformers' war.",
+      "background": "https://image.tmdb.org/t/p/original/bH1bhjn37uA1zOPvyHbzJSvza7v.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cLObLlWFnLk5QNFPM0gQduS3Vj3.png",
+      "imdbRating": "6.0",
+      "runtime": "150 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1055369.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5163494",
+      "type": "movie",
+      "name": "Doctor Who: The Return of Doctor Mysterio",
+      "releaseInfo": "2016",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "When brain-swapping aliens attack New York, the Doctor and Nardole link up with an investigative reporter and a mysterious masked superhero known only as the Ghost. Can the Doctor save Manhattan? And what will be revealed when we see behind the mask?",
+      "background": "https://image.tmdb.org/t/p/original/gCcOOrGwCUjIDwO5GUodC5QlcMq.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt5163494/img",
+      "imdbRating": "7.3",
+      "runtime": "62 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5163494.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1300854",
+      "type": "movie",
+      "name": "Iron Man 3",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Plagued with worry and insomnia since saving New York from destruction, Tony Stark, now, is more dependent on the suits that give him his Iron Man persona\u2014so much so that every aspect of his life is affected, including his relationship with Pepper. After a malevolent enemy known as the Mandarin reduces his personal world to rubble, Tony must rely solely on instinct and ingenuity to avenge his losses and protect the people he loves, as he begins an odyssey of rebuilding and retribution.",
+      "background": "https://image.tmdb.org/t/p/original/iVped1djsF0tvGkvnHbzsE3ZPTF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3Vo0tJwLjkSYhEKLmdEhm4CuRqk.png",
+      "imdbRating": "7.1",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1300854.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0413300",
+      "type": "movie",
+      "name": "Spider-Man 3",
+      "releaseInfo": "2007",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "Peter Parker finally has the girl of his dreams, Mary Jane Watson, and New York City is in the throes of Spider-mania! But when a strange alien symbiote turns Spider-Man's suit black, his darkest demons come to light changing Spider-Man inside as well as out. Spider-Man is in for the fight of his life against a lethal mix of villains - the deadly Sandman, Venom, and the New Goblin - as well as the enemy within himself.",
+      "background": "https://image.tmdb.org/t/p/original/FfAU0PUs8AJkMU2VbkVNFtRXR4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2qYEAMvFqhDBpqMj2DHcTEv6yt3.png",
+      "imdbRating": "6.3",
+      "runtime": "139 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0413300.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6010628",
+      "type": "movie",
+      "name": "Zoe",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "Two colleagues at a revolutionary research lab design technology to improve and perfect romantic relationships. As their work progresses, their discoveries become more profound.",
+      "background": "https://image.tmdb.org/t/p/original/7RIYU3mMHiK0QzMP8hG6IX4Sntl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8nA8ANWJHEXfaGqCE5v6t7hnX90.png",
+      "imdbRating": "6.1",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6010628.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0462465",
+      "type": "movie",
+      "name": "Outlander",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Sci-Fi"
+      ],
+      "description": "During the reign of the Vikings, a man from another world crash-lands on Earth, bringing with him an alien predator. The man must fuse his advanced technology with the weaponry of the vikings to fight the monster.",
+      "background": "https://image.tmdb.org/t/p/original/3b973tk8kA9tiY85ppxPxpXIrP3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7WVEXrwAaRxv5iiONWrXaw5YTcy.png",
+      "imdbRating": "6.2",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0462465.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6697582",
+      "type": "movie",
+      "name": "Arif V 216",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Sci-Fi"
+      ],
+      "description": "After 8 years, Arif's old friend 216 from planet GORA pays a visit to Earth.Together they go on a quest where they'll be visiting 60's.",
+      "background": "https://image.tmdb.org/t/p/original/xwBMzAq3JFO4U7aSvAng9jcoZyH.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt6697582/img",
+      "imdbRating": "6.9",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6697582.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5968394",
+      "type": "movie",
+      "name": "Captive State",
+      "releaseInfo": "2019",
+      "genres": [
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Nearly a decade after occupation by an extraterrestrial force, the lives of a Chicago neighborhood on both sides of the conflict are explored. In a working-class Chicago neighborhood occupied by an alien force for nine years, increased surveillance and the restriction of civil rights have given rise to an authoritarian system -- and dissent among the populace.",
+      "background": "https://image.tmdb.org/t/p/original/xnz8kkRvqpzzDbRXONwVEjT78t7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8PfCMwslZ7f1TQ4W5yl3DtPpoF2.png",
+      "imdbRating": "6.0",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5968394.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2224455",
+      "type": "movie",
+      "name": "Superman vs. The Elite",
+      "releaseInfo": "2012",
+      "genres": [
+        "Animation",
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "The Man of Steel finds himself outshone by a new team of ruthless superheroes who hold his idealism in contempt.",
+      "background": "https://image.tmdb.org/t/p/original/mBwnZsZj6W0Gm1sUQDkUQEdY9lT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/nIlw6qMID2XPyp9JlkL72xsFYWq.png",
+      "imdbRating": "7.0",
+      "runtime": "76 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2224455.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0212720",
+      "type": "movie",
+      "name": "A.I. Artificial Intelligence",
+      "releaseInfo": "2001",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "David, a robotic boy\u2014the first of his kind programmed to love\u2014is adopted as a test case by a Cybertronics employee and his wife. Though he gradually becomes their child, a series of unexpected circumstances make this life impossible for David.",
+      "background": "https://image.tmdb.org/t/p/original/2tQ0Uhav10ay7jOX6QoqvbtGljB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xBtDksUd6ez4NQ04RWyaqUWYIwM.png",
+      "imdbRating": "7.2",
+      "runtime": "146 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0212720.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0469263",
+      "type": "movie",
+      "name": "The Astronaut Farmer",
+      "releaseInfo": "2007",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Texan Charles Farmer left the Air Force as a young man to save the family ranch when his dad died. Like most American ranchers, he owes his bank. Unlike most, he's an astrophysicist with a rocket in his barn - one he's built and wants to take into space. It's his dream. The FBI puts him under surveillance when he tries to buy rocket fuel, and the FAA stalls him when he files a flight plan \u2013 but Charles is undeterred.",
+      "background": "https://image.tmdb.org/t/p/original/l4hWbdxXompHvLIR0bl3m3WromI.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0469263/img",
+      "imdbRating": "6.3",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0469263.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt10985510",
+      "type": "movie",
+      "name": "Superman: Red Son",
+      "releaseInfo": "2020",
+      "genres": [
+        "Animation",
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "Set in the thick of the Cold War, Red Son introduces us to a Superman who landed in the USSR during the 1950s and grows up to become a Soviet symbol that fights for the preservation of Stalin\u2019s brand of communism.",
+      "background": "https://image.tmdb.org/t/p/original/uehwVV9xuALZ2SXeHGiX4Ay5dR7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tiGAtmneEien21ON4pd1rtDIU0W.png",
+      "imdbRating": "6.4",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10985510.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6675244",
+      "type": "movie",
+      "name": "Transit",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "In an attempt to flee Nazi-occupied France, Georg assumes the identity of a dead author but soon finds himself stuck in Marseilles, where he falls in love with Maria, a young woman searching for her missing husband.",
+      "background": "https://image.tmdb.org/t/p/original/qBR2L2hpQ8lgslpRiT4gU8IqFnv.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt6675244/img",
+      "imdbRating": "6.9",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6675244.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1216520",
+      "type": "movie",
+      "name": "Womb",
+      "releaseInfo": "2010",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "A woman's consuming love forces her to bear the clone of her dead beloved. From his infancy to manhood, she faces the unavoidable complexities of her controversial decision.",
+      "background": "https://image.tmdb.org/t/p/original/dFBua0bSUCQgsrUgqRuiJHp3ZjS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8WrbCGVN8lA30eNhRbWDIqc0N1C.png",
+      "imdbRating": "6.3",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1216520.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1821641",
+      "type": "movie",
+      "name": "The Congress",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "An aging, out-of-work actress accepts one last job, though the consequences of her decision affect her in ways she didn't consider.",
+      "background": "https://image.tmdb.org/t/p/original/c1nCz7PEip3YeqT7R4I8Toc3FOw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/y4e4hcnxqR24SGz4F1bMLYJbhaf.png",
+      "imdbRating": "6.4",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1821641.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2084989",
+      "type": "movie",
+      "name": "Upstream Color",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "A man and woman are drawn together, entangled in the lifecycle of an ageless organism. Identity becomes an illusion as they struggle to assemble the loose fragments of wrecked lives.",
+      "background": "https://image.tmdb.org/t/p/original/s1DqTGJ96V0Q8YxL9GZVkJi48jZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rbXG1ak0vUWKQfSbCCSALeWAHW7.png",
+      "imdbRating": "6.5",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2084989.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3479316",
+      "type": "movie",
+      "name": "Parallels",
+      "releaseInfo": "2015",
+      "genres": [
+        "Action",
+        "Sci-Fi"
+      ],
+      "description": "An underground MMA fighter must confront his sister and his past in an adventure through parallel universes",
+      "background": "https://image.tmdb.org/t/p/original/4GbCLy8uia4nwc39CHOT0XHjnpY.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt3479316/img",
+      "imdbRating": "6.0",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3479316.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1298554",
+      "type": "movie",
+      "name": "EVA",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "In 2041, humans live side-by-side with robots and androids. A well-known cybernetic engineer, Alex Garel, returns to his hometown to create a new model of robot child.",
+      "background": "https://image.tmdb.org/t/p/original/dOeQPKVa9verEARmAzzZd9qb5tp.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1298554/img",
+      "imdbRating": "6.6",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1298554.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6290798",
+      "type": "movie",
+      "name": "UFO",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A college student, who sees a UFO, uses his exceptional math skills to investigate the sighting with his friends while the FBI follows closely behind.",
+      "background": "https://image.tmdb.org/t/p/original/s5Dz4TsaW5jyLw5GS73jgqgwHsZ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/Aa5PRASweNpFD15BXsC6pqTSxYn.png",
+      "imdbRating": "6.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6290798.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1757746",
+      "type": "movie",
+      "name": "Extracted",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Thomas Jacobs invents a way to watch people's memories from the inside. Going against his morals, he accepts an offer to enter a heroin addict's memories to literally see if he committed a crime. However,a malfunction causes his consciousness to become trapped inside the criminal's mind. He remains a prisoner in the addict's memories for more than four years until he discovers the possibility of escape.",
+      "background": "https://image.tmdb.org/t/p/original/WvmaStQ8bInvgFeViOgIBPTDM0.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1757746/img",
+      "imdbRating": "6.4",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1757746.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1527186",
+      "type": "movie",
+      "name": "Melancholia",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "Two sisters find their already strained relationship challenged as a mysterious new planet threatens to collide with Earth.",
+      "background": "https://image.tmdb.org/t/p/original/qzrS5ShZZPsPdhM5ZbcQKG7fwFo.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vii8T3VOzggEh67sX81tIgr79Dz.png",
+      "imdbRating": "7.1",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1527186.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2580382",
+      "type": "movie",
+      "name": "The Survivalist",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "In a time of starvation, a survivalist lives off a small plot of land hidden deep in forest. When two women seeking food and shelter discover his farm, he finds his existence threatened.",
+      "background": "https://image.tmdb.org/t/p/original/9uNxv66tEPnzsKCDPzcIK0ZIgVB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qsIrpjjRFnqn64015J4Tdlphwyp.png",
+      "imdbRating": "6.4",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2580382.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0827573",
+      "type": "movie",
+      "name": "Doctor Who: The Runaway Bride",
+      "releaseInfo": "2006",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Sci-Fi"
+      ],
+      "description": "A young bride in the midst of her wedding finds herself mysteriously transported to the TARDIS. The Doctor must discover what her connection is with the Empress of the Racnoss's plan to destroy the world.",
+      "background": "https://image.tmdb.org/t/p/original/13qDzilftzRZMUEHcpi57VLqNPw.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0827573/img",
+      "imdbRating": "7.6",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0827573.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2331047",
+      "type": "movie",
+      "name": "Rememory",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi"
+      ],
+      "description": "The widow of a wise professor stumbles upon one of his inventions that's able to record and play a person's memory.",
+      "background": "https://image.tmdb.org/t/p/original/3vSrGsnMjzAycIU80udh7NFAJkP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hwzUxX7if8Ux0BPqsgkxAjwQQL5.png",
+      "imdbRating": "6.1",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2331047.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1592525",
+      "type": "movie",
+      "name": "Lockout",
+      "releaseInfo": "2012",
+      "genres": [
+        "Action",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Set in the near future, Lockout follows a falsely convicted ex-government agent , whose one chance at obtaining freedom lies in the dangerous mission of rescuing the President's daughter from rioting convicts at an outer space maximum security prison.",
+      "background": "https://image.tmdb.org/t/p/original/iN68wpJYwZ6NwQwYMlrPNtJUBxM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oTTXvirygnVuvEkY6jAfgzw0Yzl.png",
+      "imdbRating": "6.1",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1592525.jpg?fallback=true",
+      "posterShape": "poster"
     }
   ]
 }
