@@ -1,173 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43622611",
-      "type": "movie",
-      "name": "A Christmas Ornament to Remember",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "A big city veterinarian rushes home to help her family recover from a devastating storm and save the tree lighting, but finds her mission complicated when a mysterious Christmas ornament arrives and sets her back on a path back to love.",
-      "background": "https://live.metahub.space/background/medium/tt43622611/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43622611/img",
-      "imdbRating": "5.9",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43622611.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42916727",
-      "type": "movie",
-      "name": "Sins of an Amish Husband",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "Sarah is a devout Amish woman who suspects foul play after her sister, Ida, dies in a mysterious barn fire. Driven to protect her young nephew, Sarah begins investigating her brother-in-law.",
-      "background": "https://live.metahub.space/background/medium/tt42916727/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42916727/img",
-      "imdbRating": "6.3",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42916727.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43662087",
-      "type": "movie",
-      "name": "Holiday Touchdown: A Bears Love Story",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "A Chicago firefighter seeks media coverage for his grandmother's 500th Bears game attendance. When a reporter is assigned to the story, romance develops between them.",
-      "background": "https://images.metahub.space/background/medium/tt43662087/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43662087/img",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43662087.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41835771",
-      "type": "movie",
-      "name": "Silver Bells at Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "In Comfort, Kentucky, Ginny Nolan tries to keep her family's Christmas shop afloat as coffee-chain owner Nick Day offers to buy it. Meanwhile, Ginny's ex-flame and former songwriting partner Tyler Benton returns to town, seeking her help.",
-      "background": "https://live.metahub.space/background/medium/tt41835771/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41835771/img",
-      "imdbRating": "6.2",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41835771.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt49367282",
-      "type": "movie",
-      "name": "Long Game: The Bernie Sanders Effect",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "History"
-      ],
-      "description": "Ahead of the 2026 midterm elections, MS NOW Senior Contributing Editor Michele Norris takes an in-depth look at the groundbreaking career and burgeoning influence of Sen. Bernie Sanders. Through exclusive sit-down interviews with Sanders, Rep. Alexandria Ocasio-Cortez, and New York City Mayor Zohran Mamdani, Norris explores the Senator\u2019s role in shaping a new generation of candidates and political leaders who are redefining the Democratic Party.",
-      "background": "https://live.metahub.space/background/medium/tt49367282/img",
-      "logo": "https://live.metahub.space/logo/medium/tt49367282/img",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49367282.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46068382",
-      "type": "movie",
-      "name": "Psycho Side Chick",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "After being dumped by her married lover, a crazed woman fights to win him back and will get rid of anyone who stands in her way.",
-      "background": "https://live.metahub.space/background/medium/tt46068382/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46068382/img",
-      "imdbRating": "6.1",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46068382.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38907742",
-      "type": "movie",
-      "name": "Wuthering Heights: The House of the Damned",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Mr. Lockwood arrives at the remote and storm-battered Wuthering Heights, unaware that Catherine's vengeful ghost walks its halls. Her obsessed lover, Heathcliff, feeds her bloodlust with human sacrifice, hoping to give her soul a new body to inhabit. As Lockwood grows sick and delusional, he is drawn deeper into their deadly, undying love, and must escape before he becomes their next victim.",
-      "background": "https://live.metahub.space/background/medium/tt38907742/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38907742/img",
-      "imdbRating": "4.1",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907742.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44822485",
-      "type": "movie",
-      "name": "Norm: The Tale of Norm MacDonald",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "description": "Judd Apatow's documentary on Norm Macdonald uses archival footage, photos, and home videos to chronicle the SNL legend's career\u2014from \"Weekend Update\" anchor to master of absurd, deadpan comedy whose influence endures.",
-      "background": "https://images.metahub.space/background/medium/tt44822485/img",
-      "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
-      "runtime": "127 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "A master thief enlists two strangers for a Louvre heist targeting the Mona Lisa, then reveals they're his children and siblings who must cooperate to pull off history's greatest art theft.",
-      "background": "https://images.metahub.space/background/medium/tt38672588/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
-      "runtime": "110 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27558029",
-      "type": "movie",
-      "name": "Goody Goody",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "description": "During a prolonged home birth trapped by a raging blizzard, expecting parents and their midwife begin to suspect something sinister is lurking nearby as labor complications escalate and their sense of safety unravels.",
-      "background": "https://live.metahub.space/background/medium/tt27558029/img",
-      "logo": "https://live.metahub.space/logo/medium/tt27558029/img",
-      "imdbRating": "4.4",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27558029.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt36482679",
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
@@ -268,23 +101,6 @@
       "imdbRating": "7.1",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43620273.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32205896",
-      "type": "movie",
-      "name": "Fuck My Son!",
-      "releaseInfo": "2025",
-      "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "description": "An X-Rated descent into demented comedy and maniacal horror, as a desperate mother drags an innocent stranger into an absurd, filthy nightmare beyond comprehension. An unflinchingly loyal adaptation of transgressive artist Johnny Ryan\u2019s joyfully disgusting comic book. Adults only.",
-      "background": "https://live.metahub.space/background/medium/tt32205896/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32205896/img",
-      "imdbRating": "5.2",
-      "runtime": "94 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32205896.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1330,53 +1146,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt41752249",
-      "type": "movie",
-      "name": "Una Ra\u00edz",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "In an isolated cabin, Manuel cares for his brother Gustavo, who is immobilized and completely dependent on him. Their daily routine is marked by physical and emotional exhaustion: Manuel is trapped in duty, while Gustavo is consumed by pain and frustration.  The arrival of Jos\u00e9, an apparently kind stranger, disrupts this fragile balance by influencing Gustavo with ideas of freedom and detachment, leading him to question his treatment and dependence. As Gustavo gravitates toward this promise of liberation, Manuel perceives it as a threat, igniting a conflict between control and autonomy that pushes them toward an emotional confrontation over the right to decide one\u2019s own destiny.",
-      "background": "https://live.metahub.space/background/medium/tt41752249/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41752249/img",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41752249.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32651153",
-      "type": "movie",
-      "name": "Awakening: The Fight for Israel's Democracy",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "When Israel is hijacked from within by extremist political forces, a group of citizens transform overnight into protest leaders. They embark on an epic struggle for their democracy - one that pushes the nation to the brink of civil war. Then war does break out, and the stakes rise even higher.",
-      "background": "https://live.metahub.space/background/medium/tt32651153/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32651153/img",
-      "imdbRating": "7.2",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32651153.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36854705",
-      "type": "movie",
-      "name": "Offroad",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Set under the southern sun of the Canary Islands, three friends find themselves in over their heads in pursuit of freedom, dreams and a man named Francisco.  Maggie\u2019s (Sofie Jo Kaufmanas) life looks perfect; she has a career, a home and a boyfriend, but inside she is slowly being suffocated by expectations and the weight of her own ambitions.  With her friends Eva (Julie Rudb\u00e6k) and Stine (Katinka L\u00e6rke Petersen), she sets out on a girls\u2019 trip to Tenerife in search of freedom and dreams. But soon, one impulsive decision sends her and her two best friends on a reckless and chaotic journey across the island in a campervan.",
-      "background": "https://live.metahub.space/background/medium/tt36854705/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36854705/img",
-      "imdbRating": "5.4",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36854705.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt32131697",
       "type": "movie",
       "name": "Creature Fear",
@@ -1445,22 +1214,6 @@
       "imdbRating": "7.8",
       "runtime": "77 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38915511.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39215225",
-      "type": "movie",
-      "name": "A Russian Winter",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "After the full-scale invasion of Ukraine, many people in Russia faced a brutal choice: prison, the army \u2013 or exile. Margarita, Yuri and their friends are caught in the crosscurrents of history, with no way to return home, but also no place where they feel truly welcome.",
-      "background": "https://live.metahub.space/background/medium/tt39215225/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39215225/img",
-      "imdbRating": "3.1",
-      "runtime": "87 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39215225.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1663,6 +1416,253 @@
       "imdbRating": "7.6",
       "runtime": "155 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37324038.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt48029201",
+      "type": "movie",
+      "name": "Fuck Slut: A Jennifer White Showcase Film",
+      "releaseInfo": "2026",
+      "description": "Jennifer is taken to the next level with a no-holes-barred, gauntlet style, back-to-back, six-scene gonzo masterpiece with all the squirt, kink, anal, and high-end visuals you could ask for. Enter the basement with Jennifer, where she's willing and waiting to be used like a good little Fuck Slut. With creampie DPs, sloppy blowjobs, passionate anal, big dick threesomes, airtight gangbangs, and an insane 23-man blowbang that leaves Jennifer completely painted in hot, sticky cum, Fuck Slut is peak Jennifer White.",
+      "background": "https://live.metahub.space/background/medium/tt48029201/img",
+      "logo": "https://live.metahub.space/logo/medium/tt48029201/img",
+      "runtime": "225 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48029201.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43332291",
+      "type": "movie",
+      "name": "Pumpkin Regatta Romance",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie",
+        "Comedy"
+      ],
+      "description": "When their fathers refuse to move past a disagreement, Nadine, daughter of the boat shop owner, and Ethan, a pumpkin farmer, team up to heal the feud and revive the town's Pumpkin Regatta.",
+      "background": "https://live.metahub.space/background/medium/tt43332291/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43332291/img",
+      "imdbRating": "6.1",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43332291.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41496215",
+      "type": "movie",
+      "name": "The Strange CASE of Credence Copperfield",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Credence, a directionless stoner, must deliver a mysterious case across the city, but the job spirals into chaos as he's met by a delusional crime boss, reckless goons, and forced to face his messy past, his ex, and his friendships.",
+      "background": "https://live.metahub.space/background/medium/tt41496215/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41496215/img",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41496215.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44766123",
+      "type": "movie",
+      "name": "Naza",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "War"
+      ],
+      "description": "Filmed at night from Tel Aviv rooftops, this investigative documentary examines the civilian casualties of Israel's military operations in Gaza and the systems behind targeted killings of Palestinians.",
+      "background": "https://images.metahub.space/background/medium/tt44766123/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44766123/img",
+      "imdbRating": "7.9",
+      "runtime": "77 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44766123.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6006552",
+      "type": "movie",
+      "name": "Ballroom",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A devastating accident forces aspiring dancer Violet to relearn life in a wheelchair. Through dance and an unexpected bond, she discovers that dreams don't disappear - they transform.",
+      "background": "https://live.metahub.space/background/medium/tt6006552/img",
+      "logo": "https://live.metahub.space/logo/medium/tt6006552/img",
+      "imdbRating": "9.3",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6006552.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31975453",
+      "type": "movie",
+      "name": "The Living Tree",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Romance",
+        "Horror"
+      ],
+      "description": "On their honeymoon in a treehouse, Noah and Annabelle ignore a local\u2019s warning. They\u2019re soon pulled into a AI-run experiment by a tech giant. As the challenges escalate, secrets emerge\u2014and survival becomes the only thing that matters.",
+      "background": "https://live.metahub.space/background/medium/tt31975453/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31975453/img",
+      "imdbRating": "4.8",
+      "runtime": "145 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31975453.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34611096",
+      "type": "movie",
+      "name": "The Stunt Driver",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The film chronicles the daredevil stuntman Ken Carter's quest to execute a bold stunt of launching a rocket car across the St. Lawrence River from Canada to the United States in the 1970s, facing absurd challenges along the way.",
+      "background": "https://images.metahub.space/background/medium/tt34611096/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34611096/img",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34611096.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39528902",
+      "type": "movie",
+      "name": "Don't Be Shy!",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Quintessential Mean Girl, Shyamili \u2018Shy\u2019 Das, finds herself suddenly relegated to Loser-ville when Mayank, her boyfriend of three years, suddenly dumps her. But Shy, all set to get her revenge, finds herself falling into friendship and compassion with someone unexpected\u2026 Mayank\u2019s new girlfriend - Tara.",
+      "background": "https://live.metahub.space/background/medium/tt39528902/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39528902/img",
+      "imdbRating": "7.8",
+      "runtime": "149 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39528902.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6933238",
+      "type": "movie",
+      "name": "Unabomber",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "description": "A Harvard student becomes the Unabomber after psychological experiments. Years later, an FBI agent's pursuit reveals how his past shaped his deadly campaign that killed 3 and injured 23 from 1978-1995.",
+      "background": "https://images.metahub.space/background/medium/tt6933238/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6933238/img",
+      "imdbRating": "6.2",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6933238.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "Follows Latif, a devoutly religious hitman, who embarks on a desperate journey across Houston to protect his children after his wife dies, confronting forces closing in and beliefs threatening to unravel.",
+      "background": "https://images.metahub.space/background/medium/tt35856037/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35856037/img",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35511966",
+      "type": "movie",
+      "name": "La bola negra",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "History",
+        "Musical"
+      ],
+      "description": "Explores what it means to be gay throughout different eras, focusing on \"three existences\" that are connected through themes of sexuality, desire, pain, and inheritance.",
+      "background": "https://images.metahub.space/background/medium/tt35511966/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35511966/img",
+      "imdbRating": "7.0",
+      "runtime": "159 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35511966.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36590599",
+      "type": "movie",
+      "name": "The Scout",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "A location scout is tasked with finding the perfect interiors for a television pilot. She drives around New York City over the course of a single day, interacting with strangers and taking photos of their cozy apartments and eclectic shops while trying to satisfy the demands of her erratic employers.",
+      "background": "https://live.metahub.space/background/medium/tt36590599/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36590599/img",
+      "imdbRating": "5.8",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36590599.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29494959",
+      "type": "movie",
+      "name": "The Deputy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama"
+      ],
+      "description": "A young sheriff's deputy finds himself in the crosshairs of dangerous criminals when the dead body he is assigned to keep an eye on disappears from a crime scene.",
+      "background": "https://images.metahub.space/background/medium/tt29494959/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29494959/img",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29494959.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt30834999",
+      "type": "movie",
+      "name": "Family",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "description": "A 10-year-old girl begins to believe her parents are trying to kill her. Convinced a sinister spirit is to blame, she spirals into a haunting fantasy world that mirrors her deepest fears.",
+      "background": "https://live.metahub.space/background/medium/tt30834999/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30834999/img",
+      "imdbRating": "5.0",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30834999.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt47426727",
+      "type": "movie",
+      "name": "Cherry on Top",
+      "releaseInfo": "2026",
+      "description": "When Cherry takes a job as a makeup artist on a porn set, her life changes forever. After getting her first taste of the adult industry, Cherry knows that she belongs in front of the camera. She finds herself drawn to working stiff Charles, and after masturbating to his footage later that night, Cherry soon takes the plunge. Alongside her best friend Anya, she dives headfirst into the business, traveling across Europe and becoming one of its hottest stars while discovering just how addictive sex, fame, and attention can be.",
+      "background": "https://live.metahub.space/background/medium/tt47426727/img",
+      "logo": "https://live.metahub.space/logo/medium/tt47426727/img",
+      "runtime": "145 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt47426727.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
