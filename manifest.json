@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.5.5",
+  "version": "1.5.6",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -67,12 +67,22 @@
     {
       "type": "movie",
       "id": "curtis-new-english-movies",
-      "name": "New English Movies"
+      "name": "New English Movies",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     },
     {
       "type": "series",
       "id": "curtis-new-english-shows",
-      "name": "New English Shows"
+      "name": "New English Shows",
+      "extra": [
+        {
+          "name": "skip"
+        }
+      ]
     }
   ],
   "behaviorHints": {
