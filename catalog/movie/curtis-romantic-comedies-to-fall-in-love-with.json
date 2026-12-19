@@ -72,42 +72,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0119822",
-      "type": "movie",
-      "name": "As Good as It Gets",
-      "releaseInfo": "1997",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
-      "background": "https://image.tmdb.org/t/p/original/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/i64ioGQNOCGJZy60M5TJTMZLOlk.png",
-      "imdbRating": "7.7",
-      "runtime": "139 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119822.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0147800",
-      "type": "movie",
-      "name": "10 Things I Hate About You",
-      "releaseInfo": "1999",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "After discovering his high school crush can't date until her brash older sister does, a lovesick teen enlists a bad-boy classmate to woo her.",
-      "background": "https://image.tmdb.org/t/p/original/yvPbncYhMu9FfTjDhq0N5lgnVkO.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/8EQd8fS16sRyhlCYMNrpoTyxQQM.png",
-      "imdbRating": "7.4",
-      "runtime": "97 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0147800.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0472160",
       "type": "movie",
       "name": "Penelope",
@@ -255,23 +219,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0112697",
-      "type": "movie",
-      "name": "Clueless",
-      "releaseInfo": "1995",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
-      "background": "https://image.tmdb.org/t/p/original/65d0MccsiRSPTVicregKQL8owoo.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/1ftlVOvpYLcE266vyJOVxPSUVZD.png",
-      "imdbRating": "6.9",
-      "runtime": "97 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0112697.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt0402894",
       "type": "movie",
       "name": "Casanova",
@@ -340,25 +287,6 @@
       "imdbRating": "6.4",
       "runtime": "109 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2140571.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt0118799",
-      "type": "movie",
-      "name": "Life Is Beautiful",
-      "releaseInfo": "1997",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance",
-        "War"
-      ],
-      "description": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
-      "background": "https://image.tmdb.org/t/p/original/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/xgLlkGCfUWxhAVocl7Jvb9qhY1s.png",
-      "imdbRating": "8.6",
-      "runtime": "116 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118799.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
