@@ -1,22 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39278978",
-      "type": "series",
-      "name": "My Name Is Gutierrez",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Deputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style.",
-      "background": "https://live.metahub.space/background/medium/tt39278978/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39278978/img",
-      "imdbRating": "7.3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39278978.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt41991040",
       "type": "series",
       "name": "9/11: Reunited",
