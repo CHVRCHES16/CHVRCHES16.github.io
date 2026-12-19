@@ -1,0 +1,384 @@
+{
+  "metas": [
+    {
+      "id": "tt5774450",
+      "type": "movie",
+      "name": "Summer of 84",
+      "releaseInfo": "2018",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "After suspecting that their police officer neighbor is a serial killer, a group of teenage friends spend their summer spying on him and gathering evidence, but as they get closer to discovering the truth, things get dangerous.",
+      "background": "https://image.tmdb.org/t/p/original/iEYDBciiuW68Q5bLCzkVBgKnfi7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2ZL4JJxC4LcRnZIH3kdhlta2Fwj.png",
+      "imdbRating": "6.7",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5774450.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1959332",
+      "type": "movie",
+      "name": "American Mary",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "description": "A young medical student struggling to pay tuition is drawn into the shady world of underground body-modification.",
+      "background": "https://image.tmdb.org/t/p/original/ykIWktRVYmZGM2hqYPPGckOyK44.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1959332/img",
+      "imdbRating": "6.2",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1959332.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1588173",
+      "type": "movie",
+      "name": "Warm Bodies",
+      "releaseInfo": "2013",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "After a zombie becomes involved with the girlfriend of one of his victims, their romance sets in motion a sequence of events that might transform the entire lifeless world.",
+      "background": "https://image.tmdb.org/t/p/original/faEe5nH1VP2xMmE8f9lgqjhsmYI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/roiGmyc6glmfoPXcIiCruoeTJwL.png",
+      "imdbRating": "6.8",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1588173.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1437358",
+      "type": "movie",
+      "name": "Sleep Tight",
+      "releaseInfo": "2011",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Horror"
+      ],
+      "description": "C\u00e9sar, an unhappy concierge, maintains a peculiar relationship with the very diverse inhabitants of the upper-class apartment building where he works in Barcelona.",
+      "background": "https://image.tmdb.org/t/p/original/nMJlSiRA0ct2vuX5O9ltq192IxR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/olhH4Xqeg1Gbjv815aT5eAk0Inp.png",
+      "imdbRating": "7.2",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1437358.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1510985",
+      "type": "movie",
+      "name": "Never Sleep Again: The Elm Street Legacy",
+      "releaseInfo": "2010",
+      "genres": [
+        "Documentary",
+        "Horror"
+      ],
+      "description": "For decades, Freddy Krueger has slashed his way through the dreams of countless youngsters, scaring up over half a billion dollars at the box office across eight terrifying, spectacular films.",
+      "background": "https://image.tmdb.org/t/p/original/ykpvrvpP8LUmt9tAIWJ59pubJWk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pIg4jlbi3grbevH4xlWTKFVJoFX.png",
+      "imdbRating": "8.5",
+      "runtime": "240 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1510985.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2071550",
+      "type": "movie",
+      "name": "Open Grave",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "A man awakes -- without memory -- in a pit full of bodies and must figure out if the people who rescued him are the killers, or if he is the murderer.",
+      "background": "https://image.tmdb.org/t/p/original/eWxbzr7FdvlNAXBhpAeLwUh05OS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qEVbZ3qzjRJlWbS3p2yHv4jBhew.png",
+      "imdbRating": "6.1",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2071550.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0432348",
+      "type": "movie",
+      "name": "Saw II",
+      "releaseInfo": "2005",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "The chilling and relentless Jigsaw killer returns to terrorize the city once again. When a gruesome murder victim emerges with unmistakable traces of Jigsaw's sinister methods, Detective Eric Matthews is thrust into a high-stakes investigation. To his surprise, apprehending Jigsaw seems almost too easy, but what he doesn't realize is that being caught is merely another piece of Jigsaw's intricate puzzle.",
+      "background": "https://image.tmdb.org/t/p/original/1lWeIA03iGXTlDv0yzsN0wUdT9T.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9BpokYplIDYmvKiNn3xwtRPsdr8.svg",
+      "imdbRating": "6.6",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0432348.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5700672",
+      "type": "movie",
+      "name": "Train to Busan",
+      "releaseInfo": "2016",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "When a zombie virus pushes Korea into a state of emergency, those trapped on an express train to Busan must fight for their own survival.",
+      "background": "https://image.tmdb.org/t/p/original/brnfCYyz8EMbBrHgmh8sCwBi5i1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hXhqtH9VbM375bWeIWyDeV4ygFE.png",
+      "imdbRating": "7.6",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5700672.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0144084",
+      "type": "movie",
+      "name": "American Psycho",
+      "releaseInfo": "2000",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror"
+      ],
+      "description": "A wealthy New York investment banking executive hides his alternate psychopathic ego from his co-workers and friends as he escalates deeper into his illogical, gratuitous fantasies.",
+      "background": "https://image.tmdb.org/t/p/original/5oaMV2q0qzxkIW2ukU3lldLu5q2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aOniyFvHTGjBs5twDescOWxgQcL.png",
+      "imdbRating": "7.6",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0144084.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9442842",
+      "type": "movie",
+      "name": "In Search of Darkness",
+      "releaseInfo": "2019",
+      "genres": [
+        "Documentary",
+        "History",
+        "Horror"
+      ],
+      "description": "An exploration of '80s horror movies through the perspective of the actors, directors, producers and SFX craftspeople who made them, and their impact on contemporary cinema.",
+      "background": "https://image.tmdb.org/t/p/original/A1mj23tMYe17zGKJX88ybQatLYq.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sWWGPvFgUezuHaoey8SRNCqJgEP.png",
+      "imdbRating": "8.0",
+      "runtime": "264 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9442842.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1386691",
+      "type": "movie",
+      "name": "Shimmer Lake",
+      "releaseInfo": "2017",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "Shot in reverse day-by-day through a week\u2014a local sheriff embarks on a quest to unlock the mystery of three small-town criminals and a bank heist gone wrong.",
+      "background": "https://image.tmdb.org/t/p/original/sj78u6ym80gdHf230MXY5BjhH1V.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5MpD7MLh3jNGKseVX07PqZoDvBV.svg",
+      "imdbRating": "6.3",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1386691.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11079148",
+      "type": "movie",
+      "name": "Justice League Dark: Apokolips War",
+      "releaseInfo": "2020",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Earth is decimated after intergalactic tyrant Darkseid has devastated the Justice League in a poorly executed war by the DC Super Heroes. Now the remaining bastions of good \u2013 the Justice League, Teen Titans, Suicide Squad and assorted others \u2013 must regroup, strategize and take the war to Darkseid in order to save the planet and its surviving inhabitants.",
+      "background": "https://image.tmdb.org/t/p/original/miChhr7EXynB2R5JLvMcz2oBgi2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6v657nTea7o2SrW7C70h2aOZIbT.png",
+      "imdbRating": "7.7",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11079148.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt18816518",
+      "type": "movie",
+      "name": "Sick of Myself",
+      "releaseInfo": "2022",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Horror"
+      ],
+      "description": "Increasingly overshadowed by her boyfriend's recent rise to fame as a contemporary artist creating sculptures from stolen furniture, Signe hatches a vicious plan to reclaim her rightfully deserved attention within the milieu of Oslo's cultural elite.",
+      "background": "https://image.tmdb.org/t/p/original/lJXHuyY622HcA0RHJvkeJcvzamK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tlegIkMNsHCmJJjrEtgJmWZtIuM.png",
+      "imdbRating": "7.1",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18816518.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0408236",
+      "type": "movie",
+      "name": "Sweeney Todd: The Demon Barber of Fleet Street",
+      "releaseInfo": "2007",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Musical",
+        "Thriller"
+      ],
+      "description": "The infamous story of Benjamin Barker, a.k.a Sweeney Todd, who sets up a barber shop down in London which is the basis for a sinister partnership with his fellow tenant, Mrs. Lovett. Based on the hit Broadway musical.",
+      "background": "https://image.tmdb.org/t/p/original/obYVvi6eD4rjFeC7g4uoZQPIh7F.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kAOpsWHWfWOvT68NHmnjw63gwhq.png",
+      "imdbRating": "7.3",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0408236.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9509866",
+      "type": "movie",
+      "name": "The Guy Who Didn't Like Musicals",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Musical"
+      ],
+      "description": "Paul is an average guy. He likes movies, and pizza, and average guy things. He does not like... musicals. But Paul's small world is about to come crashing down under the weight of unspeakable terror! Now he must run, run for his life, as something sinister spreads, and grows, and sings, and dances! The town of Hatchetfield is plunged into a musical hell in... 'The Guy Who Didn't Like Musicals!'",
+      "background": "https://image.tmdb.org/t/p/original/pgZeJ08krlBvb6ykYMjQ2uxRMJf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/l31ZIBOx6mAnOwU9ip8ric0HHFQ.png",
+      "imdbRating": "8.3",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9509866.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9772374",
+      "type": "movie",
+      "name": "Bloody Hell",
+      "releaseInfo": "2020",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A man with a mysterious past flees the country to escape his own personal hell... only to arrive somewhere much worse. In an effort to survive this new horror, he turns to his personified conscience.",
+      "background": "https://image.tmdb.org/t/p/original/vTc8XTjCvmAv0cL3UrLT2SajvjY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ojuEEupP9HVAEtrE2vM7WQSjWPk.png",
+      "imdbRating": "6.6",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9772374.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1567437",
+      "type": "movie",
+      "name": "The Voices",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A mentally unhinged factory worker must decide whether to listen to his talking cat and become a killer, or follow his dog's advice to keep striving for normalcy.",
+      "background": "https://image.tmdb.org/t/p/original/d5tcsjdLw3uxBd318EIcTn9e35X.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/iqwWf1TnkrVlqw310eG3NE2OAnb.svg",
+      "imdbRating": "6.3",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1567437.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13198946",
+      "type": "movie",
+      "name": "In Search of Darkness: Part II",
+      "releaseInfo": "2020",
+      "genres": [
+        "Documentary",
+        "History",
+        "Horror"
+      ],
+      "description": "The ultimate \u201880s Horror retrospective just got BIGGER. In Search of Darkness: Part II is a four-hour-plus sequel to the Rondo Hatton-nominated In Search of Darkness, adding 15 new interviewees and 40+ returning favorites for the biggest and most comprehensive \u201880s Horror documentary cast ever assembled.",
+      "background": "https://image.tmdb.org/t/p/original/xwrQazFIlIyZcP5oryK9mmVnhFR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/g7LbR6IAYs307WO2tQBD3hr07U6.png",
+      "imdbRating": "7.9",
+      "runtime": "263 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13198946.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0395584",
+      "type": "movie",
+      "name": "The Devil's Rejects",
+      "releaseInfo": "2005",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror",
+        "Western"
+      ],
+      "description": "The murderous, backwoods Firefly family take to the road to escape the vengeful Sheriff Wydell, who is not afraid of being as ruthless as his target.",
+      "background": "https://image.tmdb.org/t/p/original/9KSHPqUqibjgxetBfHvpAYvPUnf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rufB6N4DKhwnEadaq3sIFiNGLxF.png",
+      "imdbRating": "6.7",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0395584.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0437857",
+      "type": "movie",
+      "name": "Behind the Mask: The Rise of Leslie Vernon",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "The next great psycho horror slasher has given a documentary crew exclusive access to his life as he plans his reign of terror over the sleepy town of Glen Echo, all the while deconstructing the conventions and archetypes of the horror genre for them.",
+      "background": "https://image.tmdb.org/t/p/original/xJStAb7MXXJRK5JzMVQ6eBmtsWL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/Ug5IWZZN6uV4V5LKJegeHk4RJL.png",
+      "imdbRating": "6.6",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0437857.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
