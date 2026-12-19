@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt39397627",
+      "type": "movie",
+      "name": "The Grim Rapper",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror"
+      ],
+      "description": "Rap icon D.A. Mann is murdered at the height of his fame and returns from the dead three decades later after forging a dark pact with a blood demon and unleashes a wave of supernatural retribution wielding a cursed boombox in this dark action fantasy.",
+      "background": "https://live.metahub.space/background/medium/tt39397627/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39397627/img",
+      "imdbRating": "9.1",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39397627.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46082332",
+      "type": "movie",
+      "name": "Confession",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
+      "background": "https://live.metahub.space/background/medium/tt46082332/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46082332/img",
+      "imdbRating": "5.3",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46082332.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38420997",
       "type": "movie",
       "name": "The Gospel of Christmas",
@@ -1127,20 +1160,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt50174033",
-      "type": "movie",
-      "name": "Miss Holloween",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Halloween has come to Hatchetfield, and with it an army of demonic monster-masks who set out to terrorize the tiny town. The only one standing in their way is Hatchetfield's mysterious, witchy guardian, Miss Holloway. But when she...",
-      "background": "https://m.media-amazon.com/images/M/MV5BYTAxYTM3YzEtYjZhMy00MmU0LTkzZGMtY2JlNDkxOGRjZTg3XkEyXkFqcGc@._V1_.jpg",
-      "runtime": "106 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50174033.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt49235148",
       "type": "movie",
       "name": "Secrets of Mercy Hospital",
@@ -1637,23 +1656,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
       "runtime": "110 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27558029",
-      "type": "movie",
-      "name": "Goody Goody",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "description": "During a prolonged home birth trapped by a raging blizzard, expecting parents and their midwife begin to suspect something sinister is lurking nearby as labor complications escalate and their sense of safety unravels.",
-      "background": "https://live.metahub.space/background/medium/tt27558029/img",
-      "logo": "https://live.metahub.space/logo/medium/tt27558029/img",
-      "imdbRating": "4.4",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27558029.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
