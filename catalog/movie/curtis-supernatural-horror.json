@@ -372,6 +372,1559 @@
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4267026.jpg?fallback=true",
       "posterShape": "poster"
+    },
+    {
+      "id": "tt4823434",
+      "type": "movie",
+      "name": "Tigers Are Not Afraid",
+      "releaseInfo": "2017",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "When her mother suddenly disappears with no one to care for her, young Estrella ends up on the street and joins a gang of children, triggering a dangerous and tragic chain of events.",
+      "background": "https://image.tmdb.org/t/p/original/4JXF6GkzFcKA7MvSJyfv407WwC0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3IJ2DMXVpkciCIPSiqr90I77xIP.png",
+      "imdbRating": "6.9",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4823434.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1060277",
+      "type": "movie",
+      "name": "Cloverfield",
+      "releaseInfo": "2008",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Five young New Yorkers throw their friend a going-away party the night that a monster the size of a skyscraper descends upon the city. Told from the point of view of their video camera, the film is a document of their attempt to survive the most surreal, horrifying event of their lives.",
+      "background": "https://image.tmdb.org/t/p/original/6ms6RdNcQUAnjBY26aM85xC2wV0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/srsTVyxKEmpq7TJIutoHoBNYGqw.png",
+      "imdbRating": "7.0",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1060277.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14537248",
+      "type": "movie",
+      "name": "Nefarious",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "On the day of his scheduled execution, a convicted serial killer gets a psychiatric evaluation during which he claims he is a demon, and further claims that before their time is over, the psychiatrist will commit three murders of his own.",
+      "background": "https://image.tmdb.org/t/p/original/dSghOzfmdrAkbDWk6wS5gZ3QJMW.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/yQLcVYHPElrQ6tJmCHNHdGANqUA.png",
+      "imdbRating": "6.5",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14537248.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1314655",
+      "type": "movie",
+      "name": "Devil",
+      "releaseInfo": "2010",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A group of people are trapped in an elevator high above Philadelphia, and one of them is the Devil.",
+      "background": "https://image.tmdb.org/t/p/original/ixdki635IBcNserCl7GHbqiQOJf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8JtjXYA0Kyugp23FJv8k4Fy9AFI.svg",
+      "imdbRating": "6.3",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1314655.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5918982",
+      "type": "movie",
+      "name": "Possessor",
+      "releaseInfo": "2020",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Tasya Vos, an elite corporate assassin, uses brain-implant technology to take control of other people\u2019s bodies to terminate high profile targets. As she sinks deeper into her latest assignment, Vos becomes trapped inside a mind that threatens to obliterate her.",
+      "background": "https://image.tmdb.org/t/p/original/owTL741kAuvJDKYnXKJCgTRGRud.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8DAzBFB3clQshy8MFwrJN3ila02.png",
+      "imdbRating": "6.5",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5918982.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7549892",
+      "type": "movie",
+      "name": "Terrified",
+      "releaseInfo": "2018",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Police commissioner Funes and three researchers of supernatural phenomena investigate inexplicable events that are occurring in the suburbs of Buenos Aires.",
+      "background": "https://image.tmdb.org/t/p/original/wCCvFSOlzgWCySJH3HUHcEbAexa.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt7549892/img",
+      "imdbRating": "6.5",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7549892.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5334704",
+      "type": "movie",
+      "name": "Twin Peaks: The Missing Pieces",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A feature-length compilation of deleted and alternate takes from Twin Peaks: Fire Walk With Me, assembled by David Lynch to continue the story of the final week of Laura Palmer\u2019s life.",
+      "background": "https://image.tmdb.org/t/p/original/mZr25o5KF6nUjDZaYaoIMWluedu.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4SGXTH0Xbn87MlusveSQ0I0Xeq7.png",
+      "imdbRating": "7.5",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5334704.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12908110",
+      "type": "movie",
+      "name": "Mr. Harrigan's Phone",
+      "releaseInfo": "2022",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Craig, a young boy living in a small town befriends an older, reclusive billionaire, Mr. Harrigan. The two form a bond over books and an iPhone, but when the man passes away the boy discovers that not everything dead is gone.",
+      "background": "https://image.tmdb.org/t/p/original/jEdiZMbWkw8iWE8dBqLzyhwxAYd.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hkELhXpTrAvQTfLUM9tnyJi9KMi.png",
+      "imdbRating": "6.0",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12908110.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0790686",
+      "type": "movie",
+      "name": "Mirrors",
+      "releaseInfo": "2008",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "An ex-cop and his family are the target of an evil force that is using mirrors as a gateway into their home.",
+      "background": "https://image.tmdb.org/t/p/original/pDjZE6hTt4YN2cC1Z1bYZfmH9bs.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qFyzV6BMHZ8u5WYdt8WyUjNHTNo.png",
+      "imdbRating": "6.1",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0790686.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16300962",
+      "type": "movie",
+      "name": "When Evil Lurks",
+      "releaseInfo": "2023",
+      "genres": [
+        "Horror"
+      ],
+      "description": "When brothers Pedro and Jimi discover that a demonic infection has been festering in a nearby farmhouse, they attempt to evict the victim from their land. Failing to adhere to the proper rites of exorcism, their reckless actions inadvertently trigger an epidemic of possessions across their rural community.",
+      "background": "https://image.tmdb.org/t/p/original/cavK9ox37pxDg11RvJINMH63onU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zzP6JoaxYwBV3w4CieVJzh9zIng.png",
+      "imdbRating": "6.9",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16300962.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1531901",
+      "type": "movie",
+      "name": "Byzantium",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Residents of a coastal town learn, with deadly consequences, the secret shared by the two mysterious women who have sought refuge at a local boarding house, the Byzantium.",
+      "background": "https://image.tmdb.org/t/p/original/65Hu40ajfe7PTB5W0pYBSWTfwTq.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dZrUdz3DnQAJ59ctW9eNFVjq1nl.png",
+      "imdbRating": "6.5",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1531901.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2377322",
+      "type": "movie",
+      "name": "Deliver Us from Evil",
+      "releaseInfo": "2014",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When a frightening wave of violence sweeps through New York City, troubled cop Sarchie fails to find a rational explanation for the bizarre crimes. However, his eyes are opened to a frightening alternate reality when renegade Jesuit priest Mendoza convinces him that demonic possession may be to blame for the gruesome murders. Together, they wage a valiant supernatural struggle to rid the city of an otherworldly evil.",
+      "background": "https://image.tmdb.org/t/p/original/JFQJDXEHnZmfJC1sWNbIrz0WS7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jZqTVeovyGq9TaELsbzanE9XPIa.png",
+      "imdbRating": "6.2",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2377322.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0478988",
+      "type": "movie",
+      "name": "The Call of Cthulhu",
+      "releaseInfo": "2006",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A dying professor leaves his great-nephew a collection of documents pertaining to the Cthulhu Cult. The nephew begins to learn why the study of the cult so fascinated his grandfather. Bit-by-bit he begins piecing together the dread implications of his grandfather's inquiries, and soon he takes on investigating the Cthulhu cult as a crusade of his own.",
+      "background": "https://image.tmdb.org/t/p/original/bH0HBG088hmtPutVaUpjpOvZw8f.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0478988/img",
+      "imdbRating": "7.1",
+      "runtime": "47 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0478988.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0360486",
+      "type": "movie",
+      "name": "Constantine",
+      "releaseInfo": "2005",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "John Constantine has literally been to Hell and back. When he teams up with a policewoman to solve the mysterious suicide of her twin sister, their investigation takes them through the world of demons and angels that exists beneath the landscape of contemporary Los Angeles.",
+      "background": "https://image.tmdb.org/t/p/original/26OvB15pqk3eiKJG8LrXDVzO7Mw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bGQgIU0vGxEAebiebs1Nuu752yC.png",
+      "imdbRating": "7.0",
+      "runtime": "121 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0360486.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26900526",
+      "type": "movie",
+      "name": "Emesis Blue",
+      "releaseInfo": "2023",
+      "genres": [
+        "Animation",
+        "Crime",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "On Halloween Night of 1968, an executive of the Builders League United Corporation mysteriously vanishes in Mortem, New Mexico. A private detective and washed-up war veteran team up to find him, yet the man they hunt is more dangerous than they can possibly imagine.",
+      "background": "https://image.tmdb.org/t/p/original/gme1SaTakBP9sSL4L5PfDsH4HQm.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt26900526/img",
+      "imdbRating": "7.9",
+      "runtime": "108 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26900526.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5215952",
+      "type": "movie",
+      "name": "The Wailing",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "description": "A stranger arrives in a little village and soon after a mysterious sickness starts spreading. A policeman is drawn into the incident and is forced to solve the mystery in order to save his daughter.",
+      "background": "https://image.tmdb.org/t/p/original/9qxBNfI1QFbiZS62fsgaUd563t2.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wWet7gOhZxHVO3VXvrByW70f0y5.png",
+      "imdbRating": "7.4",
+      "runtime": "156 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5215952.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5886440",
+      "type": "movie",
+      "name": "Marrowbone",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A young man and his three younger siblings are plagued by a sinister presence in the sprawling manor in which they live.",
+      "background": "https://image.tmdb.org/t/p/original/hAYTdlRc3VNTBuZgTofaPZc7lSv.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/szk7qHYJngWICQjmbUEH7hq6AgI.png",
+      "imdbRating": "6.7",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5886440.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0167190",
+      "type": "movie",
+      "name": "Hellboy",
+      "releaseInfo": "2004",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror",
+        "Sci-Fi"
+      ],
+      "description": "In the final days of World War II, the Nazis attempt to use black magic to aid their dying cause. The Allies raid the camp where the ceremony is taking place, but not before they summon a baby demon who is rescued by Allied forces and dubbed \"Hellboy\". Sixty years later, Hellboy serves the cause of good rather than evil as an agent in the Bureau of Paranormal Research & Defense, along with Abe Sapien - a merman with psychic powers, and Liz Sherman - a woman with pyrokinesis, protecting America against dark forces.",
+      "background": "https://image.tmdb.org/t/p/original/avwEj8wiywFH6FZ6h2wzvyJpiH7.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4Et15vXHzqeYj24w3XMxkE4qkZc.png",
+      "imdbRating": "6.9",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0167190.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0195714",
+      "type": "movie",
+      "name": "Final Destination",
+      "releaseInfo": "2000",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "After a teenager has a terrifying vision of him and his friends dying in a plane crash, he prevents the accident only to have Death hunt them down, one by one.",
+      "background": "https://image.tmdb.org/t/p/original/7isarjYDEKZ5t1CgcvbuqEUby8P.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/77SeA8hHtdTGul5eZt35QEuxvU0.png",
+      "imdbRating": "6.7",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0195714.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0187738",
+      "type": "movie",
+      "name": "Blade II",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Blade forms an uneasy alliance with the vampire council in order to combat the Reapers, who are feeding on vampires.",
+      "background": "https://image.tmdb.org/t/p/original/86b0NGY1i0bt3ckhkcHxiCSMxk1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vkUddkp0gNmrgPW8eInXKB0apjS.png",
+      "imdbRating": "6.7",
+      "runtime": "117 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0187738.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7347846",
+      "type": "movie",
+      "name": "The Lodge",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When a father is forced to abruptly depart for work, he leaves his children, Aidan and Mia, at their holiday home in the care of his new girlfriend, Grace. Isolated and alone, a blizzard traps them inside the lodge as terrifying events summon specters from Grace's dark past.",
+      "background": "https://image.tmdb.org/t/p/original/2hV2clTCW55dwTLCZcOvvidjjrV.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1q9Act6kQH3yTJ0Vj5p0Sx4Ai1y.png",
+      "imdbRating": "6.0",
+      "runtime": "108 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7347846.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0815245",
+      "type": "movie",
+      "name": "The Uninvited",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Anna returns home after spending time in a psychiatric facility following her mother's tragic death and discovers that her mother's former nurse, Rachel, has moved into their house and become engaged to her father. Soon after she learns this shocking news, Anna is visited by her mother's ghost, who warns her that Rachel has evil intentions.",
+      "background": "https://image.tmdb.org/t/p/original/yGsKygpcJl7WXn2UfGFoi1Mdrze.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/s8LVXre2jHZxGC4u2VlLqZgQ8TL.png",
+      "imdbRating": "6.3",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0815245.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2387433",
+      "type": "movie",
+      "name": "Dark Skies",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "From the producers of Paranormal Activity, Insidious, and Sinister comes Dark Skies: a supernatural thriller that follows a young family living in the suburbs. As husband and wife Daniel and Lacey Barret witness an escalating series of disturbing events involving their family, their safe and peaceful home quickly unravels. When it becomes clear that the Barret family is being targeted by an unimaginably terrifying and deadly force, Daniel and Lacey take matters in their own hands to solve the mystery of what is after their family.",
+      "background": "https://image.tmdb.org/t/p/original/dpacUvALgHNIDriiiYB7qBcG1H0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/krM8HnMQnUtDgBuZsDsTugO8KCA.png",
+      "imdbRating": "6.3",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2387433.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0970452",
+      "type": "movie",
+      "name": "Solomon Kane",
+      "releaseInfo": "2009",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "A nomadic 16th century warrior, condemned to hell for his brutal past, seeks redemption by renouncing violence, but finds some things are worth burning for as he fights to free a young Puritan woman from the grip of evil.",
+      "background": "https://image.tmdb.org/t/p/original/5BqdQshlGWtn43YIFHIlYJzhFsR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1VWO5SRpNW0UEevZiSLZK8XwF9.png",
+      "imdbRating": "6.1",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0970452.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3908142",
+      "type": "movie",
+      "name": "The Love Witch",
+      "releaseInfo": "2016",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Romance"
+      ],
+      "description": "A modern-day witch uses spells and magic to get men to fall in love with her, with deadly consequences.",
+      "background": "https://image.tmdb.org/t/p/original/6AAPAVWfCOIBhz2YT6sMORWSP63.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3Kx7sBtY5KBMRbf4VyZADpgt4pV.png",
+      "imdbRating": "6.3",
+      "runtime": "121 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3908142.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0816556",
+      "type": "movie",
+      "name": "Lake Mungo",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "After 16-year-old Alice Palmer drowns at a local dam, her family experiences a series of strange, inexplicable events centered in and around their home. Unsettled, the Palmers seek the help of a psychic and parapsychologist, who discovers that Alice led a secret, double life. At Lake Mungo, Alice's secret past emerges.",
+      "background": "https://image.tmdb.org/t/p/original/5eaS62YjA5Z7WPcf4quyZa5VpeO.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2rhpf7jnunuOynAaVdVlUFRvQhz.svg",
+      "imdbRating": "6.2",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0816556.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1977895",
+      "type": "movie",
+      "name": "Resolution",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A man imprisons his estranged junkie friend in an isolated cabin in the boonies of San Diego to force him through a week of sobriety, but the events of that week are being mysteriously manipulated.",
+      "background": "https://image.tmdb.org/t/p/original/fF5XLTGoZEsP84wcDF3HtGNp5zm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lx3nJyKCGdkPdVYMBjq1BHfRQcz.png",
+      "imdbRating": "6.4",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1977895.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5592878",
+      "type": "movie",
+      "name": "Errementari: The Blacksmith and the Devil",
+      "releaseInfo": "2018",
+      "genres": [
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "Basque Country, Spain, 1843. A police constable arrives at a small village in \u00c1lava to investigate a mysterious blacksmith who lives alone deep in the woods.",
+      "background": "https://image.tmdb.org/t/p/original/sP3xtGBYcQejqkTn22aZz8c3U8v.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/o5a3TSGbCt0pv9Q8Qecrhq5dB25.png",
+      "imdbRating": "6.4",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5592878.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2309961",
+      "type": "movie",
+      "name": "Afflicted",
+      "releaseInfo": "2014",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Two friends' tour of Europe takes a dark turn when one of them contracts a mysterious illness. They race to find out what it is and how to cure it before the sickness consumes him completely.",
+      "background": "https://image.tmdb.org/t/p/original/5df2SlPsS3qy2ingji1Wf1sCMO.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9kdHI2k25Clvr3w3CDCHtUPAMmN.png",
+      "imdbRating": "6.2",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2309961.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0389722",
+      "type": "movie",
+      "name": "30 Days of Night",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "This is the story of an isolated Alaskan town that is plunged into darkness for a month each year when the sun sinks below the horizon. As the last rays of light fade, the town is attacked by a bloodthirsty gang of vampires bent on an uninterrupted orgy of destruction. Only the small town's husband-and-wife Sheriff team stand between the survivors and certain destruction.",
+      "background": "https://image.tmdb.org/t/p/original/w8VDpCcKezdBbXJEWMHwttI35mU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bsvXwu7NeSfiUnt99FshzVScev7.png",
+      "imdbRating": "6.6",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0389722.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32358390",
+      "type": "movie",
+      "name": "The Cycle",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+      "background": "https://image.tmdb.org/t/p/original/bgHW6AJl2SdKzxglvf9tshXbI84.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vaBgaHTD5ge9uOUFQp35dAQ891A.png",
+      "imdbRating": "6.3",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32358390.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1161864",
+      "type": "movie",
+      "name": "The Rite",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Seminary student Michael Kovak reluctantly attends exorcism school at the Vatican. While he\u2019s in Rome, Michael meets an unorthodox priest who introduces him to the darker side of his faith, uncovering the devil\u2019s reach even to one of the holiest places on Earth.",
+      "background": "https://image.tmdb.org/t/p/original/qJxSCLGqkSdlvDBIbPqCnCnvV70.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qKfjy3ysiZvSrPt9V03KANK3Nkj.png",
+      "imdbRating": "6.0",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1161864.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt18968540",
+      "type": "movie",
+      "name": "Incantation",
+      "releaseInfo": "2022",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Inspired by the true story of a family who believed they were possessed by spirits. This film follows a woman who must protect her child from a curse.",
+      "background": "https://image.tmdb.org/t/p/original/vqEX1uF3Spl12rOACQ3gJ6j4MSR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/kn9heloY8dQ8isTDgcFvBK3ZxbE.png",
+      "imdbRating": "6.3",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18968540.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5091548",
+      "type": "movie",
+      "name": "Justice League vs. Teen Titans",
+      "releaseInfo": "2016",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Robin is sent by Batman to work with the Teen Titans after his volatile behavior botches up a Justice League mission. The Titans must then step up to face Trigon after he possesses the League and threatens to conquer the world.",
+      "background": "https://image.tmdb.org/t/p/original/kYFjRRu8DF7ccv0ioOFhlPL20Df.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ouTQ3USrVHSDc0o7VNN26st7qYo.png",
+      "imdbRating": "6.9",
+      "runtime": "78 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5091548.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1596365",
+      "type": "movie",
+      "name": "The Woman in Black",
+      "releaseInfo": "2012",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "The story follows a young lawyer, Arthur Kipps, who is ordered to travel to a remote village and sort out a recently deceased client\u2019s papers. As he works alone in the client\u2019s isolated house, Kipps begins to uncover tragic secrets, his unease growing when he glimpses a mysterious woman dressed only in black. Receiving only silence from the locals, Kipps is forced to uncover the true identity of the Woman in Black on his own, leading to a desperate race against time when he discovers her true identity.",
+      "background": "https://image.tmdb.org/t/p/original/jJ3yFKs6xeVGxtmm7GXZYQ3XAvz.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9iukWL9NZB71uuQ9I2kXwgylISb.png",
+      "imdbRating": "6.4",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1596365.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0795351",
+      "type": "movie",
+      "name": "Case 39",
+      "releaseInfo": "2009",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "In her many years as a social worker, Emily Jenkins believes she has seen it all, until she meets 10-year-old Lilith and the girl's cruel parents. Emily's worst fears are confirmed when the parents try to harm the child, and so Emily assumes custody of Lilith while she looks for a foster family. However, Emily soon finds that dark forces surround the seemingly innocent girl, and the more she tries to protect Lilith, the more horrors she encounters.",
+      "background": "https://image.tmdb.org/t/p/original/1i1Jfc9e15uRM3fGp7Detsjsapw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mncXEGLeyM7ja44fxdOv3uCV3As.png",
+      "imdbRating": "6.2",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0795351.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3195644",
+      "type": "movie",
+      "name": "Insidious: Chapter 3",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A prequel set before the haunting of the Lambert family that reveals how gifted psychic Elise Rainier reluctantly agrees to use her ability to contact the dead in order to help a teenage girl who has been targeted by a dangerous supernatural entity.",
+      "background": "https://image.tmdb.org/t/p/original/1fpwEe2GvNjAq2MN2xxdifNZLBT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7rtfWngxUgPluYayNCrP2JT1dhA.png",
+      "imdbRating": "6.1",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3195644.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3387648",
+      "type": "movie",
+      "name": "The Taking of Deborah Logan",
+      "releaseInfo": "2014",
+      "genres": [
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "What starts as a poignant medical documentary about Deborah Logan's descent into Alzheimer's disease and her daughter's struggles as caregiver degenerates into a maddening portrayal of dementia at its most frightening, as hair-raising events begin to plague the family and crew and an unspeakable malevolence threatens to tear the very fabric of sanity from them all.",
+      "background": "https://image.tmdb.org/t/p/original/xqhTXB86dkKe4jalwUFIjiFgaYB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hehhj3yTWY2pNtxJIsH571ROW47.png",
+      "imdbRating": "6.1",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3387648.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8508734",
+      "type": "movie",
+      "name": "His House",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "After making a harrowing escape from war-torn South Sudan, a young refugee couple struggle to adjust to their new life in a small English town that has an unspeakable evil lurking beneath the surface.",
+      "background": "https://image.tmdb.org/t/p/original/bNZB25TQxt0jEVgJOJ09tD2es7k.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mJHVlJ75xpQOPQJ55eKtcPeqvUf.png",
+      "imdbRating": "6.4",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8508734.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4361050",
+      "type": "movie",
+      "name": "Ouija: Origin of Evil",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "In 1967 Los Angeles, a widowed mother and her two daughters add a new stunt to bolster their s\u00e9ance scam business and unwittingly invite authentic evil into their home. When the youngest daughter is overtaken by the merciless spirit, this small family confronts unthinkable fears to save her and send her possessor back to the other side.",
+      "background": "https://image.tmdb.org/t/p/original/gcwRlIbVurhcqbpYeCJU9HJgYmQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pD8mbRJlA8drKaHIWFlOB7sQyX1.png",
+      "imdbRating": "6.2",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4361050.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1172994",
+      "type": "movie",
+      "name": "The House of the Devil",
+      "releaseInfo": "2009",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A young college student who\u2019s struggling financially takes a strange babysitting job which coincides with a full lunar eclipse. She slowly realizes her clients harbor a terrifying secret, putting her life in mortal danger.",
+      "background": "https://image.tmdb.org/t/p/original/cHFIGss3Lx429OBZGfdF3noKTDV.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aAKdg71N0bxOFdlaSQ245VvE3r6.png",
+      "imdbRating": "6.3",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1172994.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0412798",
+      "type": "movie",
+      "name": "Half Light",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "Rachel Carson, a best-selling crime novelist, is devastated and filled with guilt over the accidental death of her son. Hoping that a change of scenery will help alleviate her suffering, she leaves her home in the city and moves into a vacant country house owned by a friend and begins a relationship with charming local Angus. But, just as her life is taking a turn for the better, Rachel realizes she's being romanced by a ghost, leading her to doubt her own sanity.",
+      "background": "https://image.tmdb.org/t/p/original/tQ28MXaFPwELZ0n4SYEAL6sFH4y.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0412798/img",
+      "imdbRating": "6.0",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0412798.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2226417",
+      "type": "movie",
+      "name": "Insidious: Chapter 2",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "The haunted Lambert family seeks to uncover the mysterious childhood secret that has left them dangerously connected to the spirit world.",
+      "background": "https://image.tmdb.org/t/p/original/i9oyhCYxIYH2082J0Rc3a3jQjRB.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6y11lYvQ9wMcnFTRklLRQyq2GKW.png",
+      "imdbRating": "6.6",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2226417.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2326554",
+      "type": "movie",
+      "name": "A Girl Walks Home Alone at Night",
+      "releaseInfo": "2014",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "In the Iranian ghost-town Bad City, a place that reeks of death and loneliness, the townspeople are unaware they are being stalked by a lonesome vampire.",
+      "background": "https://image.tmdb.org/t/p/original/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hufEu66WMIsRXQPBuAQUeK99Yjz.png",
+      "imdbRating": "6.9",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2326554.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0873886",
+      "type": "movie",
+      "name": "Red State",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Set in Middle America, a group of teens receive an online invitation for sex, though they soon encounter Christian fundamentalists with a much more sinister agenda.",
+      "background": "https://image.tmdb.org/t/p/original/kEr29qsdYt5FQ2sBORL9DBgGrJw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zvzUUmRr4fbN5UpF4Rj6LgMcXSl.png",
+      "imdbRating": "6.1",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0873886.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0862856",
+      "type": "movie",
+      "name": "Trick 'r Treat",
+      "releaseInfo": "2007",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "description": "Four interwoven stories that occur on Halloween: an everyday high school principal has a secret life as a serial killer; a college virgin might have just met the one guy for her; a group of teenagers pull a mean prank, and a bitter old recluse receives an uninvited guest.",
+      "background": "https://image.tmdb.org/t/p/original/7rPwe5T63MT9GfOct0be50pYdAL.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qfnITgIO3LrWnA9wEWO52cVAK5S.png",
+      "imdbRating": "6.7",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0862856.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2776344",
+      "type": "movie",
+      "name": "Pee Mak",
+      "releaseInfo": "2013",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror",
+        "Romance",
+        "War"
+      ],
+      "description": "Mak's friends just want to protect him, but his wife Nak won't let a small thing like her own death get in the way of true love.",
+      "background": "https://image.tmdb.org/t/p/original/miFiBFHoWBi9wMg527arqhFAOlK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qg9UpDnySuGq3C9ftEmfqPxFdzA.png",
+      "imdbRating": "7.2",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2776344.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2375574",
+      "type": "movie",
+      "name": "A Field in England",
+      "releaseInfo": "2013",
+      "genres": [
+        "Drama",
+        "History",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "During the Civil War in 17th-Century England, a small group of deserters flee from a raging battle through an overgrown field. They are captured by an alchemist, who forces the group to aid him in his search to find a hidden treasure that he believes is buried in the field. Crossing a vast mushroom circle, which provides their first meal, the group quickly descend into a chaos of arguments, fighting and paranoia, and, as it becomes clear that the treasure might be something other than gold, they slowly become victim to the terrifying energies trapped inside the field.",
+      "background": "https://image.tmdb.org/t/p/original/euBvKWkvYD38O7dMMvw3GvrkZoa.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/865MycFUQYFTLiNWzHUpIqE2eSP.png",
+      "imdbRating": "6.2",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2375574.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1127180",
+      "type": "movie",
+      "name": "Drag Me to Hell",
+      "releaseInfo": "2009",
+      "genres": [
+        "Horror"
+      ],
+      "description": "After denying a woman the extension she needs to keep her home, loan officer Christine Brown sees her once-promising life take a startling turn for the worse. Christine is convinced she's been cursed by a Gypsy, but her boyfriend is skeptical. Her only hope seems to lie in a psychic who claims he can help her lift the curse and keep her soul from being dragged straight to hell.",
+      "background": "https://image.tmdb.org/t/p/original/3tvwsRSIDgwJuaGdh67XZ942UMy.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zf45ErWw2ZXjw6diGNVzbxBTbfG.png",
+      "imdbRating": "6.6",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1127180.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11750282",
+      "type": "movie",
+      "name": "Don't Listen",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "After a tragic turn of events at the new home he's fixing up, Daniel hears a ghostly plea for help, spurring him to seek out a famous paranormal expert.",
+      "background": "https://image.tmdb.org/t/p/original/h00iFXMpGuls2GEnXIGFzQUeaFr.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/k7PWndchOQ1a4LFtDcOyktdS9UT.png",
+      "imdbRating": "6.1",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11750282.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3850590",
+      "type": "movie",
+      "name": "Krampus",
+      "releaseInfo": "2015",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas. Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers.",
+      "background": "https://image.tmdb.org/t/p/original/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7EAmDlsXwganMhHrmLwAAMTpuMJ.png",
+      "imdbRating": "6.2",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3850590.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12137964",
+      "type": "movie",
+      "name": "Anything for Jackson",
+      "releaseInfo": "2020",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A bereaved Satanist couple kidnap a pregnant woman so they can use an ancient spellbook to put their dead grandson's spirit into her unborn child, but they end up summoning more than they bargained for.",
+      "background": "https://image.tmdb.org/t/p/original/xo0bsMDMKvwxHzI1HWMSW5wXAbP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5CeRKupBenpKsvnoqpImIhp5Yz4.png",
+      "imdbRating": "6.3",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12137964.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2793490",
+      "type": "movie",
+      "name": "Starry Eyes",
+      "releaseInfo": "2014",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A hopeful young starlet uncovers the ominous origins of the Hollywood elite and enters into a deadly agreement in exchange for fame and fortune.",
+      "background": "https://image.tmdb.org/t/p/original/nKXnqssHmh6miZU3jyG5Mz1jpQ3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/n04ACN9nX6GsRNuBGBfgjIhVDjZ.png",
+      "imdbRating": "6.0",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2793490.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt22796890",
+      "type": "movie",
+      "name": "Hell House LLC Origins: The Carmichael Manor",
+      "releaseInfo": "2023",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A group of cold case investigators stay at the Carmichael Manor, site of the grisly and unsolved murders of the Carmichael family back in the eighties. After four nights, the group was never heard from again. What is discovered on their footage is even more disturbing than anything found on the Hell House tapes.",
+      "background": "https://image.tmdb.org/t/p/original/EEASOZj5Mm2u6G3K4HS4pKIlfC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/95S6im6FGaR0Z3V2Nz2UQqWamGY.png",
+      "imdbRating": "6.2",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22796890.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2554274",
+      "type": "movie",
+      "name": "Crimson Peak",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "In the aftermath of a family tragedy, an aspiring author is torn between love for her childhood friend and the temptation of a mysterious outsider. Trying to escape the ghosts of her past, she is swept away to a house that breathes, bleeds\u2026 and remembers.",
+      "background": "https://image.tmdb.org/t/p/original/xXhuRXar7BfPUG7rog0C6pgLZlh.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tARsgIuOIgj8H9GzAWAxoXTHpyR.png",
+      "imdbRating": "6.5",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2554274.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5516328",
+      "type": "movie",
+      "name": "Ghost Stories",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Professor Philip Goodman devotes his life to exposing phony psychics and fraudulent supernatural shenanigans. His skepticism soon gets put to the test when he receives news of three chilling and inexplicable cases -- disturbing visions in an abandoned asylum, a car accident deep in the woods and the spirit of an unborn child. Even scarier -- each of the macabre stories seems to have a sinister connection to the professor's own life.",
+      "background": "https://image.tmdb.org/t/p/original/7vyzEMfcEpBChEyK7cP6XW6B7hi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rslB7bC8ydfTcjJeKWIfM9BvlCx.png",
+      "imdbRating": "6.4",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5516328.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0455760",
+      "type": "movie",
+      "name": "Dead Silence",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Jamie returns to his hometown in search of answers to his wife's murder, which occurred after receiving a weird package containing a ventriloquist dummy named Billy, which may be linked to the legend of ventriloquist Mary Shaw. Destined to find out the truth, Jamie goes to the town of Raven's Fair, where Shaw used to perform and is buried. But Jamie is in for more than he expected.",
+      "background": "https://image.tmdb.org/t/p/original/xMjAkXpCb55FTAV7By31p3TQMxb.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3yU7x8y4GBBZyyXBbU9ByHzjMor.png",
+      "imdbRating": "6.2",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0455760.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2450186",
+      "type": "movie",
+      "name": "V/H/S/2",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Inside a darkened house looms a column of TVs littered with VHS tapes, a pagan shrine to forgotten analog gods. The screens crackle and pop endlessly with monochrome vistas of static white noise permeating the brain and fogging concentration. But you must fight the urge to relax: this is no mere movie night. Those obsolete spools contain more than just magnetic tape. They are imprinted with the very soul of evil.",
+      "background": "https://image.tmdb.org/t/p/original/aELgHEHFGDCcGslMoyg9KGiDV4v.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ufgpauFKtR7W4CtyEQsFOpOiZrb.svg",
+      "imdbRating": "6.0",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2450186.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1193126",
+      "type": "movie",
+      "name": "Locke & Key",
+      "releaseInfo": "2011",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Three children become the caretakers of a New England mansion that is home to a bevy of secrets and magic.",
+      "background": "https://image.tmdb.org/t/p/original/zT0gHcGOXEtVd0K4MIiByIq9jf0.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1193126/img",
+      "imdbRating": "7.2",
+      "runtime": "54 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1193126.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4273292",
+      "type": "movie",
+      "name": "Under the Shadow",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Thriller",
+        "War"
+      ],
+      "description": "After Shideh's building is hit by a missile during the Iran-Iraq War, a superstitious neighbor suggests that the missile was cursed and might be carrying malevolent Middle-Eastern spirits. She becomes convinced a supernatural force within the building is attempting to possess her daughter Dorsa, and she has no choice but to confront these forces if she is to save her daughter and herself.",
+      "background": "https://image.tmdb.org/t/p/original/keX3XBX34vUDDULvcohfzPXIU8T.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/is7zNzRhXTThkFbDiwJF4e5jVA7.png",
+      "imdbRating": "6.8",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4273292.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0422272",
+      "type": "movie",
+      "name": "Fragile",
+      "releaseInfo": "2005",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Haunted by memories of a patient's death, a nurse takes a job at an antiquated hospital for children. Soon she learns that the kids fear a ghost that prowls the floors and will not allow anyone to leave. Amy tries to protect them and convince the other staffers of the evil that lurks there.",
+      "background": "https://image.tmdb.org/t/p/original/laHt3sEdpLt8Y1vrY8B13woemYw.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dcOSZi880nArIGUxedAjGgVpQHI.png",
+      "imdbRating": "6.0",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0422272.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2510700",
+      "type": "movie",
+      "name": "Palace of the Damned",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Following in the footsteps of her late fianc\u00e9e, who drowned under mysterious circumstances, Rebecca (played by Katie Savoy) and her film crew are in China making a documentary about the Chinese Ghost Festival. There, she learns of a story about a concubine Chan Ju Chi who is violently murdered and thrown into a well by the head concubine Ping Wei (Played by JuJu Chan) within the secret grounds of a palace. Legend has it that the Chan Ju Chi has risen to become a \"jiangshi\", killing innocent people in the hope of taking over their bodies. Things take a turn when a worker is attacked in a decrepit well within an old palace. Rebecca tries to piece together the mystery behind the legend as one by one the people she knows are gruesomely murdered.",
+      "background": "https://images.metahub.space/background/medium/tt2510700/img",
+      "logo": "https://live.metahub.space/logo/medium/tt2510700/img",
+      "imdbRating": "6.8",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2510700.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13446168",
+      "type": "movie",
+      "name": "The Medium",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A shaman's family learn that their goddess is supposedly controlling one of them. However, their lives take a frightening turn when they realise the goddess has nothing to do with the possession.",
+      "background": "https://image.tmdb.org/t/p/original/iwCti1LGupsMjCzuhaccUA4OZfo.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tbGBBP0oYMove4HLNbTNvNVbsnV.png",
+      "imdbRating": "6.5",
+      "runtime": "131 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13446168.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0397101",
+      "type": "movie",
+      "name": "The Skeleton Key",
+      "releaseInfo": "2005",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A hospice nurse working at a spooky New Orleans plantation home finds herself entangled in a mystery involving the house's dark past.",
+      "background": "https://image.tmdb.org/t/p/original/uzHTp5aFmnSBJVkupHlHe2m70gj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oXthlnerD3WPFTlb7j1nA0RrjsE.png",
+      "imdbRating": "6.5",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0397101.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6217306",
+      "type": "movie",
+      "name": "Apostle",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "In 1905, a man travels to a remote island in search of his missing sister who has been kidnapped by a mysterious religious cult.",
+      "background": "https://image.tmdb.org/t/p/original/tvGTSdLjKJgFHTcF4x9HSxoTIgW.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mgUhrL1JVZM8TpZrmaSZRYsSC6E.png",
+      "imdbRating": "6.3",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6217306.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3705412",
+      "type": "movie",
+      "name": "Deathgasm",
+      "releaseInfo": "2015",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Music"
+      ],
+      "description": "Two teenage boys unwittingly summon an ancient evil entity known as The Blind One by delving into black magic while trying to escape their mundane lives.",
+      "background": "https://image.tmdb.org/t/p/original/57r7rIi6ELQYCPCOTR8kTXiFcVc.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5xuvdj0b5xegfSDKgfeZWSUvjCd.png",
+      "imdbRating": "6.3",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3705412.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0829150",
+      "type": "movie",
+      "name": "Dracula Untold",
+      "releaseInfo": "2014",
+      "genres": [
+        "Action",
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "Vlad Tepes is a great hero, but when he learns the Sultan is preparing for battle and needs to form an army of 1,000 boys, he vows to find a way to protect his family. Vlad turns to dark forces in order to get the power to destroy his enemies and agrees to go from hero to monster as he's turned into the mythological vampire, Dracula.",
+      "background": "https://image.tmdb.org/t/p/original/oa0bHsnrD96miW3Yx10HWb211Sj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/eEBXPcuUcWUVmfZgEcR4aNnvgg0.png",
+      "imdbRating": "6.3",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0829150.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8745960",
+      "type": "movie",
+      "name": "Daniel Isn't Real",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "A troubled college freshman resurrects his imaginary friend to help him cope with a violent trauma.",
+      "background": "https://image.tmdb.org/t/p/original/vsK0qiNXlAlZxQUoM7hjAjFvZmF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hdYMl0aQl1Eim5NHfqQZkpcvEQ5.svg",
+      "imdbRating": "6.0",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8745960.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3174376",
+      "type": "movie",
+      "name": "Before I Wake",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "An orphaned child's dreams\u2014and nightmares\u2014manifest physically as he sleeps.",
+      "background": "https://image.tmdb.org/t/p/original/xPbm6DJCn26NHvRwsuG9eGC0b3y.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/thd70aHJNo2yP30Gxs9xPyZT7Hv.png",
+      "imdbRating": "6.2",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3174376.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8296030",
+      "type": "movie",
+      "name": "You Won't Be Alone",
+      "releaseInfo": "2022",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "In an isolated mountain village in 19th century Macedonia, a young feral witch accidentally kills a peasant. She assumes the peasant's shape to see what life is like in her skin, igniting a deep seated curiosity to experience life inside the bodies of others.",
+      "background": "https://image.tmdb.org/t/p/original/qEYcteWFxQjfyjMrZCWcaLfHSe1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mO0NASuxKbhxz1ZYIlY5hUoskdq.png",
+      "imdbRating": "6.4",
+      "runtime": "108 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8296030.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9812474",
+      "type": "movie",
+      "name": "Lamb",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "An Icelandic couple live with their herd of sheep on a beautiful but remote farm. When they discover a mysterious newborn on their land, they decide to keep it and raise it as their own. This unexpected development and the prospects of a new family brings them much joy before ultimately destroying them.",
+      "background": "https://image.tmdb.org/t/p/original/96uOMED23ZLBtb0HQQ5Urr3qMRp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vMoCNDdOUiEbBSa1WwLhBM5KTgv.png",
+      "imdbRating": "6.3",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9812474.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0404032",
+      "type": "movie",
+      "name": "The Exorcism of Emily Rose",
+      "releaseInfo": "2005",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "When a young girl called Emily Rose dies, everyone puts blame on the exorcism which was performed on her by Father Moore prior to her death. The priest is arrested on suspicion of murder. The trial begins with lawyer Erin Bruner representing Moore, but it is not going to be easy, as no one wants to believe what Father Moore says is true.",
+      "background": "https://image.tmdb.org/t/p/original/eHT36hVNslbJXCY3SXgtzxPE3cl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/iTnLkG3ewuzfOqiWxr8rBycPOds.svg",
+      "imdbRating": "6.7",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0404032.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0455407",
+      "type": "movie",
+      "name": "The Crazies",
+      "releaseInfo": "2010",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Four friends find themselves trapped in their small hometown after they discover their friends and neighbors going quickly and horrifically insane.",
+      "background": "https://image.tmdb.org/t/p/original/n6wLCq16XxY5p0PG3EWU18LdFAM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/fGAgQDnqIUyIDHoGvlSsdoH2HBK.png",
+      "imdbRating": "6.5",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0455407.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7069210",
+      "type": "movie",
+      "name": "The Conjuring: The Devil Made Me Do It",
+      "releaseInfo": "2021",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Paranormal investigators Ed and Lorraine Warren encounter what would become one of the most sensational cases from their files. The fight for the soul of a young boy takes them beyond anything they'd ever seen before, to mark the first time in U.S. history that a murder suspect would claim demonic possession as a defense.",
+      "background": "https://image.tmdb.org/t/p/original/p26c040MErns7DJYhisa1CpVB5i.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xcYAljbEU9BL7zJNhaDLAbUuryV.svg",
+      "imdbRating": "6.2",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7069210.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2784936",
+      "type": "movie",
+      "name": "Backtrack",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Troubled psychotherapist Peter Bowers is suffering from nightmares and eerie visions. When he uncovers a horrifying secret that all of his patients share, he is put on a course that takes him back to the small hometown he fled years ago. There he confronts his demons and unravels a mystery 20 years in the making.",
+      "background": "https://image.tmdb.org/t/p/original/yr9UxlMes1AzYUxscoPo7dSmiTv.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ylecGzf64PTBY3Vz9x1hp4RWDPt.png",
+      "imdbRating": "6.0",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2784936.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1179069",
+      "type": "movie",
+      "name": "6 Souls",
+      "releaseInfo": "2010",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A female forensic psychiatrist discovers that all of one of her patient's multiple personalities are murder victims. She will have to find out what's happening before her time is finished.",
+      "background": "https://image.tmdb.org/t/p/original/fBp0V9RW5MJqq3t9odMZXpPjIoJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/hHKOIRbuK52Pv0UeRXBFLyYQ2dT.png",
+      "imdbRating": "6.0",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1179069.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1687901",
+      "type": "movie",
+      "name": "The Awakening",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "In post\u2013War England, a writer and sometime-ghost hunter investigates a reported haunting at a boys boarding school.",
+      "background": "https://image.tmdb.org/t/p/original/1Rw3KOjmKY4QrJ9MKugIo3F5FjO.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ybn8CrPubqB2IaGYwpwg2aFoE3Y.png",
+      "imdbRating": "6.5",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1687901.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6304046",
+      "type": "movie",
+      "name": "Thelma",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "A college student starts to experience extreme seizures. She soon learns that the violent episodes are a symptom of inexplicable abilities.",
+      "background": "https://image.tmdb.org/t/p/original/zqCxkgcgg0BqcF2VCYZa6uHBG4C.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/d98J1m8bvOzqcuceEs3Lp7yq1q.png",
+      "imdbRating": "6.9",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6304046.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7464188",
+      "type": "movie",
+      "name": "In Fabric",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A haunting ghost story set against the backdrop of a busy winter sales period in a department store, following the life of a cursed dress as it passes from person to person, with devastating consequences.",
+      "background": "https://image.tmdb.org/t/p/original/97NFoAp9JdgXqBQG6aoUprF6zbS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5MxESyXcqaNIOhHwOwxZSZNnniT.png",
+      "imdbRating": "6.1",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7464188.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6402468",
+      "type": "movie",
+      "name": "Blood Red Sky",
+      "releaseInfo": "2021",
+      "genres": [
+        "Action",
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A woman with a mysterious illness is forced into action when a group of terrorists attempt to hijack a transatlantic overnight flight. In order to protect her son she will have to reveal a dark secret, and unleash the inner monster she has fought to hide.",
+      "background": "https://image.tmdb.org/t/p/original/s15olg5LwRqTjgDd5KIfVXhcoqs.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gQSekp1daplahrhDEsQCpOdZg93.png",
+      "imdbRating": "6.1",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6402468.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14536120",
+      "type": "movie",
+      "name": "The Master and Margarita",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "A writer in 1930s Moscow has his work banned and is expelled from the official union, leaving him without income. He then writes a novel about a mysterious dark visitor and gradually starts confusing his real life with the story.",
+      "background": "https://image.tmdb.org/t/p/original/els3qltvcOnflTlU48iyfMPIctU.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ivBDUFrKQiAa2uA6WAxHrh8GqJY.png",
+      "imdbRating": "7.1",
+      "runtime": "157 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14536120.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7076834",
+      "type": "movie",
+      "name": "Satan's Slaves",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Mystery"
+      ],
+      "description": "After dying from a strange illness that she suffered for three years, a mother returns home to pick up her children.",
+      "background": "https://image.tmdb.org/t/p/original/5PD7GeOq9Npk7wz7QPz1MoK09Mh.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/5zgHDG9xdrPXzS2CASyY0EI1EoI.png",
+      "imdbRating": "6.5",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7076834.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7917178",
+      "type": "movie",
+      "name": "Caveat",
+      "releaseInfo": "2021",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A lone drifter suffering from partial memory loss accepts a job to look after a psychologically troubled woman in an abandoned house on an isolated island.",
+      "background": "https://image.tmdb.org/t/p/original/zlxUP1KRklLBx7IZfjcBm5bZNe3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uzdIaXPcWTbAhkWxA35xU4g90pI.png",
+      "imdbRating": "6.0",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7917178.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0465203",
+      "type": "movie",
+      "name": "Them",
+      "releaseInfo": "2006",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Lucas and Clementine live peacefully in their isolated country house, but one night they wake up to strange noise. They're not alone... and a group of hooded assailants begin to terrorize them throughout the night.",
+      "background": "https://image.tmdb.org/t/p/original/xwSFvt9l7YilxS27wDmZuERIVrT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qUoOPqSgGojLxdMhmWBW1dKEpnS.png",
+      "imdbRating": "6.3",
+      "runtime": "77 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0465203.jpg?fallback=true",
+      "posterShape": "poster"
     }
   ]
 }
