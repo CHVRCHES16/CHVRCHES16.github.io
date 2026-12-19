@@ -1,76 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt34895535",
-      "type": "movie",
-      "name": "Nimrods",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "description": "Three buddies drive cross-country in a van, causing mayhem and mischief while racing to LA for their big break: opening for Green Day on New Year's Eve.",
-      "background": "https://images.metahub.space/background/medium/tt34895535/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34895535/img",
-      "imdbRating": "7.0",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34895535.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt30505578",
-      "type": "movie",
-      "name": "Feed",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
-      "background": "https://images.metahub.space/background/medium/tt30505578/img",
-      "logo": "https://images.metahub.space/logo/medium/tt30505578/img",
-      "imdbRating": "3.6",
-      "runtime": "82 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30505578.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt8820258",
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "When Farva's over-the-top Indian engagement to Thorny's sister spirals into chaos, the Super Troopers must navigate Thorny's schemes to break up the relationship, all while trying to bring down a pernicious new drug ring.",
-      "background": "https://images.metahub.space/background/medium/tt8820258/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8820258/img",
-      "imdbRating": "6.1",
-      "runtime": "104 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8820258.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42359281",
-      "type": "movie",
-      "name": "The Wandering Creature (And Other Tales)",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "Writer/director Christopher R. Mihm takes a stab (pun intended) at an anthology movie in the vein of \"Twilight Zone: The Movie,\" \"Trilogy of Terror,\" and \"Creepshow,\" albeit in his signature retro-B-movie style! In a series of linked, short tales-of-horror, an unmanned spacecraft returning from the asteroid Vesta breaks up upon re-entry into the Earth's atmosphere and scatters sample containers across Phantom Lake County! Not-so-unexpectedly, contact with the mysterious, otherworldly contents of these canisters creates a whole host of terrifying creatures\u2014like mushroom monsters, killer garden gnomes, and more!",
-      "background": "https://live.metahub.space/background/medium/tt42359281/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42359281/img",
-      "imdbRating": "3.4",
-      "runtime": "73 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42359281.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt43657327",
       "type": "movie",
       "name": "Big Chicken: A Fast Food Conspiracy",
@@ -1671,6 +1601,73 @@
       "imdbRating": "6.5",
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15840272.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32022863",
+      "type": "movie",
+      "name": "Jinx",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Crime"
+      ],
+      "description": "Three years ago she stole a secret worth killing for. And now that she's back, this thief for hire has his own reasons for revenge. But just how far can he trust her?",
+      "background": "https://live.metahub.space/background/medium/tt32022863/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32022863/img",
+      "imdbRating": "5.2",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32022863.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36809541",
+      "type": "movie",
+      "name": "Playground",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "A lonely teenage girl joins a school for promising killers and trains hard to become an professional assassin as she uncovers the mysteries of her parents' death.",
+      "background": "https://live.metahub.space/background/medium/tt36809541/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36809541/img",
+      "imdbRating": "5.7",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36809541.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34383465",
+      "type": "movie",
+      "name": "Nightborn",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbi...",
+      "background": "https://images.metahub.space/background/medium/tt34383465/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34383465/img",
+      "imdbRating": "5.6",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34383465.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43518493",
+      "type": "movie",
+      "name": "Big Buck Massacre",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A sales team's corporate hunting retreat turns deadly when a monstrous zombie deer forces the dysfunctional coworkers to fight for survival.",
+      "background": "https://live.metahub.space/background/medium/tt43518493/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43518493/img",
+      "imdbRating": "4.9",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43518493.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
