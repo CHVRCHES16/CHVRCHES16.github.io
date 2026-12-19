@@ -12,7 +12,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "runtime": "116 min"
     },
     {
@@ -109,22 +109,6 @@
       "background": "https://images.metahub.space/background/medium/tt17055444/img",
       "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
       "runtime": "110 min"
-    },
-    {
-      "id": "tt8760666",
-      "type": "movie",
-      "name": "Truly Naked",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "An introverted teen who has only experienced sex through the lens while working for his father's pornography business must step out from behind the camera.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8760666.jpg?fallback=true",
-      "background": "https://live.metahub.space/background/medium/tt8760666/img",
-      "logo": "https://live.metahub.space/logo/medium/tt8760666/img",
-      "imdbRating": "6.2",
-      "runtime": "102 min"
     },
     {
       "id": "tt40047746",
