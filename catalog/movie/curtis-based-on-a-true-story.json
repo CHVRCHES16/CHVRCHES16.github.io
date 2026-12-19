@@ -1,0 +1,374 @@
+{
+  "metas": [
+    {
+      "id": "tt2980516",
+      "type": "movie",
+      "name": "The Theory of Everything",
+      "releaseInfo": "2014",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Once a healthy, active young man, Hawking received an earth-shattering diagnosis at 21 years of age. With Jane fighting tirelessly by his side, Stephen embarks on his most ambitious scientific work, studying the very thing he now has precious little of \u2013 time.",
+      "background": "https://image.tmdb.org/t/p/original/dh2QT3TPtAQf057yeLpNMuaJlmp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rKPky948NRt6ldeHGJUBoG7Zbda.png",
+      "imdbRating": "7.7",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2980516.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5177114",
+      "type": "movie",
+      "name": "Young Woman and the Sea",
+      "releaseInfo": "2024",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance",
+        "Sport"
+      ],
+      "description": "This is the extraordinary true story of Trudy Ederle, the first woman to successfully swim the English Channel. Through the steadfast support of her older sister and supportive trainers, she overcame adversity and the animosity of a patriarchal society to rise through the ranks of the Olympic swimming team and complete the 21-mile trek from France to England.",
+      "background": "https://image.tmdb.org/t/p/original/fpo2qM5b4gTF5EHuYGlxsDIlZOj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bk3Zp7QmcsvogyAw4sVaSNVxTDy.png",
+      "imdbRating": "7.5",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5177114.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0119008",
+      "type": "movie",
+      "name": "Donnie Brasco",
+      "releaseInfo": "1997",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "description": "An FBI undercover agent infiltrates the mob and identifies more with the mafia life at the expense of his regular one.",
+      "background": "https://image.tmdb.org/t/p/original/gXWzBnxUfLCT0w0WzAmJ5wF37hC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sE08WhnQ6N4hwfM2dSGCyJdyozF.png",
+      "imdbRating": "7.7",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119008.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5827916",
+      "type": "movie",
+      "name": "A Hidden Life",
+      "releaseInfo": "2019",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "description": "Austrian farmer Franz J\u00e4gerst\u00e4tter faces the threat of execution for refusing to fight for the Nazis during World War II.",
+      "background": "https://image.tmdb.org/t/p/original/zxY1yP9FjJpV7T3hxqBBI5WNydx.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/oiI4wglptYOi5a2OgKl54gEPJvT.png",
+      "imdbRating": "7.4",
+      "runtime": "173 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5827916.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6141246",
+      "type": "movie",
+      "name": "The Aeronauts",
+      "releaseInfo": "2019",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Romance"
+      ],
+      "description": "In 1862, daredevil balloon pilot Amelia Wren teams up with pioneering meteorologist James Glaisher to advance human knowledge of the weather and fly higher than anyone in history. While breaking records and advancing scientific discovery, their voyage to the very edge of existence helps the unlikely pair find their place in the world they have left far below them. But they face physical and emotional challenges in the thin air, as the ascent becomes a fight for survival.",
+      "background": "https://image.tmdb.org/t/p/original/7ix85G1OWNBXIgk0cucoeMRXv2G.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jhM1gO1CyqtIY6IvFMlQMdZH8ky.png",
+      "imdbRating": "6.6",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6141246.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0424205",
+      "type": "movie",
+      "name": "Joyeux Noel",
+      "releaseInfo": "2005",
+      "genres": [
+        "Drama",
+        "History",
+        "Music",
+        "Romance",
+        "War"
+      ],
+      "description": "France, 1914, during World War I. On Christmas Eve, an extraordinary event takes place in the bloody no man's land that the French and the Scots dispute with the Germans\u2026",
+      "background": "https://image.tmdb.org/t/p/original/5ChBhGXIX7RgOMSjIlXgBp6UjMf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2iJa1msjsba9piYeArw6r7dVLXF.png",
+      "imdbRating": "7.6",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0424205.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8368512",
+      "type": "movie",
+      "name": "The Courier",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "History",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Cold War spy Greville Wynne and his Russian source try to put an end to the Cuban Missile Crisis.",
+      "background": "https://image.tmdb.org/t/p/original/sFEDBymGs32vSZ5rkfGWYpQpaEf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xp6teKFbKa0E0ZJkZsWY2TyZwyM.png",
+      "imdbRating": "7.2",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8368512.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2119532",
+      "type": "movie",
+      "name": "Hacksaw Ridge",
+      "releaseInfo": "2016",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "War"
+      ],
+      "description": "WWII American Army Medic Desmond T. Doss, who served during the Battle of Okinawa, refuses to kill people and becomes the first Conscientious Objector in American history to receive the Congressional Medal of Honor.",
+      "background": "https://image.tmdb.org/t/p/original/vDKRMZGFTKP9nQolzeSB1rB1w6p.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/gAv138RfAa2oWd7xAQqE9mwt2sU.png",
+      "imdbRating": "8.1",
+      "runtime": "139 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2119532.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9522946",
+      "type": "movie",
+      "name": "Harvest",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Based on the extraordinary true story of a German Baron in desperate need of a heart transplant. In spite of astonishing circumstances, he goes on a journey through the Black Market underbelly to find hope in the darkness.",
+      "background": "https://images.metahub.space/background/medium/tt9522946/img",
+      "logo": "https://live.metahub.space/logo/medium/tt9522946/img",
+      "imdbRating": "9.1",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9522946.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0436971",
+      "type": "movie",
+      "name": "Why We Fight",
+      "releaseInfo": "2005",
+      "genres": [
+        "Documentary",
+        "History",
+        "War"
+      ],
+      "description": "Is American foreign policy dominated by the idea of military supremacy? Has the military become too important in American life? Jarecki's shrewd and intelligent polemic would seem to give an affirmative answer to each of these questions.",
+      "background": "https://image.tmdb.org/t/p/original/5eR0yLNVyalvzLdhuO8mWdd3ECk.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt0436971/img",
+      "imdbRating": "8.0",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0436971.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4686844",
+      "type": "movie",
+      "name": "The Death of Stalin",
+      "releaseInfo": "2017",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "History"
+      ],
+      "description": "When dictator Joseph Stalin dies, his parasitic cronies square off in a frantic power struggle to become the next Soviet leader. As they bumble, brawl and back-stab their way to the top, the question remains \u2014 just who is running the government?",
+      "background": "https://image.tmdb.org/t/p/original/x2FqFdUxRekbNdow3vZdtDqL96z.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4BzcjSKrdd0IygSBORxg7bJOw9S.png",
+      "imdbRating": "7.3",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4686844.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0120815",
+      "type": "movie",
+      "name": "Saving Private Ryan",
+      "releaseInfo": "1998",
+      "genres": [
+        "Drama",
+        "War"
+      ],
+      "description": "As U.S. troops storm the beaches of Normandy, three brothers lie dead on the battlefield, with a fourth trapped behind enemy lines. Ranger captain John Miller and seven men are tasked with penetrating German-held territory and bringing the boy home.",
+      "background": "https://image.tmdb.org/t/p/original/rW2xRFlJRbTnBJlQTSjQmjevIwb.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vLkIhkELQkSEzprWGLss5egANUq.svg",
+      "imdbRating": "8.6",
+      "runtime": "169 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120815.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40224399",
+      "type": "movie",
+      "name": "Untold: Chess Mates",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "Crime",
+        "Sport"
+      ],
+      "description": "Magnus Carlsen, widely regarded as the greatest chess player of all time, is challenged by Hans Niemann, a rising star who capitalizes on the meteoric growth of online chess. Niemann\u2019s ascension culminated in an epic, controversy-shrouded victory over Carlsen at the 2022 Sinquefield Cup, which eventually led to allegations and revelations of cheating. Determined to clear his name, Niemann fights his way back to the top of the chess world, setting the stage for a high-stakes rematch with Carlsen in 2024.",
+      "background": "https://image.tmdb.org/t/p/original/8SEs6yUgrE5shU8tqXuR2MQIdlc.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aW1W35NCzwVkBmPhVjLQWHqracy.png",
+      "imdbRating": "6.9",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40224399.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1083452",
+      "type": "movie",
+      "name": "Eddie the Eagle",
+      "releaseInfo": "2016",
+      "genres": [
+        "Adventure",
+        "Biography",
+        "Comedy",
+        "Drama",
+        "History",
+        "Sport"
+      ],
+      "description": "The feel-good story of Michael 'Eddie' Edwards, an unlikely but courageous British ski-jumper who never stopped believing in himself\u2014even as an entire nation was counting him out. With the help of a rebellious and charismatic coach, Eddie takes on the establishment and wins the hearts of sports fans around the world by making an improbable and historic showing at the 1988 Calgary Winter Olympics.",
+      "background": "https://image.tmdb.org/t/p/original/jbcEWHYpnlZ1aiMCLcRyiIhwUwY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rvhE1kZ1j4lsob5uT6jTv20vUsr.png",
+      "imdbRating": "7.3",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1083452.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0870111",
+      "type": "movie",
+      "name": "Frost/Nixon",
+      "releaseInfo": "2008",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "description": "For three years after being forced from office, Nixon remained silent. But in summer 1977, the steely, cunning former commander-in-chief agreed to sit for one all-inclusive interview to confront the questions of his time in office and the Watergate scandal that ended his presidency. Nixon surprised everyone in selecting Frost as his televised confessor, intending to easily outfox the breezy British showman and secure a place in the hearts and minds of Americans. Likewise, Frost's team harboured doubts about their boss's ability to hold his own. But as the cameras rolled, a charged battle of wits resulted.",
+      "background": "https://image.tmdb.org/t/p/original/20wSDAS6rUWhkZQ2PxPC9TRsAd1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/32kwhKduM7sQ2LG8HzANlEsPcJ1.png",
+      "imdbRating": "7.6",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0870111.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3721954",
+      "type": "movie",
+      "name": "Maudie",
+      "releaseInfo": "2016",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Canadian folk artist Maud Lewis falls in love with a fishmonger while working for him as a live-in housekeeper.",
+      "background": "https://image.tmdb.org/t/p/original/3J59Ai3VHP4m5jl7CoVM7mpoMrj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zwK8825qtyja5T44E40cLD2Pz80.png",
+      "imdbRating": "7.6",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3721954.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4005402",
+      "type": "movie",
+      "name": "Colonia",
+      "releaseInfo": "2015",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "A young woman's desperate search for her abducted boyfriend draws her into the infamous Colonia Dignidad, a sect nobody ever escaped from.",
+      "background": "https://image.tmdb.org/t/p/original/6gtlv8NYhzEeRyfbIbfeXp5KVJR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jDOeqFwmhw31gBdazNiGjfrUMro.png",
+      "imdbRating": "7.0",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4005402.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0427309",
+      "type": "movie",
+      "name": "The Great Debaters",
+      "releaseInfo": "2007",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Romance"
+      ],
+      "description": "The true story of a brilliant but politically radical debate team coach who uses the power of words to transform a group of underdog African-American college students into a historical powerhouse that took on the Harvard elite.",
+      "background": "https://image.tmdb.org/t/p/original/waOYBThLihaTKUFOAzjvhPjBmrS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uojNrXnEkFErbyMvX7qfatcjCl3.png",
+      "imdbRating": "7.5",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0427309.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44822485",
+      "type": "movie",
+      "name": "Norm: The Tale of Norm Macdonald",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "description": "The life and career of the stand-up and Saturday Night Live legend Norm Macdonald, from his rise as the deadpan anchor of Weekend Update to his enduring legacy as a comedian's comedian, built entirely from archival footage, personal photos, and rare home videos contributed by fans and friends.",
+      "background": "https://image.tmdb.org/t/p/original/hE90kqyiFm9apunHLQirvdO7KyR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uBYReWhXWWyMoOvv7s0XpAcFqxb.png",
+      "imdbRating": "7.8",
+      "runtime": "126 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7832124",
+      "type": "movie",
+      "name": "Muslum",
+      "releaseInfo": "2018",
+      "genres": [
+        "Biography",
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "description": "A biopic about the Turkish vocal artist M\u00fcsl\u00fcm G\u00fcrses. Born into a poor household, Muslum found his redemption in music from the initial trauma that lingered over his musical and personal life as internalizing the grief. He rose through his ashes of shattered dreams like a phoenix. He walked in darkness, sang songs filled with sorrow which stirred people's souls and created a cult following. They were calling him \"Baba\" (The Father).",
+      "background": "https://image.tmdb.org/t/p/original/tTvht2fWfecG8gcS5DKurxJjZdE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vty947xCzyI7eAa37lIpM08UUlT.png",
+      "imdbRating": "7.6",
+      "runtime": "136 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7832124.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
