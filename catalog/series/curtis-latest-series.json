@@ -1,23 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "description": "As geopolitical tensions escalate toward crisis, a heroic female Naval Officer becomes entangled with the outwardly charismatic and enigmatic Secretary of Defense, only to uncover that he may be at the center of a dangerous conspiracy.",
-      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
-      "imdbRating": "5.0",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt18224594",
       "type": "series",
       "name": "Blade Runner 2099",
@@ -226,6 +209,402 @@
       "imdbRating": "7.6",
       "runtime": "45 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33539520.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37433759",
+      "type": "series",
+      "name": "Trinity",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "As geopolitical tensions escalate toward crisis, a heroic female Naval Officer becomes entangled with the outwardly charismatic and enigmatic Secretary of Defense, only to uncover that he may be at the center of a dangerous conspiracy.",
+      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sPehxroMGCSpcaGJbMgZCe7uCrA.png",
+      "imdbRating": "5.0",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28230655",
+      "type": "series",
+      "name": "Among Us",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Horror",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Eccentric, monochromatic crewmates of a ship transporting junk across the galaxy must root out an Impostor in their midst before they fall victim to its villainous designs. Based on Innersloth\u2019s global video game phenomenon of the same name.",
+      "background": "https://image.tmdb.org/t/p/original/zoa11EvyuasC3j7PmH1QGftrSvf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xolhstrPkFi6fvHk34YbASuRuaY.png",
+      "imdbRating": "7.2",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28230655.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt30460310",
+      "type": "series",
+      "name": "Spider-Noir",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Ben Reilly, a seasoned, down on his luck private investigator in 1930s New York, is forced to grapple with his past life, following a deeply personal tragedy, as the city's one and only superhero.",
+      "background": "https://image.tmdb.org/t/p/original/6t2FvBr9DS8MOq0m5FAwPBCdAW5.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/o2D8loRUDlEuOf7BMRgulerNJ6p.png",
+      "imdbRating": "7.6",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30460310.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33265765",
+      "type": "series",
+      "name": "Legends",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "In the early 1990s, Her Majesty\u2019s Customs and Excise was losing its battle with illegal drug smuggling across Britain\u2019s borders. The solution was extraordinary. In a top-secret operation, a small team of Customs employees were sent undercover. Their task - to infiltrate Britain\u2019s most dangerous drug gangs. But these were not trained spies. They were normal men and women, plucked from ordinary lives around the UK, put through a basic training regime and tasked with building new identities in the criminal underworld. These identities were called Legends.",
+      "background": "https://image.tmdb.org/t/p/original/4CtOMphAmfHJ6cztlAYjkdStkHP.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jgN2pRkzfDr2rVCnzB92KvxB1Mr.png",
+      "imdbRating": "7.8",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33265765.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31810018",
+      "type": "series",
+      "name": "Jo Nesbo's Detective Hole",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When a series of ritualistic murders hits Oslo, a gifted detective must navigate a puzzle of patterns, corruption and his own demons to catch the killer.",
+      "background": "https://image.tmdb.org/t/p/original/e9HhOb3o22t89lnpN511GzZE0Fp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/4TEU63rtuv1zrvF0fGoSiGkaBuJ.png",
+      "imdbRating": "7.6",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31810018.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385331",
+      "type": "series",
+      "name": "DTF St. Louis",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A darkly comedic tale of three middle-aged individuals entangled in a love triangle, leading to one's untimely demise.",
+      "background": "https://image.tmdb.org/t/p/original/7aWCYXHvnc9m71iTDmLF4DW4cr4.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tjnwKNS1pq3LPRlQDAR9nicuHTk.png",
+      "imdbRating": "7.3",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385331.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28093628",
+      "type": "series",
+      "name": "Common Side Effects",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Former high school lab partners Marshall and Frances begin to unravel a conspiracy involving big pharma and the federal government to suppress knowledge of a rare mushroom that may hold the key to curing all the world\u2019s diseases.",
+      "background": "https://image.tmdb.org/t/p/original/4drV6iluttgjZmU1Q0xDqjrBQ1.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/beYs9qUOtsv2GHzzVKfpsTBYRDt.png",
+      "imdbRating": "8.5",
+      "runtime": "23 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28093628.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26545355",
+      "type": "series",
+      "name": "Creature Commandos",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Romance",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Follow the exploits of the Creature Commandos, a secret team of incarcerated monsters recruited for missions deemed too dangerous for humans. When all else fails... they're your last, worst option.",
+      "background": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/f3E57tdU78d7qR7yvZebGVGz7l8.png",
+      "imdbRating": "7.8",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545355.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11794812",
+      "type": "series",
+      "name": "Cross",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Alex Cross is a brilliant but flawed homicide detective and full of contradictions. A doting father and family man, Cross is single-minded to the point of obsession when he hunts killers. He is desperate for love, but his wife\u2019s murder has left him too damaged to receive it.",
+      "background": "https://image.tmdb.org/t/p/original/w4HqCpNojW3kbgtj4qHCnf5G7bf.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7bMlHayTFER3SMiOY6rqZOHaA4v.png",
+      "imdbRating": "7.2",
+      "runtime": "57 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11794812.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story. One that exposes her darkest secret.",
+      "background": "https://image.tmdb.org/t/p/original/j7HEQlQoWA2weOR7jS1h5YbsEvM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/su86Rze3NLnt2uvPr2AhKRzrUiL.png",
+      "imdbRating": "7.5",
+      "runtime": "49 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16294384.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14379784",
+      "type": "series",
+      "name": "The Devil's Hour",
+      "releaseInfo": "2022\u20132026",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "Lucy wakes every night at exactly 3:33 am. Nothing in her life has made sense for a long time. But the answers are out there, somewhere, at the end of a trail of brutal murders.",
+      "background": "https://image.tmdb.org/t/p/original/8rBrzG1JbZPmuolA26Og3k8pPQA.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6lpHkRGwOjCSyK3P7RvT1djtOhI.png",
+      "imdbRating": "7.6",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14379784.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9288030",
+      "type": "series",
+      "name": "Reacher",
+      "releaseInfo": "2022\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Jack Reacher, a veteran military police investigator, has just recently entered civilian life. Reacher is a drifter, carrying no phone and the barest of essentials as he travels the country and explores the nation he once served.",
+      "background": "https://image.tmdb.org/t/p/original/pF0qkRsrHkdYadPWY9AMeFZfcwk.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2YkCVT6opPxKh2ogEqxVrCiFgsr.png",
+      "imdbRating": "8.0",
+      "runtime": "49 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9288030.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11691774",
+      "type": "series",
+      "name": "Only Murders in the Building",
+      "releaseInfo": "2021\u2013",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Three strangers who share an obsession with true crime suddenly find themselves wrapped up in one.",
+      "background": "https://image.tmdb.org/t/p/original/5GLTnUnyGVA2jGFFG9VcWRQGlM8.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/vNM4L9w45PIiXd8ErSPqPjDHhF0.png",
+      "imdbRating": "8.0",
+      "runtime": "35 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11691774.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7491982",
+      "type": "series",
+      "name": "FBI",
+      "releaseInfo": "2018\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "The New York office of the FBI brings to bear all their talents, intellect and technical expertise on major cases in order to keep their city and the country safe.",
+      "background": "https://image.tmdb.org/t/p/original/j9nU0GHNakbQhoFCDE61OrvMjTC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uGbXiqbgvxpz33n1jJn4AfctFgV.png",
+      "imdbRating": "7.1",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7491982.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4276618",
+      "type": "series",
+      "name": "Strike",
+      "releaseInfo": "2017\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A war veteran turned private detective operates out of a tiny office in London\u2019s Denmark Street. Although wounded both physically and psychologically, his unique insight and background as a military police investigator prove crucial in solving complex crimes that have baffled the police. Based on the bestselling novels written by J.K. Rowling under the pseudonym Robert Galbraith.",
+      "background": "https://image.tmdb.org/t/p/original/ddkxC9D1dQdyInPGiVMTDXTSr7V.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/ponGZSxvCrKKd6EPlMjJbG4rMtM.png",
+      "imdbRating": "7.9",
+      "runtime": "58 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4276618.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2805096",
+      "type": "series",
+      "name": "Chicago P.D.",
+      "releaseInfo": "2014\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A riveting police drama about the men and women of the Chicago Police Department's District 21 who put it all on the line to serve and protect their community. District 21 is made up of two distinctly different groups: the uniformed cops who patrol the beat and go head-to-head with the city's street crimes and the Intelligence Unit that combats the city's major offenses - organized crime, drug trafficking, high profile murders and beyond.",
+      "background": "https://image.tmdb.org/t/p/original/18KSsDgcGQds7yOMC6MVRTbVJwt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mcwj8Di0nBdaraQrMji6VauMBeZ.png",
+      "imdbRating": "8.1",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2805096.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1888075",
+      "type": "series",
+      "name": "Death in Paradise",
+      "releaseInfo": "2011\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A brilliant but idiosyncratic British detective and his resourceful local team solve baffling murder mysteries on the fictional Caribbean island of Saint Marie.",
+      "background": "https://image.tmdb.org/t/p/original/nCwAmyCcA6w1ZFjKrmwCRPiy4gt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/2h4iLrnHx2QXTBAWIenT0C2m9kV.png",
+      "imdbRating": "7.8",
+      "runtime": "60 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1888075.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1844624",
+      "type": "series",
+      "name": "American Horror Story",
+      "releaseInfo": "2011\u2013",
+      "genres": [
+        "Drama",
+        "Horror",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "An anthology series centering on different characters and locations, including a house with a murderous past, an insane asylum, a witch coven, a freak show, a haunted hotel, a possessed farmhouse, a cult, the apocalypse and a slasher camp.",
+      "background": "https://image.tmdb.org/t/p/original/5G4Bnc4Q0YUK1bwLEUYmIsmm2Ib.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/tmv5tDVDD61wFQgqHm3zfSEVBCx.svg",
+      "imdbRating": "7.9",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1844624.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0364845",
+      "type": "series",
+      "name": "NCIS",
+      "releaseInfo": "2003\u2013",
+      "genres": [
+        "Action",
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "NCIS (Naval Criminal Investigative Service) is more than just an action drama. With liberal doses of humor, it\u2019s a show that focuses on the sometimes complex and always amusing dynamics of a team forced to work together in high-stress situations. From murder and espionage to terrorism and stolen submarines, these special agents investigate all crimes with Navy or Marine Corps ties.",
+      "background": "https://image.tmdb.org/t/p/original/rHKRZCBpDFSNc45kzyf665LJYp3.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bRUIbYZkAtGhDw2fWteAJkg7WjR.png",
+      "imdbRating": "7.8",
+      "runtime": "45 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0364845.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0203259",
+      "type": "series",
+      "name": "Law & Order: Special Victims Unit",
+      "releaseInfo": "1999\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Delves into the dark side of the NYC underworld as the detectives investigate and prosecute various sexually oriented crimes, including rape, pedophilia, domestic violence, and the abuses of children, the disabled, and elderly victims of non-sexual crimes who require specialist handling, all while trying to balance the effects of the investigation on their own lives as they try not to let the dark side of these crimes affect them.",
+      "background": "https://image.tmdb.org/t/p/original/xhK9YCxNwnE0OB1SWvCY39heHQI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/szjLl0J8n1ZWZC6UVJ4M20QPsgo.png",
+      "imdbRating": "8.1",
+      "runtime": "44 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0203259.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
