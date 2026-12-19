@@ -1,56 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt41840175",
-      "type": "movie",
-      "name": "Sara Bareilles: Good Grief",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "description": "Seven years after her Grammy Award-winning \u201cAmidst the Chaos\u201d, Sara Bareilles reunites with her closest collaborators to record a new album. What emerges is an intimate, cinematic process that lays bare the musician's deep connections and inspirations in  Josh Alexander's moving music documentary.",
-      "background": "https://live.metahub.space/background/medium/tt41840175/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41840175/img",
-      "imdbRating": "8.4",
-      "runtime": "94 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41840175.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34379051",
-      "type": "movie",
-      "name": "By Any Means",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "A notorious mafia hitman and a young Black FBI agent team up to investigate the murders of civil rights leaders in 1966 Mississippi.",
-      "background": "https://images.metahub.space/background/medium/tt34379051/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34379051/img",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34379051.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38947241",
-      "type": "movie",
-      "name": "Pus$y Catz",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Pus$y Catz follows Lena, Toya, and Semone-three young women navigating survival, ambition, and temptation in the unforgiving streets of Atlanta. When a plan to secure fast money goes wrong, friendships fracture, secrets surface, and dangerous men close in from every direction. As betrayal brews within their own circle, each woman is forced to choose between loyalty, love, and the desperate fight to protect her future.",
-      "background": "https://live.metahub.space/background/medium/tt38947241/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38947241/img",
-      "imdbRating": "4.9",
-      "runtime": "81 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38947241.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt39444814",
       "type": "movie",
       "name": "Deadly Fruit",
@@ -283,24 +233,6 @@
       "imdbRating": "6.3",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27860696.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35675558",
-      "type": "movie",
-      "name": "The Alice Paradox",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Alice travels through a wormhole, and is transported into an alternate version of the recent past where she encounters different versions of herself and her friend and lab partner, Bob. Trapped in a world that has diverged from ours during the Cold War, and which prizes collectivism over individuality, Alice is forced to confront her life choices, grappling with profound questions about identity, fate, and the search for meaning.",
-      "background": "https://live.metahub.space/background/medium/tt35675558/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "6.0",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675558.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1665,6 +1597,76 @@
       "imdbRating": "5.9",
       "runtime": "93 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40096986.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34895535",
+      "type": "movie",
+      "name": "Nimrods",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "description": "Three buddies drive cross-country in a van, causing mayhem and mischief while racing to LA for their big break: opening for Green Day on New Year's Eve.",
+      "background": "https://images.metahub.space/background/medium/tt34895535/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34895535/img",
+      "imdbRating": "7.0",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34895535.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt30505578",
+      "type": "movie",
+      "name": "Feed",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
+      "background": "https://images.metahub.space/background/medium/tt30505578/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30505578/img",
+      "imdbRating": "3.6",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30505578.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8820258",
+      "type": "movie",
+      "name": "Super Troopers 3",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "When Farva's over-the-top Indian engagement to Thorny's sister spirals into chaos, the Super Troopers must navigate Thorny's schemes to break up the relationship, all while trying to bring down a pernicious new drug ring.",
+      "background": "https://images.metahub.space/background/medium/tt8820258/img",
+      "logo": "https://images.metahub.space/logo/medium/tt8820258/img",
+      "imdbRating": "6.1",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8820258.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42359281",
+      "type": "movie",
+      "name": "The Wandering Creature (And Other Tales)",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "Writer/director Christopher R. Mihm takes a stab (pun intended) at an anthology movie in the vein of \"Twilight Zone: The Movie,\" \"Trilogy of Terror,\" and \"Creepshow,\" albeit in his signature retro-B-movie style! In a series of linked, short tales-of-horror, an unmanned spacecraft returning from the asteroid Vesta breaks up upon re-entry into the Earth's atmosphere and scatters sample containers across Phantom Lake County! Not-so-unexpectedly, contact with the mysterious, otherworldly contents of these canisters creates a whole host of terrifying creatures\u2014like mushroom monsters, killer garden gnomes, and more!",
+      "background": "https://live.metahub.space/background/medium/tt42359281/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42359281/img",
+      "imdbRating": "3.4",
+      "runtime": "73 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42359281.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
