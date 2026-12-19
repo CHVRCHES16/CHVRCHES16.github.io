@@ -1,37 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt21357150",
-      "type": "movie",
-      "name": "Avengers: Doomsday",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
-      ],
-      "description": "Beloved heroes from three distinct universes are set on a deadly collision course and face an existential threat unlike anything they've ever encountered.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21357150.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/tXNt66khUBZcusc22INKCeGRr4l.jpg",
-      "runtime": "152 min"
-    },
-    {
-      "id": "tt31378509",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31378509.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "runtime": "151 min"
-    },
-    {
       "id": "tt32558705",
       "type": "movie",
       "name": "The Hunger Games: Sunrise on the Reaping",
@@ -145,21 +114,6 @@
       "runtime": "129 min"
     },
     {
-      "id": "tt38686316",
-      "type": "movie",
-      "name": "Ghost Soldier",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Henry \u201cFitz\u201d Fitzgerald has spent years living quietly off the grid, hiding from a past few people know anything about. But when a powerful foreign corporation moves into his hometown to seize his neighbors\u2019 land for a massive payday, Fitz is forced to reveal who he really is: a former Special Forces soldier and advanced weapons developer. Armed with experimental technology, lethal combat skills, and an unwavering code of justice, Fitz wages a one-man war against an enemy that never saw him coming.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38686316.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/3yBbNsYEvhpC5IFTOie4muljvsI.jpg",
-      "runtime": "90 min"
-    },
-    {
       "id": "tt14413964",
       "type": "movie",
       "name": "Steps",
@@ -243,22 +197,6 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt15799564",
-      "type": "movie",
-      "name": "Wild Horse Nine",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone\u2019s trip to this remote paradise sideways.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15799564.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
-      "runtime": "117 min"
-    },
-    {
       "id": "tt36482679",
       "type": "movie",
       "name": "The Only Living Pickpocket in New York",
@@ -273,22 +211,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/oahXjJ0UxnkJthITntGMrXVXQsJ.jpg",
       "runtime": "89 min"
-    },
-    {
-      "id": "tt36408401",
-      "type": "movie",
-      "name": "THE FURTHER MIS-ADVENTURES OF CLIFF BOOTH",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Crime",
-        "Comedy"
-      ],
-      "description": "Eight years after the events of Once Upon a Time in... Hollywood, Cliff Booth returns to a changing Los Angeles. Now working as a fixer in the shadows of the Hollywood studio system, Cliff finds himself entangled in a dangerous web of secrets, crimes and betrayals that will test everything he knows about loyalty and survival.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36408401.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/kfbJCBrhrC7eoFVyx0npbvMD9So.jpg",
-      "runtime": "141 min"
     },
     {
       "id": "tt13609648",
@@ -1598,6 +1520,83 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/robYRZk9LxJTwD7GlZCginji5k.jpg",
       "runtime": "106 min"
+    },
+    {
+      "id": "tt3850590",
+      "type": "movie",
+      "name": "Krampus",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3850590.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
+      "runtime": "98 min"
+    },
+    {
+      "id": "tt2554274",
+      "type": "movie",
+      "name": "Crimson Peak",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Romance"
+      ],
+      "description": "In the aftermath of a family tragedy, an aspiring author is torn between love for her childhood friend and the temptation of a mysterious outsider. Trying to escape the ghosts of her past, she is swept away to a house that breathes, bleeds\u2026 and remembers.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2554274.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/xXhuRXar7BfPUG7rog0C6pgLZlh.jpg",
+      "runtime": "119 min"
+    },
+    {
+      "id": "tt2226417",
+      "type": "movie",
+      "name": "Insidious: Chapter 2",
+      "releaseInfo": "2013",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "The haunted Lambert family seeks to uncover the mysterious childhood secret that has left them dangerously connected to the spirit world.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2226417.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/i9oyhCYxIYH2082J0Rc3a3jQjRB.jpg",
+      "runtime": "106 min"
+    },
+    {
+      "id": "tt1632708",
+      "type": "movie",
+      "name": "Friends with Benefits",
+      "releaseInfo": "2011",
+      "genres": [
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Dylan is done with relationships. Jamie decides to stop buying into the Hollywood clich\u00e9s of true love. When the two become friends they decide to try something new and take advantage of their mutual attraction - but without any emotional attachment.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1632708.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/p5HKeRbNRTZL2tvFhmXF8oVL1y6.jpg",
+      "runtime": "109 min"
+    },
+    {
+      "id": "tt2184339",
+      "type": "movie",
+      "name": "The Purge",
+      "releaseInfo": "2013",
+      "genres": [
+        "Science Fiction",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Given the country's overcrowded prisons, the U.S. government begins to allow 12-hour periods of time in which all illegal activity is legal. During one of these free-for-alls, a family must protect themselves from a home invasion.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2184339.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/anFRs7Xi7u2nqqBpmhqvXINAPix.jpg",
+      "runtime": "85 min"
     }
   ]
 }
