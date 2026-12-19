@@ -510,23 +510,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt18270542",
-      "type": "movie",
-      "name": "Ray Gunn",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Family",
-        "Sci-Fi"
-      ],
-      "description": "The film is a passion project of Bird's that he's being trying to make for nearly 30 years. Originally created alongside Matthew Robbins, it's reportedly the story of the last human private detective, Raymund Gunn, in a future wor...",
-      "background": "https://images.metahub.space/background/medium/tt18270542/img",
-      "logo": "https://images.metahub.space/logo/medium/tt18270542/img",
-      "runtime": "120 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18270542.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt33035778",
       "type": "movie",
       "name": "Perfectly Imperfect",
@@ -946,23 +929,6 @@
       "imdbRating": "5.9",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669145.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt17055444",
-      "type": "movie",
-      "name": "Hershey",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Drama",
-        "Family"
-      ],
-      "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their amassed chocolate fortune in the hands of children.",
-      "background": "https://images.metahub.space/background/medium/tt17055444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
-      "runtime": "110 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17055444.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1639,6 +1605,41 @@
       "imdbRating": "8.1",
       "runtime": "103 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38040871.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+      "background": "https://images.metahub.space/background/medium/tt34385689/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+      "imdbRating": "7.0",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42851275",
+      "type": "movie",
+      "name": "Spirit Tasting",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Horror"
+      ],
+      "description": "On New Year's Eve, three former punks toast their late bandmate at a distillery. When a strange sommelier invites them to a top-shelf tasting, the trio discover there's only one catch: every bottle requires a 'wish'. But as each of their desires twist into doom, these old friends discover that every pour at the Red Bat Distillery comes at a deadly price.",
+      "background": "https://live.metahub.space/background/medium/tt42851275/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42851275/img",
+      "imdbRating": "8.0",
+      "runtime": "74 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42851275.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
