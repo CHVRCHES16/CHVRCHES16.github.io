@@ -93,25 +93,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt0120915",
-      "type": "movie",
-      "name": "Star Wars: Episode I - The Phantom Menace",
-      "releaseInfo": "1999",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy",
-        "Sci-Fi"
-      ],
-      "description": "Anakin Skywalker, a young slave strong with the Force, is discovered on Tatooine. Meanwhile, the evil Sith have returned, enacting their plot for revenge against the Jedi.",
-      "background": "https://image.tmdb.org/t/p/original/3TeGmKJfkik1D1rIoqGb1aR4k9c.jpg",
-      "logo": "https://image.tmdb.org/t/p/original/ng7NyKidNO3tpngil1jW6DNMPVx.png",
-      "imdbRating": "6.5",
-      "runtime": "136 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0120915.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt2131532",
       "type": "movie",
       "name": "Hidden",
