@@ -824,22 +824,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt33078239",
-      "type": "series",
-      "name": "Eternally Yours",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "description": "Follows the journey of a married vampire couple struggling to accept their daughter's human boyfriend, after being together for 500 years.",
-      "background": "https://images.metahub.space/background/medium/tt33078239/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33078239/img",
-      "runtime": "21 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33078239.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt39380586",
       "type": "series",
       "name": "SABAN",
@@ -1569,6 +1553,22 @@
       "imdbRating": "6.6",
       "runtime": "26 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39555444.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39278978",
+      "type": "series",
+      "name": "My Name Is Gutierrez",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Deputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style.",
+      "background": "https://live.metahub.space/background/medium/tt39278978/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39278978/img",
+      "imdbRating": "7.3",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39278978.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
