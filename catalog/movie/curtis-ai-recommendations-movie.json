@@ -1,0 +1,377 @@
+{
+  "metas": [
+    {
+      "id": "tt39139925",
+      "type": "movie",
+      "name": "Dhurandhar: The Revenge",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "As rival gangs, corrupt officials and a ruthless Major Iqbal close in, Hamza's mission for his country spirals into a bloody personal war where the line between patriot and monster disappears in the streets of Lyari.",
+      "background": "https://image.tmdb.org/t/p/original/br4Ra4dRpvR0R7a1zPPkOwGkcky.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lZ1nNJzVLQq9cuVezUG4IYKFxs2.png",
+      "imdbRating": "8.2",
+      "runtime": "210 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39139925.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15799564",
+      "type": "movie",
+      "name": "Wild Horse Nine",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Crime",
+        "Drama",
+        "Thriller",
+        "Action"
+      ],
+      "description": "Shortly before the 1973 Chilean coup, CIA agents Chris and Lee are dispatched from Santiago to Easter Island by their bureau chief, MJ. Amongst the Island's iconic statues, and as the longtime partners wrestle with their dark pasts and present conspiracies, Chris's newfound bond with a pair of rebellious students threatens to send everyone\u2019s trip to this remote paradise sideways.",
+      "background": "https://image.tmdb.org/t/p/original/3uLA0ujne91bkzFStZICCYeqhnt.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rEMo11orzIn2Pz3zuvmyvbj8Mz3.png",
+      "imdbRating": "8.1",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15799564.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32104007",
+      "type": "movie",
+      "name": "Young Washington",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Biography",
+        "Drama",
+        "History",
+        "War",
+        "Adventure"
+      ],
+      "description": "Before he led a nation, George Washington was a young soldier thrown into a global conflict. With alliances crumbling and war closing in, he must choose who to trust and confront the leader he's becoming.",
+      "background": "https://image.tmdb.org/t/p/original/mj3RFamNUleZB94zMWgGnJkQCAH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/aUQ2XzsGJJ42ow3rn2DTVOXeBlW.png",
+      "imdbRating": "6.8",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32104007.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34381258",
+      "type": "movie",
+      "name": "The Good Boy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Tommy, a volatile 19-year-old, revels in drugs, parties and violence. After getting separated from his friends on a drunken bender, he is abducted by a shadowy figure. He wakes to find himself imprisoned in the basement of a remote Yorkshire house, inhabited by a very strange family. But what unfolds is not what he could possibly expect.",
+      "background": "https://image.tmdb.org/t/p/original/6AYl4PU29o2WXUPZzAo56GVQs5r.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/b1ZmDsZ434fg7LZuuf89Ckukw0Z.png",
+      "imdbRating": "6.8",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34381258.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28613536",
+      "type": "movie",
+      "name": "Bob Trevino Likes It",
+      "releaseInfo": "2025",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Lily Trevino unexpectedly befriends an online stranger who shares her self-centered father\u2019s name. This new Bob Trevino\u2019s support could transform her life.",
+      "background": "https://image.tmdb.org/t/p/original/m0VOz5KTHxGZB5iegG48U5EjHQD.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/npt5XceMXUmbLzYBo9ABnNJTzT3.png",
+      "imdbRating": "7.4",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28613536.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34962891",
+      "type": "movie",
+      "name": "The Perfect Neighbor",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Police bodycam footage reveals how a long-running neighborhood dispute turned fatal in this documentary about fear, prejudice and Stand Your Ground laws.",
+      "background": "https://image.tmdb.org/t/p/original/2a3CC6VpCjqZ23Fe18GstMGg5Pj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/rH5b50dQa2F3uttNoIDyqRGsI0q.png",
+      "imdbRating": "7.1",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34962891.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7181546",
+      "type": "movie",
+      "name": "Ballerina",
+      "releaseInfo": "2025",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Taking place during the events of John Wick: Chapter 3 \u2013 Parabellum, Eve Macarro begins her training in the assassin traditions of the Ruska Roma.",
+      "background": "https://image.tmdb.org/t/p/original/1yktYsxkmUtUFTUnCAUaqG6FEiz.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6DutehMIdPVJHnex7uBfRvRQgvo.png",
+      "imdbRating": "6.8",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7181546.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt12818328",
+      "type": "movie",
+      "name": "Hundreds of Beavers",
+      "releaseInfo": "2024",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "In the 19th century, a drunken applejack salesman must go from zero to hero and become North America's greatest fur trapper by defeating hundreds of beavers.",
+      "background": "https://image.tmdb.org/t/p/original/krN2V7leYVBp6dOLzP11sM44eNb.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/87ZWYhiWvXMZxplH8bbdD4PLtqJ.png",
+      "imdbRating": "7.5",
+      "runtime": "108 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12818328.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt22004344",
+      "type": "movie",
+      "name": "Snack Shack",
+      "releaseInfo": "2024",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Nebraska City, 1991, two best friends get the chance to run the swimming pool snack shack, that later comes to be the perfect scenario for transgression, fun, personal discovery and romance.",
+      "background": "https://image.tmdb.org/t/p/original/UxPjfVl50OGlJ6Ww8DXEDFzx7g.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1vINp7zAiE7YAyox8RxJGr3Nj79.png",
+      "imdbRating": "7.0",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22004344.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15552142",
+      "type": "movie",
+      "name": "Caddo Lake",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Sci-Fi",
+        "Thriller"
+      ],
+      "description": "When an 8-year-old girl mysteriously vanishes on Caddo Lake, a series of past deaths and disappearances begin to link together, forever altering a broken family\u2019s history.",
+      "background": "https://image.tmdb.org/t/p/original/jcpUCn3oFKitAnbwosoPqaMFccj.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uXGJSmW6T1Qfe3UvTStN0zJQ90C.png",
+      "imdbRating": "6.8",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15552142.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt22207786",
+      "type": "movie",
+      "name": "Red Rooms",
+      "releaseInfo": "2023",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "The high-profile case of serial killer Ludovic Chevalier has just gone to trial, and Kelly-Anne is obsessed. When reality blurs with her morbid fantasies, she goes down a dark path to seek the final piece of the case\u2019s puzzle.",
+      "background": "https://image.tmdb.org/t/p/original/83g3gkDw6oc2mxkyB8DSoXQZJHl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cP4eEMMzSm0y5Zcqor0NZGefZ0j.png",
+      "imdbRating": "7.1",
+      "runtime": "118 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22207786.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt15327088",
+      "type": "movie",
+      "name": "Kantara",
+      "releaseInfo": "2022",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Shiva, a tribal vagabond lives with his mother in hamlet, stays away from the traditional Daivaradhane and Bhoota Kola legacy due to an unforgettable childhood incident. He is happy loafing around with his friends and doing petty jobs for his landlord. When Forest officer Murali enters the scene, it gives a fresh dimension to the man-vs-nature fight. Can Shiva save the forest from Murali? Or is Murali just a dummy bait cast by bigger fish?",
+      "background": "https://image.tmdb.org/t/p/original/kXElm7wt2kAXEVwJqW4cFhP43nW.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bEy6L5LCyHhXl4xIqgDn0fFDero.png",
+      "imdbRating": "8.1",
+      "runtime": "147 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15327088.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11127680",
+      "type": "movie",
+      "name": "Boiling Point",
+      "releaseInfo": "2021",
+      "genres": [
+        "Drama",
+        "Thriller"
+      ],
+      "description": "A head chef balances multiple personal and professional crises at a popular restaurant in London.",
+      "background": "https://image.tmdb.org/t/p/original/he0XbwtxDiRnPERvboWMkvXFdAJ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8wOmrd1P86slJ4PYSy5dmJEuAKN.png",
+      "imdbRating": "7.5",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11127680.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2382320",
+      "type": "movie",
+      "name": "No Time to Die",
+      "releaseInfo": "2021",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Thriller"
+      ],
+      "description": "Bond has left active service and is enjoying a tranquil life in Jamaica. His peace is short-lived when his old friend Felix Leiter from the CIA turns up asking for help. The mission to rescue a kidnapped scientist turns out to be far more treacherous than expected, leading Bond onto the trail of a mysterious villain armed with dangerous new technology.",
+      "background": "https://image.tmdb.org/t/p/original/x9td0NQha0t44K2qgcMipLOGjVi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/h02wT4F1aPBkQ94NlSx3ypOI5xl.png",
+      "imdbRating": "7.3",
+      "runtime": "163 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2382320.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1070874",
+      "type": "movie",
+      "name": "The Trial of the Chicago 7",
+      "releaseInfo": "2020",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "description": "What was supposed to be a peaceful protest turned into a violent clash with the police. What followed was one of the most notorious trials in history.",
+      "background": "https://image.tmdb.org/t/p/original/v8Nf6Y1qL1Q3PWTBezXNPPaXqza.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/lzFCPx0hFDtGjbSxdkoW567sjdw.png",
+      "imdbRating": "7.7",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1070874.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7395114",
+      "type": "movie",
+      "name": "The Devil All the Time",
+      "releaseInfo": "2020",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "In Knockemstiff, Ohio and its neighboring backwoods, sinister characters converge around young Arvin Russell as he fights the evil forces that threaten him and his family.",
+      "background": "https://image.tmdb.org/t/p/original/rUeqBuNDR9zN6vZV9kpEFMtQm0E.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zmn0F5Icqoy1suDS7jaJckw5yHk.png",
+      "imdbRating": "7.1",
+      "runtime": "138 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7395114.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7984734",
+      "type": "movie",
+      "name": "The Lighthouse",
+      "releaseInfo": "2019",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Two lighthouse keepers try to maintain their sanity while living on a remote and mysterious New England island in the 1890s.",
+      "background": "https://image.tmdb.org/t/p/original/sYLzRuEcwSz0L1Z92wQNrETHU9O.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/suo9rbQ3TUhF4zEIg1Ao62cRqP9.png",
+      "imdbRating": "7.3",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7984734.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9426852",
+      "type": "movie",
+      "name": "Taylor Swift: Reputation Stadium Tour",
+      "releaseInfo": "2018",
+      "genres": [
+        "Music",
+        "Musical"
+      ],
+      "description": "Taylor Swift takes the stage in Dallas for the Reputation Stadium Tour and celebrates a monumental night of music, memories and visual magic.",
+      "background": "https://image.tmdb.org/t/p/original/4uMrZS7XEHRNKwHr5wSOxROanPF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/nZKQAUUkXCbzVjJ0tnjwag692kV.png",
+      "imdbRating": "8.5",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9426852.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt7681902",
+      "type": "movie",
+      "name": "Won't You Be My Neighbor?",
+      "releaseInfo": "2018",
+      "genres": [
+        "Documentary",
+        "Biography",
+        "History"
+      ],
+      "description": "For more than thirty years, and through his television program, Fred Rogers (1928-2003), host, producer, writer and pianist, accompanied by his puppets and his many friends, spoke directly to young children about some of life's most important issues.",
+      "background": "https://image.tmdb.org/t/p/original/yrepQdpreOorLyBJyvZkGn3Izfe.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/q4QKiJebobQDCApIaBdNns6HZqN.png",
+      "imdbRating": "8.3",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7681902.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6294822",
+      "type": "movie",
+      "name": "The Post",
+      "releaseInfo": "2017",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Thriller",
+        "War"
+      ],
+      "description": "A cover-up that spanned four U.S. Presidents pushed the country's first female newspaper publisher and a hard-driving editor to join an unprecedented battle between journalist and government. Inspired by true events.",
+      "background": "https://image.tmdb.org/t/p/original/8sb4aBST28vN3rBz704XJczS0Ld.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/qhJ5dxiWNyIDrsFIkX6SJzArbLU.png",
+      "imdbRating": "7.2",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6294822.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
