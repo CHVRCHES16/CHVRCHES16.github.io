@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.4.2",
+  "version": "1.5.0",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -26,8 +26,8 @@
     },
     {
       "type": "movie",
-      "id": "curtis-latest-movies-for-you",
-      "name": "Latest movies for you"
+      "id": "curtis-latest-movies",
+      "name": "Latest Movies"
     },
     {
       "type": "movie",
@@ -36,28 +36,13 @@
     },
     {
       "type": "series",
-      "id": "curtis-latest-series-for-you",
-      "name": "Latest series for you"
+      "id": "curtis-latest-series",
+      "name": "Latest Series"
     },
     {
       "type": "series",
       "id": "curtis-ai-recommendations-series",
       "name": "AI Recommendations"
-    },
-    {
-      "type": "movie",
-      "id": "curtis-latest-digitally-released",
-      "name": "Latest Digitally Released"
-    },
-    {
-      "type": "series",
-      "id": "curtis-latest-series",
-      "name": "Latest Series"
-    },
-    {
-      "type": "movie",
-      "id": "curtis-latest-streaming-movies",
-      "name": "Latest Streaming Movies"
     },
     {
       "type": "movie",
