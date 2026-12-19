@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt43674919",
+      "type": "movie",
+      "name": "Christmas Wrapped in Love",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Romance",
+        "Comedy"
+      ],
+      "description": "Natasha Lloyd has built a unique business helping clients locate thoughtful, one-of-a-kind gifts for the people they love. When overworked surgeon Ryan Bartlett finds himself tasked with purchasing meaningful Christmas gifts for his entire family, he hires Natasha for help. To uncover the perfect presents, Natasha agrees to pose as Ryan\u2019s girlfriend and spend the holiday season getting to know his family. What begins as a professional arrangement soon becomes something much more as Natasha discovers the true meaning of family, belonging, and love at Christmas.",
+      "background": "https://live.metahub.space/background/medium/tt43674919/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43674919/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43674919.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32637236",
       "type": "movie",
       "name": "After the Silence",
@@ -123,6 +140,23 @@
       "background": "https://live.metahub.space/background/medium/tt52701409/img",
       "logo": "https://live.metahub.space/logo/medium/tt52701409/img",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52701409.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt50414384",
+      "type": "movie",
+      "name": "A Second Chance Christmas Letter",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "A woman returns home to deliver a 15-year-old love letter, discovering that her first love is still single and that their old romance might deserve another chance.",
+      "background": "https://live.metahub.space/background/medium/tt50414384/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50414384/img",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50414384.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1032,6 +1066,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt51097740",
+      "type": "movie",
+      "name": "Little Lying Sluts",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ],
+      "description": "When it comes to Jaxx Cody and his crew of Little Lying Sluts, there's plenty of deceit, deception, and dick to go around. Written and directed by filmmaking duo Steve Cruz and Ryan Brian, this suspenseful Falcon Studios dramedy goes deep into a tight-knit friend group as they attempt to uncover the truth hidden inside Jaxx's intricate web of lies. They quickly learn that no one is entirely innocent and traveling down this road will lead only to heated confrontations - and even a heated orgy.  Little Lying Sluts, the new dramedy from Falcon Studios, \"goes deep into a tight-knit friend group as they attempt to uncover the truth hidden inside Jaxx\u2019s intricate web of lies.",
+      "background": "https://live.metahub.space/background/medium/tt51097740/img",
+      "logo": "https://live.metahub.space/logo/medium/tt51097740/img",
+      "runtime": "151 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51097740.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43634562",
       "type": "movie",
       "name": "Zombie Bloodlines",
@@ -1062,17 +1111,6 @@
       "imdbRating": "5.4",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51456225.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43750631",
-      "type": "movie",
-      "name": "Space Raiders",
-      "releaseInfo": "2026",
-      "description": "Dr. Forrester and TV's Frank are back to deliver Mike and the bots the Star Wars knockoff, Space Raiders, produced by the one and only Roger Corman!",
-      "imdbRating": "9.0",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43750631.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1606,39 +1644,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt33320831/img",
       "imdbRating": "6.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33320831.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39397627",
-      "type": "movie",
-      "name": "The Grim Rapper",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror"
-      ],
-      "description": "Rap icon D.A. Mann is murdered at the height of his fame and returns from the dead three decades later after forging a dark pact with a blood demon and unleashes a wave of supernatural retribution wielding a cursed boombox in this dark action fantasy.",
-      "background": "https://live.metahub.space/background/medium/tt39397627/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39397627/img",
-      "imdbRating": "9.1",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39397627.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46082332",
-      "type": "movie",
-      "name": "Confession",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
-      "background": "https://live.metahub.space/background/medium/tt46082332/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46082332/img",
-      "imdbRating": "5.3",
-      "runtime": "132 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46082332.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
