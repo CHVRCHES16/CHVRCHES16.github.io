@@ -1,40 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt44687176",
-      "type": "movie",
-      "name": "Seduced by an Amish Stranger",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "A handsome young man arrives in an Amish community claiming to be homeless. He's taken in and treated with particular kindness by a widowed mother, but she soon discovers he isn't who he claims to be.",
-      "background": "https://live.metahub.space/background/medium/tt44687176/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44687176/img",
-      "imdbRating": "6.4",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44687176.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46070651",
-      "type": "movie",
-      "name": "Mr. & Mrs. Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "TV Movie"
-      ],
-      "description": "Taylor Lewis, a single father and expert in holiday displays, moves to the picturesque town of Pineway with his two children just weeks before Christmas. While the family adjusts to a new home and school, Taylor also faces the realization that his teenage daughter may be growing out of some of their treasured Christmas traditions.  When Taylor becomes involved in reviving Pineway's Christmas Market, he's paired with Sophie Shaw, a practical accountant eager to prove herself as a potential leader. Their different approaches soon complement each other, bringing new life and festive spirit to the town.  As Taylor tries to hold onto the Christmas traditions his family once shared, he discovers that meaningful moments can't simply be recreated. Growing closer to Sophie along the way, he begins to see that embracing change can lead to new traditions, new memories, and perhaps an unexpected new beginning.",
-      "background": "https://live.metahub.space/background/medium/tt46070651/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46070651/img",
-      "imdbRating": "5.8",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46070651.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt43622611",
       "type": "movie",
       "name": "A Christmas Ornament to Remember",
@@ -385,22 +351,6 @@
       "imdbRating": "4.8",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46659729.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46665146",
-      "type": "movie",
-      "name": "Fresh Meat",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "In the back of a butcher shop, a little girl watches terrifying tales on a screen that must be fed. As its appetite grows, her father must find increasingly gruesome ways to keep the show going.",
-      "background": "https://live.metahub.space/background/medium/tt46665146/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.2",
-      "runtime": "116 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1662,6 +1612,57 @@
       "imdbRating": "2.9",
       "runtime": "102 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17591016.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39246143",
+      "type": "movie",
+      "name": "Chimp Outbreak",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "An aggressive chimp has escaped confinement and creates a path of death and destruction.",
+      "background": "https://live.metahub.space/background/medium/tt39246143/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39246143/img",
+      "imdbRating": "4.4",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39246143.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46076019",
+      "type": "movie",
+      "name": "Kill. Bury. Print.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "Spotlights the complex story behind local corruption and press intimidation in Southeast Oklahoma.",
+      "background": "https://images.metahub.space/background/medium/tt46076019/img",
+      "logo": "https://images.metahub.space/logo/medium/tt46076019/img",
+      "imdbRating": "7.3",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076019.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37324038",
+      "type": "movie",
+      "name": "The Vampires of New Orleans",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Documentary",
+        "History"
+      ],
+      "description": "The horrors of New Orleans history reverberate down to the present in this docudrama combining Southern Gothic terror with investigations into the city's real-life folklore.",
+      "background": "https://live.metahub.space/background/medium/tt37324038/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37324038/img",
+      "imdbRating": "7.6",
+      "runtime": "155 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37324038.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
