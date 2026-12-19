@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.4.1",
+  "version": "1.4.2",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -58,11 +58,6 @@
       "type": "movie",
       "id": "curtis-latest-streaming-movies",
       "name": "Latest Streaming Movies"
-    },
-    {
-      "type": "movie",
-      "id": "curtis-action-thrillers",
-      "name": "Action Thrillers"
     },
     {
       "type": "movie",
