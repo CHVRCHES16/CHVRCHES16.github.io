@@ -1,0 +1,357 @@
+{
+  "metas": [
+    {
+      "id": "tt7615302",
+      "type": "movie",
+      "name": "Red Joan",
+      "releaseInfo": "2018",
+      "genres": [
+        "Biography",
+        "Drama",
+        "History",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "London, England, May 2000. The peaceful life of elderly Joan Stanley is suddenly disrupted when she is arrested by the British Intelligence Service and accused of providing information to communist Russia during the forties.",
+      "background": "https://image.tmdb.org/t/p/original/eyAv397zDUSRv8Y8BP4IBZDmQIE.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/A6T8u0qQLWDUavWolGtrZDNTl8s.png",
+      "imdbRating": "6.4",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7615302.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0424880",
+      "type": "movie",
+      "name": "Candy",
+      "releaseInfo": "2006",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A poet falls in love with an art student, who gravitates to his bohemian lifestyle \u2014 and his love of heroin. Hooked as much on one another as they are on the drug, their relationship alternates between states of oblivion, self-destruction, and despair.",
+      "background": "https://image.tmdb.org/t/p/original/fBWDgpcr9I03oZ16IM74XOcO84i.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/meJuntnSzSABwWNoN6JyUSwTsnf.png",
+      "imdbRating": "7.2",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0424880.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1289403",
+      "type": "movie",
+      "name": "The Guernsey Literary & Potato Peel Pie Society",
+      "releaseInfo": "2018",
+      "genres": [
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "description": "Free-spirited writer Juliet Ashton forms a life-changing bond with the delightful and eccentric Guernsey Literary and Potato Peel Pie Society, when she decides to write about the book club they formed during the occupation of Guernsey in WWII.",
+      "background": "https://image.tmdb.org/t/p/original/mGDUIbcrdULI7N0eg1Ip7oY0aUS.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/9IbGIGYNVEm1HXViYPBQmbuz9E.png",
+      "imdbRating": "7.3",
+      "runtime": "124 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1289403.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1390411",
+      "type": "movie",
+      "name": "In the Heart of the Sea",
+      "releaseInfo": "2015",
+      "genres": [
+        "Animation",
+        "Action",
+        "Adventure",
+        "Biography",
+        "Drama",
+        "History"
+      ],
+      "description": "In the winter of 1820, the New England whaling ship Essex is assaulted by something no one could believe\u2014a whale of mammoth size and will, and an almost human sense of vengeance.",
+      "background": "https://image.tmdb.org/t/p/original/4LRLz2V63TSwuQhBVNXsbnHxgoY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/sHRk0aMVaUJnWAHBjPd7SYUF9bj.png",
+      "imdbRating": "6.9",
+      "runtime": "122 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1390411.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0317248",
+      "type": "movie",
+      "name": "City of God",
+      "releaseInfo": "2002",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "In the poverty-stricken favelas of Rio de Janeiro in the 1970s, two young men choose different paths. Rocket is a budding photographer who documents the increasing drug-related violence of his neighborhood, while Jos\u00e9 \u201cZ\u00e9\u201d Pequeno is an ambitious drug dealer diving into a dangerous life of crime.",
+      "background": "https://image.tmdb.org/t/p/original/uvitbjFU4JqvMwIkMWHp69bmUzG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/jTgUNDqwWIpzqqLliFENRRKLHRp.png",
+      "imdbRating": "8.6",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0317248.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1454029",
+      "type": "movie",
+      "name": "The Help",
+      "releaseInfo": "2011",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Aibileen Clark is a middle-aged African-American maid who has spent her life raising white children and has recently lost her only son; Minny Jackson is an African-American maid who has often offended her employers despite her family's struggles with money and her desperate need for jobs; and Eugenia \"Skeeter\" Phelan is a young white woman who has recently moved back home after graduating college to find out her childhood maid has mysteriously disappeared. These three stories intertwine to explain how life in Jackson, Mississippi revolves around \"the help\"; yet they are always kept at a certain distance because of racial lines.",
+      "background": "https://image.tmdb.org/t/p/original/yDwL5qAHeSyaozgXXcYnAOp4AUF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/yWIG053Q2bohGIcAhrFEdcHgC6t.png",
+      "imdbRating": "8.1",
+      "runtime": "146 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1454029.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5034266",
+      "type": "movie",
+      "name": "Our Souls at Night",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Addie Moore and Louis Waters, a widow and widower, have lived next to each other for years. The pair have almost no relationship, but that all changes when Addie tries to make a connection with her neighbour.",
+      "background": "https://image.tmdb.org/t/p/original/2ec2qzc9izRpDDCgNNU3CNZ8wX.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt5034266/img",
+      "imdbRating": "6.9",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5034266.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1170358",
+      "type": "movie",
+      "name": "The Hobbit: The Desolation of Smaug",
+      "releaseInfo": "2013",
+      "genres": [
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "The Dwarves, Bilbo and Gandalf have successfully escaped the Misty Mountains, and Bilbo has gained the One Ring. They all continue their journey to get their gold back from the Dragon, Smaug.",
+      "background": "https://image.tmdb.org/t/p/original/5ZYxL6k4ZHrEmrFvmY4HZVzerxG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bi7qQ0EuHoJPPDDtN1JDyeaz6eO.png",
+      "imdbRating": "7.8",
+      "runtime": "161 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1170358.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33888334",
+      "type": "movie",
+      "name": "Oh, This Unspeakable Void",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "At the age of 20, Joachim is unexpectedly accepted into the renowned acting school in Munich and moves into the villa with his grandparents, Inge and Hermann. Between the bizarre challenges of acting school and the eccentric, mostly alcohol-fueled rituals of his grandparents, Joachim tries to find his place in the world \u2014 without knowing what role he actually plays in it.",
+      "background": "https://image.tmdb.org/t/p/original/gPTHVWTLHq8i2KwfGnJpgvcU4Sw.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt33888334/img",
+      "imdbRating": "7.5",
+      "runtime": "137 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33888334.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2381111",
+      "type": "movie",
+      "name": "Brooklyn",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "In 1950s Ireland and New York, young Eilis Lacey has to choose between two men and two countries.",
+      "background": "https://image.tmdb.org/t/p/original/2T4bqHgYfzXNQoALJsvhW40kDTg.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zvMIA1bxSOpnVd5MXXSUp8x9xk1.png",
+      "imdbRating": "7.5",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2381111.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt5726616",
+      "type": "movie",
+      "name": "Call Me by Your Name",
+      "releaseInfo": "2017",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
+      "background": "https://image.tmdb.org/t/p/original/4Xh2a1WeTp6b8Ksvug0pAMbX3dT.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/7trVPcYwQU63pctlSPqR7amlcs0.png",
+      "imdbRating": "7.8",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5726616.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21192142",
+      "type": "movie",
+      "name": "All of Us Strangers",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "One night in his near-empty tower block in contemporary London, Adam has a chance encounter with a mysterious neighbor, which punctures the rhythm of his everyday life.",
+      "background": "https://image.tmdb.org/t/p/original/8yjHiSuSEhzR916LcIecuQ8tETG.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/q3EdCOG99ejxlQGt5XZrH5vh3jQ.png",
+      "imdbRating": "7.6",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21192142.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0385752",
+      "type": "movie",
+      "name": "The Golden Compass",
+      "releaseInfo": "2007",
+      "genres": [
+        "Adventure",
+        "Family",
+        "Fantasy"
+      ],
+      "description": "In a parallel universe, after overhearing a shocking secret, precocious orphan Lyra Belacqua trades her carefree existence roaming the halls of Jordan College for an otherworldly adventure in the far North, unaware that it's part of her destiny.",
+      "background": "https://image.tmdb.org/t/p/original/qifYc5jT4CZxmLH9DfOlipioSPp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/6tLTKzpV6MJwiCK47d4CHOxOW8w.png",
+      "imdbRating": "6.1",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0385752.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0452694",
+      "type": "movie",
+      "name": "The Time Traveler's Wife",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Fantasy",
+        "Romance",
+        "Sci-Fi"
+      ],
+      "description": "Due to a genetic disorder, handsome librarian Henry DeTamble involuntarily zips through time, appearing at various moments in the life of his true love, the beautiful artist Clare Abshire.",
+      "background": "https://image.tmdb.org/t/p/original/4BCbim8Zbd3V0vKPMzieGwpE7Rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/q64OFhWBxWBwkPhe5gxKjziDhgy.png",
+      "imdbRating": "7.1",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0452694.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2310332",
+      "type": "movie",
+      "name": "The Hobbit: The Battle of the Five Armies",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Following Smaug's attack on Laketown, Bilbo and the dwarves try to defend Erebor's mountain of treasure from others who claim it: the men of the ruined Laketown and the elves of Mirkwood. Meanwhile an army of Orcs led by Azog the Defiler is marching on Erebor, fueled by the rise of the dark lord Sauron. Dwarves, elves and men must unite, and the hope for Middle-Earth falls into Bilbo's hands.",
+      "background": "https://image.tmdb.org/t/p/original/3UbaCMmqOd7mca4Y5DOzY2ZVTyX.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/g0qdP2Sy1OodciNtrhcPECwR5DC.png",
+      "imdbRating": "7.4",
+      "runtime": "144 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2310332.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt3797868",
+      "type": "movie",
+      "name": "The Choice",
+      "releaseInfo": "2016",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Travis and Gabby first meet as neighbors in a small coastal town and wind up in a relationship that is tested by life's most defining events.",
+      "background": "https://image.tmdb.org/t/p/original/xFjuDSxrYne4e4XCmciRPWYy3mK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/bWSQ52kT6V8r7LenLcHvWfhMrlx.png",
+      "imdbRating": "6.5",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3797868.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0319061",
+      "type": "movie",
+      "name": "Big Fish",
+      "releaseInfo": "2003",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "Throughout his life Edward Bloom has always been a man of big appetites, enormous passions and tall tales. In his later years, he remains a huge mystery to his son, William. Now, to get to know the real man, Will begins piecing together a true picture of his father from flashbacks of his amazing adventures.",
+      "background": "https://image.tmdb.org/t/p/original/bLqUd0tBvKezDr9MEla7k34i3rp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/dRwapoucpQNuiRv8mu0tKBljicE.png",
+      "imdbRating": "7.9",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0319061.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28479262",
+      "type": "movie",
+      "name": "Sing Sing",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Divine G, imprisoned at Sing Sing for a crime he didn't commit, finds purpose by acting in a theatre group alongside other incarcerated men in this story of resilience, humanity, and the transformative power of art.",
+      "background": "https://image.tmdb.org/t/p/original/CZyMhVVpraYDptLpYXxXjgAuCH.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xW2DFhTN8iyoyJTOdPUupR2RV0C.png",
+      "imdbRating": "7.6",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28479262.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1403865",
+      "type": "movie",
+      "name": "True Grit",
+      "releaseInfo": "2010",
+      "genres": [
+        "Drama",
+        "Western"
+      ],
+      "description": "Following the murder of her father by a hired hand, a 14-year-old farm girl sets out to capture the killer. To aid her, she hires the toughest U.S. Marshal she can find\u2014a man with 'true grit'\u2014Reuben J. 'Rooster' Cogburn.",
+      "background": "https://image.tmdb.org/t/p/original/5dwlH8Krm2bsuc2Pubw2cBb03g5.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/cSuegYH1wOfvLkurN3Kh4Q3kkW3.png",
+      "imdbRating": "7.6",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1403865.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1315981",
+      "type": "movie",
+      "name": "A Single Man",
+      "releaseInfo": "2009",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Thriller"
+      ],
+      "description": "Set in Los Angeles in 1962, at the height of the Cuban missile crisis, is the story of a British college professor who dwells on the past and cannot see his future. We follow him through a single day, where a series of events and encounters ultimately lead him to decide if there is a meaning to life after the death of his long time partner, Jim.",
+      "background": "https://image.tmdb.org/t/p/original/4rHZyoFxGxvkMNiLFEqwm19HCtc.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1922BwKZMHh5KNsMdwmxkqyMPMy.png",
+      "imdbRating": "7.5",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1315981.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
