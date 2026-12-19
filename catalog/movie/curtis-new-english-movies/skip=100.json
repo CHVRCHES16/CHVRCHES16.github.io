@@ -1,103 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt38258118",
-      "type": "movie",
-      "name": "Best Pancakes in the County",
-      "releaseInfo": "2027",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A cunning criminal returns to his remote diner after a botched FBI heist, where rival assassins, corrupt agents, and an underestimated waitress collide in a deadly confrontation.",
-      "background": "https://images.metahub.space/background/medium/tt38258118/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38258118/img",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38258118.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37675123",
-      "type": "movie",
-      "name": "Allen",
-      "releaseInfo": "2026",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Family"
-      ],
-      "background": "https://images.metahub.space/background/medium/tt37675123/img",
-      "logo": "https://images.metahub.space/logo/medium/tt37675123/img",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37675123.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35877960",
-      "type": "movie",
-      "name": "American Theater",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "A \u201ccanceled\u201d theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
-      "background": "https://live.metahub.space/background/medium/tt35877960/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35877960/img",
-      "imdbRating": "7.6",
-      "runtime": "83 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35877960.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33320831",
-      "type": "movie",
-      "name": "A Christmas Party",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Home for the holidays, Adam longs for the magic of his childhood. Amid the chaos of the annual Foxhall Village Christmas party, he dodges relatives, evades the political turmoil, and-surprise!-falls for his childhood friend.",
-      "background": "https://live.metahub.space/background/medium/tt33320831/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33320831/img",
-      "imdbRating": "6.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33320831.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39397627",
-      "type": "movie",
-      "name": "The Grim Rapper",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror"
-      ],
-      "description": "Rap icon D.A. Mann is murdered at the height of his fame and returns from the dead three decades later after forging a dark pact with a blood demon and unleashes a wave of supernatural retribution wielding a cursed boombox in this dark action fantasy.",
-      "background": "https://live.metahub.space/background/medium/tt39397627/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39397627/img",
-      "imdbRating": "9.1",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39397627.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46082332",
-      "type": "movie",
-      "name": "Confession",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In 1938, in Stalin's Moscow, a disillusioned professor, Alexei, faces brutal interrogation by his former student, Vladimir, in Lubyanka Prison. Refusing to confess, he confronts his past sins and finds redemption through faith, sacrificing himself to save others in a haunting tale of morality and resistance.",
-      "background": "https://live.metahub.space/background/medium/tt46082332/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46082332/img",
-      "imdbRating": "5.3",
-      "runtime": "132 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46082332.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt38420997",
       "type": "movie",
       "name": "The Gospel of Christmas",
@@ -149,24 +52,6 @@
       "imdbRating": "5.6",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39125559.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39696729",
-      "type": "movie",
-      "name": "The Sweetest Christmas Date",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "When overworked chiropractor Charlotte Hope receives an exquisite, anonymous Christmas chocolate, her orderly world is suddenly turned upside down. Determined to uncover the sender, she teams up with Cody Woods, the charming but guarded chocolatier whose shop is fighting to survive the holiday rush. As their search leads them through festive small-town magic, Charlotte discovers that the sweetest surprises \u2013 and maybe even love \u2013 can\u2019t be scheduled, controlled, or ignored.",
-      "background": "https://live.metahub.space/background/medium/tt39696729/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39696729/img",
-      "imdbRating": "6.9",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39696729.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1242,23 +1127,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt50223970",
-      "type": "movie",
-      "name": "Dracula - The True Story",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "History"
-      ],
-      "description": "Everyone knows Dracula, but few realise that behind the vampire of Bram Stoker\u2019s famous novel\u2019s hero lies a real 15th-century prince. At the time, this bloodthirsty ruler spread fear and terror throughout Wallachia. Recently, researchers have been studying Vlad III, who found himself caught between the Islamic East and the Christian West.",
-      "background": "https://live.metahub.space/background/medium/tt50223970/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50223970/img",
-      "imdbRating": "6.5",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50223970.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt50174033",
       "type": "movie",
       "name": "Miss Holloween",
@@ -1374,23 +1242,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt32582337",
-      "type": "movie",
-      "name": "Children of The Wicker Man",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Horror"
-      ],
-      "description": "Fifty years after The Wicker Man, director Robin Hardy\u2019s lost papers resurface, prompting his sons Justin and Dominic to explore the legacy of the cult classic, and their father. Together, they uncover the truth behind Robin\u2019s role in the film and confront the complexities of independent filmmaking, family, and myth.",
-      "background": "https://live.metahub.space/background/medium/tt32582337/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32582337/img",
-      "imdbRating": "6.9",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32582337.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt14129116",
       "type": "movie",
       "name": "A Talent for Murder",
@@ -1486,23 +1337,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt43655467/img",
       "runtime": "89 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655467.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39245676",
-      "type": "movie",
-      "name": "GunBlade & Me",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "An obsessed, washed-up Sydney filmmaker sets out to uncover what led to the cancellation of his viral high school web series, GunBlade Adventures.",
-      "background": "https://live.metahub.space/background/medium/tt39245676/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39245676/img",
-      "imdbRating": "1.6",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39245676.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1653,6 +1487,173 @@
       "imdbRating": "5.8",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46070651.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43622611",
+      "type": "movie",
+      "name": "A Christmas Ornament to Remember",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "A big city veterinarian rushes home to help her family recover from a devastating storm and save the tree lighting, but finds her mission complicated when a mysterious Christmas ornament arrives and sets her back on a path back to love.",
+      "background": "https://live.metahub.space/background/medium/tt43622611/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43622611/img",
+      "imdbRating": "5.9",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43622611.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42916727",
+      "type": "movie",
+      "name": "Sins of an Amish Husband",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "TV Movie"
+      ],
+      "description": "Sarah is a devout Amish woman who suspects foul play after her sister, Ida, dies in a mysterious barn fire. Driven to protect her young nephew, Sarah begins investigating her brother-in-law.",
+      "background": "https://live.metahub.space/background/medium/tt42916727/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42916727/img",
+      "imdbRating": "6.3",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42916727.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43662087",
+      "type": "movie",
+      "name": "Holiday Touchdown: A Bears Love Story",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "A Chicago firefighter seeks media coverage for his grandmother's 500th Bears game attendance. When a reporter is assigned to the story, romance develops between them.",
+      "background": "https://images.metahub.space/background/medium/tt43662087/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43662087/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43662087.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41835771",
+      "type": "movie",
+      "name": "Silver Bells at Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "In Comfort, Kentucky, Ginny Nolan tries to keep her family's Christmas shop afloat as coffee-chain owner Nick Day offers to buy it. Meanwhile, Ginny's ex-flame and former songwriting partner Tyler Benton returns to town, seeking her help.",
+      "background": "https://live.metahub.space/background/medium/tt41835771/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41835771/img",
+      "imdbRating": "6.2",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41835771.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt49367282",
+      "type": "movie",
+      "name": "Long Game: The Bernie Sanders Effect",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "description": "Ahead of the 2026 midterm elections, MS NOW Senior Contributing Editor Michele Norris takes an in-depth look at the groundbreaking career and burgeoning influence of Sen. Bernie Sanders. Through exclusive sit-down interviews with Sanders, Rep. Alexandria Ocasio-Cortez, and New York City Mayor Zohran Mamdani, Norris explores the Senator\u2019s role in shaping a new generation of candidates and political leaders who are redefining the Democratic Party.",
+      "background": "https://live.metahub.space/background/medium/tt49367282/img",
+      "logo": "https://live.metahub.space/logo/medium/tt49367282/img",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49367282.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46068382",
+      "type": "movie",
+      "name": "Psycho Side Chick",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "After being dumped by her married lover, a crazed woman fights to win him back and will get rid of anyone who stands in her way.",
+      "background": "https://live.metahub.space/background/medium/tt46068382/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46068382/img",
+      "imdbRating": "6.1",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46068382.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38907742",
+      "type": "movie",
+      "name": "Wuthering Heights: The House of the Damned",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Mr. Lockwood arrives at the remote and storm-battered Wuthering Heights, unaware that Catherine's vengeful ghost walks its halls. Her obsessed lover, Heathcliff, feeds her bloodlust with human sacrifice, hoping to give her soul a new body to inhabit. As Lockwood grows sick and delusional, he is drawn deeper into their deadly, undying love, and must escape before he becomes their next victim.",
+      "background": "https://live.metahub.space/background/medium/tt38907742/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38907742/img",
+      "imdbRating": "4.1",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907742.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44822485",
+      "type": "movie",
+      "name": "Norm: The Tale of Norm MacDonald",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "description": "Judd Apatow's documentary on Norm Macdonald uses archival footage, photos, and home videos to chronicle the SNL legend's career\u2014from \"Weekend Update\" anchor to master of absurd, deadpan comedy whose influence endures.",
+      "background": "https://images.metahub.space/background/medium/tt44822485/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38672588",
+      "type": "movie",
+      "name": "Masterplan",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "A master thief enlists two strangers for a Louvre heist targeting the Mona Lisa, then reveals they're his children and siblings who must cooperate to pull off history's greatest art theft.",
+      "background": "https://images.metahub.space/background/medium/tt38672588/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt27558029",
+      "type": "movie",
+      "name": "Goody Goody",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "description": "During a prolonged home birth trapped by a raging blizzard, expecting parents and their midwife begin to suspect something sinister is lurking nearby as labor complications escalate and their sense of safety unravels.",
+      "background": "https://live.metahub.space/background/medium/tt27558029/img",
+      "logo": "https://live.metahub.space/logo/medium/tt27558029/img",
+      "imdbRating": "4.4",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27558029.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
