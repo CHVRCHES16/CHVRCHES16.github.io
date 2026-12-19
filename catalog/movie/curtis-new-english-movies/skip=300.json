@@ -1,57 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt39246143",
-      "type": "movie",
-      "name": "Chimp Outbreak",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "An aggressive chimp has escaped confinement and creates a path of death and destruction.",
-      "background": "https://live.metahub.space/background/medium/tt39246143/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39246143/img",
-      "imdbRating": "4.4",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39246143.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46076019",
-      "type": "movie",
-      "name": "Kill. Bury. Print.",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "description": "Spotlights the complex story behind local corruption and press intimidation in Southeast Oklahoma.",
-      "background": "https://images.metahub.space/background/medium/tt46076019/img",
-      "logo": "https://images.metahub.space/logo/medium/tt46076019/img",
-      "imdbRating": "7.3",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076019.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37324038",
-      "type": "movie",
-      "name": "The Vampires of New Orleans",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Documentary",
-        "History"
-      ],
-      "description": "The horrors of New Orleans history reverberate down to the present in this docudrama combining Southern Gothic terror with investigations into the city's real-life folklore.",
-      "background": "https://live.metahub.space/background/medium/tt37324038/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37324038/img",
-      "imdbRating": "7.6",
-      "runtime": "155 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37324038.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt48029201",
       "type": "movie",
       "name": "Fuck Slut: A Jennifer White Showcase Film",
@@ -1658,6 +1607,56 @@
       "imdbRating": "6.3",
       "runtime": "99 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44322266.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41840175",
+      "type": "movie",
+      "name": "Sara Bareilles: Good Grief",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "description": "Seven years after her Grammy Award-winning \u201cAmidst the Chaos\u201d, Sara Bareilles reunites with her closest collaborators to record a new album. What emerges is an intimate, cinematic process that lays bare the musician's deep connections and inspirations in  Josh Alexander's moving music documentary.",
+      "background": "https://live.metahub.space/background/medium/tt41840175/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41840175/img",
+      "imdbRating": "8.4",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41840175.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "By Any Means",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A notorious mafia hitman and a young Black FBI agent team up to investigate the murders of civil rights leaders in 1966 Mississippi.",
+      "background": "https://images.metahub.space/background/medium/tt34379051/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34379051/img",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34379051.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38947241",
+      "type": "movie",
+      "name": "Pus$y Catz",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Pus$y Catz follows Lena, Toya, and Semone-three young women navigating survival, ambition, and temptation in the unforgiving streets of Atlanta. When a plan to secure fast money goes wrong, friendships fracture, secrets surface, and dangerous men close in from every direction. As betrayal brews within their own circle, each woman is forced to choose between loyalty, love, and the desperate fight to protect her future.",
+      "background": "https://live.metahub.space/background/medium/tt38947241/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38947241/img",
+      "imdbRating": "4.9",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38947241.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
