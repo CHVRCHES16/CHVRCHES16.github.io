@@ -1,0 +1,365 @@
+{
+  "metas": [
+    {
+      "id": "tt1142988",
+      "type": "movie",
+      "name": "The Ugly Truth",
+      "releaseInfo": "2009",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "A romantically challenged morning show producer is reluctantly embroiled in a series of outrageous tests by her chauvinistic correspondent to prove his theories on relationships and help her find love. His clever ploys, however, lead to an unexpected result.",
+      "background": "https://image.tmdb.org/t/p/original/75nC94NsD3PWGJ2JhQivnF6eBOM.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1ZWpoecntoSROGlQYVZvzhsBX69.png",
+      "imdbRating": "6.4",
+      "runtime": "96 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1142988.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2245003",
+      "type": "movie",
+      "name": "Miss You Already",
+      "releaseInfo": "2015",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "The friendship between two life-long girlfriends is put to the test when one starts a family and the other falls ill.",
+      "background": "https://image.tmdb.org/t/p/original/ygiO8LyMEcHa8dwg0aLCpybPlP0.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/68YZ5Paq3Fg2NHgqWqNFqUkPcAL.png",
+      "imdbRating": "6.8",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2245003.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt6857988",
+      "type": "movie",
+      "name": "I Am Not an Easy Man",
+      "releaseInfo": "2018",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "The chauvinist Damien wakes up in a world where women and men have their roles reversed in society, and everything is dominated by women.",
+      "background": "https://image.tmdb.org/t/p/original/l6V9uWgQPz2kReUFYbfNUpPO1R3.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt6857988/img",
+      "imdbRating": "6.3",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6857988.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0804497",
+      "type": "movie",
+      "name": "It's Kind of a Funny Story",
+      "releaseInfo": "2010",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "A clinically depressed teenager gets a new start after he checks himself into an adult psychiatric ward.",
+      "background": "https://image.tmdb.org/t/p/original/l7gkk5K0NnVSqZ0Qr4zkNskH9AC.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/iL44ZSoZ4a0i7NQCzaHznysfUUg.png",
+      "imdbRating": "7.1",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0804497.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0119822",
+      "type": "movie",
+      "name": "As Good as It Gets",
+      "releaseInfo": "1997",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "A misanthropic author, a single mother and waitress, and a gay artist form an unlikely friendship after the artist is assaulted in a robbery.",
+      "background": "https://image.tmdb.org/t/p/original/x7y8ezKtU1vRInk0dmbvDoKgJ8u.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/i64ioGQNOCGJZy60M5TJTMZLOlk.png",
+      "imdbRating": "7.7",
+      "runtime": "139 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0119822.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0147800",
+      "type": "movie",
+      "name": "10 Things I Hate About You",
+      "releaseInfo": "1999",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "After discovering his high school crush can't date until her brash older sister does, a lovesick teen enlists a bad-boy classmate to woo her.",
+      "background": "https://image.tmdb.org/t/p/original/yvPbncYhMu9FfTjDhq0N5lgnVkO.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/8EQd8fS16sRyhlCYMNrpoTyxQQM.png",
+      "imdbRating": "7.4",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0147800.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0472160",
+      "type": "movie",
+      "name": "Penelope",
+      "releaseInfo": "2007",
+      "genres": [
+        "Comedy",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "Forlorn heiress Penelope Wilhern is cursed, and the only way out is to fall in love with someone of suitable stock. But how can she find her soulmate when she's sequestered inside her family's estate with only her parents to keep her company? This untraditional fairy tale is about a girl who bucks convention to create her own happy ending.",
+      "background": "https://image.tmdb.org/t/p/original/kbD1di34NzIJAhorYxUob1PR7cR.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/j93t82UGaQcKw0f7elzN3vp3lsl.png",
+      "imdbRating": "6.7",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0472160.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0420223",
+      "type": "movie",
+      "name": "Stranger Than Fiction",
+      "releaseInfo": "2006",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Fantasy",
+        "Romance"
+      ],
+      "description": "Harold Crick is a lonely IRS agent whose mundane existence is transformed when he hears a mysterious voice narrating his life.",
+      "background": "https://image.tmdb.org/t/p/original/d9eONXYtCmQnPWw61w9pNMGlSzK.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/wRBfagur2JOQhMLF2a3PHqGUfJs.png",
+      "imdbRating": "7.5",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0420223.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt4080728",
+      "type": "movie",
+      "name": "A Man Called Ove",
+      "releaseInfo": "2015",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Despite being deposed as president of his condominium association, grumpy 59-year-old Ove continues to watch over his neighbourhood with an iron fist. When pregnant Parvaneh and her family move into the terraced house opposite Ove and she accidentally backs into Ove\u2019s mailbox, it sets off a series of unexpected changes in his life.",
+      "background": "https://image.tmdb.org/t/p/original/aWNknDl5kGZTgjqfeIKxdZaKGmm.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/3WZA9PLq5jgCmRcOOzuJeyhLlsM.png",
+      "imdbRating": "7.7",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4080728.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt8522006",
+      "type": "movie",
+      "name": "Happiest Season",
+      "releaseInfo": "2020",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "A young woman's plans to propose to her girlfriend while at her family's annual holiday party are upended when she discovers her partner hasn't yet come out to her conservative parents.",
+      "background": "https://image.tmdb.org/t/p/original/jOWgFmD1H5t6nL7ChbmX8oDFUZl.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/zEBkmkuQWLvKJTEABvLv1rGZG6J.png",
+      "imdbRating": "6.6",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8522006.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0314331",
+      "type": "movie",
+      "name": "Love Actually",
+      "releaseInfo": "2003",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Eight very different London couples deal with their romantic lives in various loosely interrelated tales all set during a frantic month before Christmas.",
+      "background": "https://image.tmdb.org/t/p/original/xUWf5xX0AnZgAnYXAMk03zTbsef.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/mdhQWhqmpGb6X1Ws5S5NHu3SMaU.png",
+      "imdbRating": "7.5",
+      "runtime": "135 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0314331.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1838603",
+      "type": "movie",
+      "name": "Mr. Morgan's Last Love",
+      "releaseInfo": "2013",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "A widowed professor living in Paris develops a special relationship with a younger French woman.",
+      "background": "https://image.tmdb.org/t/p/original/94NOogxgor0pIM0kgiEVZyurjHq.jpg",
+      "logo": "https://live.metahub.space/logo/medium/tt1838603/img",
+      "imdbRating": "6.7",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1838603.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1673697",
+      "type": "movie",
+      "name": "The Sapphires",
+      "releaseInfo": "2012",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama",
+        "Music",
+        "Romance"
+      ],
+      "description": "It's 1968, and four young, talented Australian Aboriginal girls learn about love, friendship, and war when they entertain the US troops in Vietnam as singing group The Sapphires.",
+      "background": "https://image.tmdb.org/t/p/original/42WCOoNzJy4iytEQDBiZgzQmThy.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/znjjIKavQnowrOFprOpRjeh3SUZ.png",
+      "imdbRating": "7.1",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1673697.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt1645080",
+      "type": "movie",
+      "name": "The Art of Getting By",
+      "releaseInfo": "2011",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family",
+        "Romance"
+      ],
+      "description": "George, a lonely and fatalistic teen who's made it all the way to his senior year without ever having done a real day of work, is befriended by Sally, a popular but complicated girl who recognizes in him a kindred spirit.",
+      "background": "https://image.tmdb.org/t/p/original/aOBIon675l54MET558A3m6xj6yY.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xRWBjMC4lJZsABVK8PtjFurXqLh.png",
+      "imdbRating": "6.5",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1645080.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0112697",
+      "type": "movie",
+      "name": "Clueless",
+      "releaseInfo": "1995",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Shallow, rich and socially successful Cher is at the top of her Beverly Hills high school's pecking scale. Seeing herself as a matchmaker, Cher first coaxes two teachers into dating each other. Emboldened by her success, she decides to give hopelessly klutzy new student Tai a makeover. When Tai becomes more popular than she is, Cher realizes that her disapproving ex-stepbrother was right about how misguided she was -- and falls for him.",
+      "background": "https://image.tmdb.org/t/p/original/65d0MccsiRSPTVicregKQL8owoo.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/1ftlVOvpYLcE266vyJOVxPSUVZD.png",
+      "imdbRating": "6.9",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0112697.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0402894",
+      "type": "movie",
+      "name": "Casanova",
+      "releaseInfo": "2005",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "With a reputation for seducing members of the opposite sex, regardless of their marital status, a notorious womanizer discovers a beauty who seems impervious to his charms. However, as he continues to pursue the indifferent lady, he finds himself falling in love.",
+      "background": "https://image.tmdb.org/t/p/original/1WQGyi1Z7823obW2dFMddriDgMQ.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/frjOIyEqAgPUOU64kMmWlYdAQOb.png",
+      "imdbRating": "6.5",
+      "runtime": "112 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0402894.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2486678",
+      "type": "movie",
+      "name": "5 to 7",
+      "releaseInfo": "2014",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "A young writer begins an affair with an older woman from France whose open marriage to a diplomat dictates that they can meet only between the hours of 5 p.m. to 7 p.m.",
+      "background": "https://image.tmdb.org/t/p/original/xQmJgCwXVTs5Aw7DSCYFl6wJcqi.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/uMH2oOCcNJMDtL6yKhPeFvrdXPK.png",
+      "imdbRating": "7.1",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2486678.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32306991",
+      "type": "movie",
+      "name": "Solo Mio",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "After Matt's dreams of a picturesque Italian wedding are shattered when his fianc\u00e9e leaves him at the altar, he embarks on his planned honeymoon across Italy alone, immersing himself in the country's vibrant culture, food, and beauty, meeting Gia along the way.",
+      "background": "https://image.tmdb.org/t/p/original/eVXBp5BBskAj0RJ6pDSNPcBs1uI.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xS1w9jUwlzABVN7p3lUAUCXE2Ok.png",
+      "imdbRating": "6.6",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32306991.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2140571",
+      "type": "movie",
+      "name": "The Broken Hearts Gallery",
+      "releaseInfo": "2020",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Lucy is a young gallery assistant who collects mementos from her relationships. She discovers that she must let go of her past to move forward, and comes up with a lovely, artistic way to help herself and others who have suffered heartbreak.",
+      "background": "https://image.tmdb.org/t/p/original/ahW9vTY0ZM5OaFOV40EhxDOxmbF.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/pdcHYO4oDbXxHRwytLDSCFVZT3l.png",
+      "imdbRating": "6.4",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2140571.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt0118799",
+      "type": "movie",
+      "name": "Life Is Beautiful",
+      "releaseInfo": "1997",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance",
+        "War"
+      ],
+      "description": "A touching story of an Italian book seller of Jewish ancestry who lives in his own little fairy tale. His creative and happy life would come to an abrupt halt when his entire family is deported to a concentration camp during World War II. While locked up he tries to convince his son that the whole thing is just a game.",
+      "background": "https://image.tmdb.org/t/p/original/6aNKD81RHR1DqUUa8kOZ1TBY1Lp.jpg",
+      "logo": "https://image.tmdb.org/t/p/original/xgLlkGCfUWxhAVocl7Jvb9qhY1s.png",
+      "imdbRating": "8.6",
+      "runtime": "116 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0118799.jpg?fallback=true",
+      "posterShape": "poster"
+    }
+  ]
+}
