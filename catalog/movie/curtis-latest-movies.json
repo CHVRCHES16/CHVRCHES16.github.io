@@ -15,6 +15,21 @@
       "runtime": "99 min"
     },
     {
+      "id": "tt31378509",
+      "type": "movie",
+      "name": "Dune: Part Three",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Adventure"
+      ],
+      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31378509.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
+      "runtime": "151 min"
+    },
+    {
       "id": "tt38807532",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
@@ -165,23 +180,8 @@
       "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32558705.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/vezToHmUsQApQKHChwz8E9LBfEA.jpg",
+      "background": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
       "runtime": "159 min"
-    },
-    {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis\u2014from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "runtime": "110 min"
     },
     {
       "id": "tt34385689",
@@ -196,7 +196,7 @@
       "description": "Two brothers become entangled in a scheme that turns out to be too good to be true. As they try to navigate their way through the dangerous world of the Russian mafia, family bonds begin to fray with life-altering consequences.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/rtnb10BltqPY1p1WFPMhy4tQNzr.jpg",
+      "background": "https://image.tmdb.org/t/p/original/7QshsnWS3NIZp60qMgcYm1C6dxm.jpg",
       "runtime": "115 min"
     },
     {
@@ -466,23 +466,6 @@
       "runtime": "106 min"
     },
     {
-      "id": "tt39850240",
-      "type": "movie",
-      "name": "Angel and the Badman",
-      "releaseInfo": "2026",
-      "genres": [
-        "Western",
-        "Action",
-        "Adventure",
-        "Romance"
-      ],
-      "description": "A wounded outlaw finds unexpected mercy in the care of a rancher's daughter. The hope of love pulls him toward a different life until the law, and his violent past, close in on his new home. Now he must choose the kind of man he'll become.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39850240.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
-      "runtime": "105 min"
-    },
-    {
       "id": "tt31450459",
       "type": "movie",
       "name": "Digger",
@@ -575,6 +558,23 @@
       "runtime": "132 min"
     },
     {
+      "id": "tt36841161",
+      "type": "movie",
+      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Science Fiction",
+        "Comedy",
+        "Family"
+      ],
+      "description": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36841161.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
+      "runtime": "81 min"
+    },
+    {
       "id": "tt10794054",
       "type": "movie",
       "name": "The Weight",
@@ -601,7 +601,7 @@
       "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ch1g1X6TfezRwbmiBiYRpALTQjN.jpg",
+      "background": "https://image.tmdb.org/t/p/original/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
       "runtime": "100 min"
     },
     {
