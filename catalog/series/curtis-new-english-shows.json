@@ -1,6 +1,35 @@
 {
   "metas": [
     {
+      "id": "tt43098190",
+      "type": "series",
+      "name": "Raising the Cannons",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Nick Cannon has spent decades entertaining the world. Now he\u2019s letting cameras into the one role that matters most to him: fatherhood.",
+      "background": "https://live.metahub.space/background/medium/tt43098190/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43098190/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43098190.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38935871",
+      "type": "series",
+      "name": "Living the Dream",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they\u2019re stuck at a we\u2019re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray\u2019s dad\u2019s disapproval.",
+      "background": "https://live.metahub.space/background/medium/tt38935871/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38935871/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38935871.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt36881756",
       "type": "series",
       "name": "Ted: The Animated Series",
@@ -473,6 +502,22 @@
       "logo": "https://live.metahub.space/logo/medium/tt50135019/img",
       "imdbRating": "5.9",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50135019.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33398233",
+      "type": "series",
+      "name": "The Well",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes.",
+      "background": "https://live.metahub.space/background/medium/tt33398233/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33398233/img",
+      "imdbRating": "6.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33398233.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1521,54 +1566,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt43723095/img",
       "imdbRating": "7.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43723095.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44113382",
-      "type": "series",
-      "name": "Death of the Pastor's Wife",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Follows Mica Miller's life and death. Wife of pastor John-Paul Miller. Features new footage, family interviews, allegations of control, circumstances of her mysterious death, ongoing search for answers.",
-      "background": "https://images.metahub.space/background/medium/tt44113382/img",
-      "logo": "https://images.metahub.space/logo/medium/tt44113382/img",
-      "imdbRating": "6.7",
-      "runtime": "45 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44113382.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39555444",
-      "type": "series",
-      "name": "The Airport Chaplain",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Airport Chaplain Tobias Wallace is convinced the airport couldn\u2019t possibly run without his 24/7 devotion. But new Terminal Manager Mira Ansari-Cole is convinced he\u2019s a walking liability.",
-      "background": "https://live.metahub.space/background/medium/tt39555444/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39555444/img",
-      "imdbRating": "6.6",
-      "runtime": "26 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39555444.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39278978",
-      "type": "series",
-      "name": "My Name Is Gutierrez",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Deputy Commissioner Gutierrez competes with the CIA to solve the murder of the Russian Ambassador with his unique style.",
-      "background": "https://live.metahub.space/background/medium/tt39278978/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39278978/img",
-      "imdbRating": "7.3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39278978.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
