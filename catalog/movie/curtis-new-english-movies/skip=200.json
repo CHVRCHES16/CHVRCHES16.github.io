@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt38672588",
+      "type": "movie",
+      "name": "Masterplan",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "A master thief enlists two strangers for a Louvre heist targeting the Mona Lisa, then reveals they're his children and siblings who must cooperate to pull off history's greatest art theft.",
+      "background": "https://images.metahub.space/background/medium/tt38672588/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt27558029",
       "type": "movie",
       "name": "Goody Goody",
