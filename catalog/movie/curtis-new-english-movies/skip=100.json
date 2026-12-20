@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt35877960",
+      "type": "movie",
+      "name": "American Theater",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "A \u201ccanceled\u201d theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
+      "background": "https://live.metahub.space/background/medium/tt35877960/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35877960/img",
+      "imdbRating": "7.6",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35877960.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt33320831",
       "type": "movie",
       "name": "A Christmas Party",
@@ -134,6 +150,21 @@
       "imdbRating": "7.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31514673.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt53021713",
+      "type": "movie",
+      "name": "COLONIES OF TIME",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction"
+      ],
+      "description": "\u0420hilosophical Sci-Fi Ai Film -COLONIES OF TIME is a philosophical science-fiction film about consciousness, resurrection, artificial intelligence, memory, love, and humanity\u2019s attempt to escape the limits of time itself.  When Jon, a creator of synthetic consciousness, is approached with an extraordinary request \u2014 to bring a dead woman back to life using the memories she left behind \u2014 he enters a world where the boundary between human and artificial life has already begun to disappear.  The technology exists. Synthetic bodies can live, think, remember and feel. Some of the resurrected are completely convinced they are human. Others know exactly what they have become. And the artificial minds created alongside them are beginning to ask questions their creators never expected.",
+      "background": "https://live.metahub.space/background/medium/tt53021713/img",
+      "logo": "https://live.metahub.space/logo/medium/tt53021713/img",
+      "runtime": "182 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53021713.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -994,22 +1025,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A highly decorated combat vet, Ryan ''Fang'' Flanagan, is fleeing a murder scene at 130 miles an hour in a Mustang Shelby Super Snake GT350",
-      "background": "https://images.metahub.space/background/medium/tt13611778/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13611778/img",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13611778.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt42588704",
       "type": "movie",
       "name": "Christmas at the Kringles",
@@ -1639,22 +1654,6 @@
       "imdbRating": "4.1",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907742.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44822485",
-      "type": "movie",
-      "name": "Norm: The Tale of Norm MacDonald",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "description": "Judd Apatow's documentary on Norm Macdonald uses archival footage, photos, and home videos to chronicle the SNL legend's career\u2014from \"Weekend Update\" anchor to master of absurd, deadpan comedy whose influence endures.",
-      "background": "https://images.metahub.space/background/medium/tt44822485/img",
-      "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
-      "runtime": "127 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
