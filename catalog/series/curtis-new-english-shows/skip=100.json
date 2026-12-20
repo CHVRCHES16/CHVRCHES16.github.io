@@ -742,21 +742,6 @@
       "runtime": "25 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43492459.jpg?fallback=true",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt36237567",
-      "type": "series",
-      "name": "The Season",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A group of friends in Hong Kong's elite boating scene find their summer getaway descending into betrayal and power plays as hidden agendas surface.",
-      "background": "https://live.metahub.space/background/medium/tt36237567/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36237567/img",
-      "imdbRating": "5.5",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36237567.jpg?fallback=true",
-      "posterShape": "poster"
     }
   ]
 }
