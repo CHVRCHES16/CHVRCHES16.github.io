@@ -12,7 +12,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "runtime": "116 min"
     },
     {
@@ -140,6 +140,19 @@
       "background": "https://live.metahub.space/background/medium/tt37498811/img",
       "logo": "https://live.metahub.space/logo/medium/tt37498811/img",
       "runtime": "101 min"
+    },
+    {
+      "id": "tt38353588",
+      "type": "movie",
+      "name": "The Summer I Turned Pretty: The Movie",
+      "releaseInfo": "2027",
+      "genres": [
+        "Romance"
+      ],
+      "description": "Belly returns home to Cousins Beach for one more magical summer, this time with Conrad by her side.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38353588.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt38353588/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38353588/img"
     }
   ]
 }
