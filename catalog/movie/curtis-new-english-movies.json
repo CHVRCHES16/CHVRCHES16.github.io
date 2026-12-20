@@ -275,13 +275,12 @@
       "releaseInfo": "2026",
       "genres": [
         "Drama",
-        "History"
+        "Thriller"
       ],
-      "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, all attempt to eliminate him by any means necessary.",
-      "background": "https://live.metahub.space/background/medium/tt30057115/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30057115/img",
-      "imdbRating": "7.1",
-      "runtime": "113 min",
+      "description": "In 1960, Fidel Castro comes to America to speak at the UN. He is invited by Malcolm X to stay in Harlem at the famous Hotel Theresa. Unsure of his intentions, the FBI, CIA and the Mafia, attempt to eliminate him by any means neces...",
+      "background": "https://images.metahub.space/background/medium/tt30057115/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
+      "runtime": "102 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30057115.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -727,6 +726,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt52718300",
+      "type": "movie",
+      "name": "When the World Stands Still",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "An epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football.",
+      "background": "https://live.metahub.space/background/medium/tt52718300/img",
+      "logo": "https://live.metahub.space/logo/medium/tt52718300/img",
+      "imdbRating": "7.8",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52718300.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt42940046",
       "type": "movie",
       "name": "On the Last Day of Christmas",
@@ -875,10 +890,10 @@
         "Drama",
         "Romance"
       ],
-      "description": "USC quarterback Drayton Lahey lands in New York City as a Heisman hopeful, but it may turn out he\u2019s not just there for football. Somewhere in the city is his former high school sweetheart, Dallas Bryan, who is building her new career, navigating her love life alongside Skyler, chasing her dreams, and not looking back. Now, in the city that never sleeps and with everything on the line, Drayton has one shot to prove he\u2019s not just chasing a trophy, he\u2019s chasing the one who got away.",
+      "description": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
       "background": "https://live.metahub.space/background/medium/tt42576213/img",
       "logo": "https://live.metahub.space/logo/medium/tt42576213/img",
-      "imdbRating": "6.2",
+      "imdbRating": "6.1",
       "runtime": "94 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42576213.jpg?fallback=true",
       "posterShape": "poster"
@@ -1628,22 +1643,6 @@
       "imdbRating": "7.6",
       "runtime": "83 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35877960.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33320831",
-      "type": "movie",
-      "name": "A Christmas Party",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Home for the holidays, Adam longs for the magic of his childhood. Amid the chaos of the annual Foxhall Village Christmas party, he dodges relatives, evades the political turmoil, and-surprise!-falls for his childhood friend.",
-      "background": "https://live.metahub.space/background/medium/tt33320831/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33320831/img",
-      "imdbRating": "6.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33320831.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
