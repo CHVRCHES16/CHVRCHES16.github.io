@@ -155,21 +155,6 @@
       "runtime": "93 min"
     },
     {
-      "id": "tt26671996",
-      "type": "movie",
-      "name": "Locked",
-      "releaseInfo": "2025",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "When Eddie breaks into a luxury SUV, he steps into a deadly trap set by William, a self-proclaimed vigilante delivering his own brand of twisted justice. With no means of escape, Eddie must fight to survive in a ride where escape is an illusion, survival is a nightmare, and justice shifts into high gear.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26671996.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/r4X2xRrWleVgx0kahP27xRmm3ia.jpg",
-      "runtime": "95 min"
-    },
-    {
       "id": "tt31179712",
       "type": "movie",
       "name": "Osiris",
@@ -333,6 +318,22 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/5gTQmnGYKxDfmUWJ9GUWqrszRxN.jpg",
       "runtime": "77 min"
+    },
+    {
+      "id": "tt8322060",
+      "type": "movie",
+      "name": "Tremors: Shrieker Island",
+      "releaseInfo": "2020",
+      "genres": [
+        "Comedy",
+        "Horror",
+        "Science Fiction"
+      ],
+      "description": "When a group of hunters genetically modify Graboid eggs, they face an all-out war against the larger, terrifyingly intelligent creatures, and swiftly multiplying Shriekers!",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8322060.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/5gCBJuXCjP1PCuHT3XzTq1bL81d.jpg",
+      "runtime": "102 min"
     },
     {
       "id": "tt8485772",
@@ -875,22 +876,6 @@
       "runtime": "91 min"
     },
     {
-      "id": "tt1772264",
-      "type": "movie",
-      "name": "Stonehearst Asylum",
-      "releaseInfo": "2014",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "Horror"
-      ],
-      "description": "An Oxford Medical School graduate takes a position at a mental institution and soon becomes obsessed with a female mental patient, but he has no idea of a recent and horrifying staffing change.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1772264.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/131m3ccbAAGhCwkYPg1ItCiCsAa.jpg",
-      "runtime": "112 min"
-    },
-    {
       "id": "tt0890870",
       "type": "movie",
       "name": "Saw IV",
@@ -1407,23 +1392,6 @@
       "runtime": "105 min"
     },
     {
-      "id": "tt0427392",
-      "type": "movie",
-      "name": "The Invasion",
-      "releaseInfo": "2007",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "Washington, D.C. psychologist Carol Bennell and her colleague Dr. Ben Driscoll are the only two people on Earth who are aware of an epidemic running rampant through the city. They discover an alien virus aboard a crashed space shuttle that transforms anyone who comes into contact with it into unfeeling drones while they sleep. Carol realizes her son holds the key to stopping the spread of the plague and she races to find him before it is too late.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0427392.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/nPpIFyRRe33xKUj3nEHZZbz364x.jpg",
-      "runtime": "99 min"
-    },
-    {
       "id": "tt0758730",
       "type": "movie",
       "name": "Aliens vs Predator: Requiem",
@@ -1565,6 +1533,37 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/zjx8V9rTkJ1O6O1wpjTQ4NysRQS.jpg",
       "runtime": "62 min"
+    },
+    {
+      "id": "tt0271367",
+      "type": "movie",
+      "name": "Eight Legged Freaks",
+      "releaseInfo": "2002",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "The residents of a rural mining town discover that an unfortunate chemical spill has caused hundreds of little spiders to mutate overnight to the size of SUVs. It's then up to mining engineer Chris McCormack and Sheriff Sam Parker to mobilize an eclectic group of townspeople, including the Sheriff's young son, Mike, her daughter, Ashley, and paranoid radio announcer Harlan, into battle against the bloodthirsty eight-legged beasts.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0271367.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/4QeKdd8mkzEIjOWUYJ5UaeZSLom.jpg",
+      "runtime": "99 min"
+    },
+    {
+      "id": "tt0800069",
+      "type": "movie",
+      "name": "The Hills Have Eyes 2",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A group of National Guard trainees on a routine mission find themselves up against cannibalistic mutants in the New Mexico desert.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0800069.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/9V529yHwmYay2wmYo0YcgUijeJO.jpg",
+      "runtime": "89 min"
     }
   ]
 }
