@@ -27,6 +27,20 @@
       "background": "https://images.metahub.space/background/medium/tt33078239/img",
       "logo": "https://images.metahub.space/logo/medium/tt33078239/img",
       "runtime": "21 min"
+    },
+    {
+      "id": "tt39789523",
+      "type": "series",
+      "name": "Boys of Tommen",
+      "releaseInfo": "2027",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "Follow the forbidden love story of Johnny Kavanagh, the star rugby player on the verge of a pro career, and Shannon Lynch, the talented but painfully shy new girl at the prestigious private school of Tommen College in Ballylaggin, Ireland.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39789523.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt39789523/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39789523/img"
     }
   ]
 }
