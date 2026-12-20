@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt44822485",
+      "type": "movie",
+      "name": "Norm: The Tale of Norm MacDonald",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Biography"
+      ],
+      "description": "Judd Apatow's documentary on Norm Macdonald uses archival footage, photos, and home videos to chronicle the SNL legend's career\u2014from \"Weekend Update\" anchor to master of absurd, deadpan comedy whose influence endures.",
+      "background": "https://images.metahub.space/background/medium/tt44822485/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
+      "runtime": "127 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38672588",
       "type": "movie",
       "name": "Masterplan",
@@ -152,39 +168,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt38907207/img",
       "runtime": "75 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907207.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41818178",
-      "type": "movie",
-      "name": "Repo! This Movie: The Anatomy of a Cult",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Featuring insights from director Darren Lynn Bousman and cast members, a look at how the dark, cybergoth rock opera Repo! The Genetic Opera \u2013 originating from a modest theatrical stage play \u2013 blended industrial goth aesthetics, high-camp operatic numbers, and comic-book gore into an enduring midnight-movie cult classic. The feature-length documentary highlights the grassroots fan movement, shadowcasts, and interactive community gatherings, ala The Rocky Horror Picture Show.",
-      "background": "https://live.metahub.space/background/medium/tt41818178/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41818178/img",
-      "runtime": "98 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41818178.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt30671809",
-      "type": "movie",
-      "name": "Bunker Heights",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Horror",
-        "Comedy"
-      ],
-      "description": "Citizens of a troubled city must navigate through an unforeseen crisis that threatens every walk of life.",
-      "background": "https://live.metahub.space/background/medium/tt30671809/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30671809/img",
-      "imdbRating": "5.7",
-      "runtime": "106 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30671809.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
