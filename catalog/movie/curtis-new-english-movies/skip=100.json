@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt33320831",
+      "type": "movie",
+      "name": "A Christmas Party",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Home for the holidays, Adam longs for the magic of his childhood. Amid the chaos of the annual Foxhall Village Christmas party, he dodges relatives, evades the political turmoil, and-surprise!-falls for his childhood friend.",
+      "background": "https://live.metahub.space/background/medium/tt33320831/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33320831/img",
+      "imdbRating": "6.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33320831.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39397627",
       "type": "movie",
       "name": "The Grim Rapper",
@@ -334,11 +350,11 @@
         "Drama",
         "Comedy"
       ],
-      "description": "In 2002 Arkansas, Callie and Minnie\u2019s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie\u2019s mother.",
+      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
       "background": "https://live.metahub.space/background/medium/tt13652154/img",
       "logo": "https://live.metahub.space/logo/medium/tt13652154/img",
-      "imdbRating": "7.9",
-      "runtime": "120 min",
+      "imdbRating": "7.8",
+      "runtime": "121 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13652154.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1639,23 +1655,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
       "runtime": "127 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "A master thief enlists two strangers for a Louvre heist targeting the Mona Lisa, then reveals they're his children and siblings who must cooperate to pull off history's greatest art theft.",
-      "background": "https://images.metahub.space/background/medium/tt38672588/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
-      "runtime": "110 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
