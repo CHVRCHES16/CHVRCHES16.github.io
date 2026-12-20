@@ -160,6 +160,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt46076883",
+      "type": "movie",
+      "name": "Noelle Nomads",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "description": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
+      "background": "https://live.metahub.space/background/medium/tt46076883/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46076883/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076883.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38973069",
       "type": "movie",
       "name": "A Very Evergreen Christmas",
@@ -1627,22 +1642,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt37675123/img",
       "runtime": "107 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37675123.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35877960",
-      "type": "movie",
-      "name": "American Theater",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "A \u201ccanceled\u201d theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
-      "background": "https://live.metahub.space/background/medium/tt35877960/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35877960/img",
-      "imdbRating": "7.6",
-      "runtime": "83 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35877960.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
