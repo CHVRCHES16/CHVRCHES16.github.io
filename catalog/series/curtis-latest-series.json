@@ -366,20 +366,6 @@
       "background": "https://image.tmdb.org/t/p/original/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg"
     },
     {
-      "id": "tt37350966",
-      "type": "series",
-      "name": "The Reluctant Vampire",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A young vampire finds out he is not in fact a vampire at all, and has to live a double life.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37350966.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/2QChVbIhtQFJI6VYi8W5FQoHVy4.jpg",
-      "runtime": "29 min"
-    },
-    {
       "id": "tt37972251",
       "type": "series",
       "name": "WAR",
@@ -1186,6 +1172,19 @@
       "background": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg"
     },
     {
+      "id": "tt29666911",
+      "type": "series",
+      "name": "Seeking Persephone",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "To save her family, Persephone marries a cold, distant duke - never expecting to awaken a love that could change them both forever.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29666911.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/x0zAZmhH4Pbo6PctR5WzWoJ7SAV.jpg"
+    },
+    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -1272,6 +1271,20 @@
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
     },
     {
+      "id": "tt35826715",
+      "type": "series",
+      "name": "Boston Blue",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35826715.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg"
+    },
+    {
       "id": "tt33550053",
       "type": "series",
       "name": "9-1-1: Nashville",
@@ -1316,21 +1329,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg"
-    },
-    {
-      "id": "tt31289994",
-      "type": "series",
-      "name": "The Lowdown",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Drama"
-      ],
-      "description": "Follow the gritty exploits of citizen journalist Lee Raybon, a self-proclaimed Tulsa \"truthstorian\" whose obsession with the truth is always getting him into trouble.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31289994.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg"
     },
     {
       "id": "tt32499579",
