@@ -15,21 +15,6 @@
       "runtime": "99 min"
     },
     {
-      "id": "tt31378509",
-      "type": "movie",
-      "name": "Dune: Part Three",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Adventure"
-      ],
-      "description": "Nearly two decades after he seized control of the Imperium, Paul Atreides is now a ruthless Emperor, and must face the consequences of his reign as old allies return, terrifying new threats emerge, and betrayal lurks in every shadow. Haunted by visions of Imperial collapse and the reappearance of his long-lost love, Paul is drawn into a sweeping conspiracy, with Chani at the heart of its unfolding mystery. As enemies close in, Paul must confront the true cost of power and the fate of those he loves the most.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31378509.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/Ab0xvjvnZIbqKUItfX08jf1qH17.jpg",
-      "runtime": "151 min"
-    },
-    {
       "id": "tt38807532",
       "type": "movie",
       "name": "Batman: Knightfall Part 2: Knightquest",
@@ -76,19 +61,20 @@
       "runtime": "15 min"
     },
     {
-      "id": "tt32432428",
+      "id": "tt48503221",
       "type": "movie",
-      "name": "Violent Night 2",
+      "name": "Diary of a Wimpy Kid Christmas: The Getaway",
       "releaseInfo": "2026",
       "genres": [
-        "Action",
-        "Comedy"
+        "Animation",
+        "Comedy",
+        "Family"
       ],
-      "description": "When Santa forgets the true meaning of Christmas, he finds himself in the heart of a lively mall community in desperate need of his help. Sapped of his magic, he\u2019ll need another way to take on the goons threatening the mall, and time is running out. Santa has to rediscover his faith in goodness and call in some last-minute reinforcements from the one person no baddie wants to tangle with: Mrs. Claus.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32432428.jpg?fallback=true",
+      "description": "With the stress of the holidays fast approaching, the Heffley family\u2014to Greg's dismay\u2014makes a last-minute decision to escape to an all-inclusive island resort for some much-needed rest and relaxation. As hilarious hijinks ensue, the Heffleys soon discover that paradise may not be everything it's cracked up to be.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48503221.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/1YOXsFT9UUZxs1R5j6RGjueI3G6.jpg",
-      "runtime": "110 min"
+      "background": "https://image.tmdb.org/t/p/original/fe0ZtJD6DdT776olIMbHKpDSW5y.jpg",
+      "runtime": "74 min"
     },
     {
       "id": "tt39126701",
@@ -135,21 +121,6 @@
       "runtime": "107 min"
     },
     {
-      "id": "tt34966140",
-      "type": "movie",
-      "name": "Focker In-Law",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Henry, son of Greg and Pam Focker, aims to marry Olivia, a strong-willed former hostage negotiator who appears to be his complete mismatch. To Greg's shock, father-in-law Jack Byrnes takes a liking to Olivia, and her unprecedented rise into his Circle of Trust sparks chaos in the family before Jack's 80th birthday party.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34966140.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/6IfsmHoVWwgJwzxA9DLim2XZbSn.jpg",
-      "runtime": "105 min"
-    },
-    {
       "id": "tt14413964",
       "type": "movie",
       "name": "Steps",
@@ -168,20 +139,19 @@
       "runtime": "107 min"
     },
     {
-      "id": "tt32558705",
+      "id": "tt24818230",
       "type": "movie",
-      "name": "The Hunger Games: Sunrise on the Reaping",
+      "name": "Madden",
       "releaseInfo": "2026",
       "genres": [
-        "Science Fiction",
-        "Action",
-        "Adventure"
+        "Drama",
+        "Comedy"
       ],
-      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32558705.jpg?fallback=true",
+      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis\u2014from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/3JCU7NkZeljHmEVgGGhfWouuewP.jpg",
-      "runtime": "159 min"
+      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "runtime": "110 min"
     },
     {
       "id": "tt34385689",
@@ -228,21 +198,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
       "runtime": "33 min"
-    },
-    {
-      "id": "tt38773219",
-      "type": "movie",
-      "name": "Ebenezer",
-      "releaseInfo": "2026",
-      "genres": [
-        "Fantasy",
-        "Comedy"
-      ],
-      "description": "An elderly miser embarks on a supernatural journey after visits from the ghost of his former business partner and the Spirits of Christmas Past, Present, and Yet to Come force him to confront his past and fight for a second chance at happiness.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38773219.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/274ahmbkJSzdmcWrWSTu9DFv5rp.jpg",
-      "runtime": "115 min"
     },
     {
       "id": "tt35866986",
@@ -292,24 +247,6 @@
       "runtime": "102 min"
     },
     {
-      "id": "tt2321555",
-      "type": "movie",
-      "name": "The Cat in the Hat",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Fantasy",
-        "Adventure",
-        "Family",
-        "Comedy"
-      ],
-      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2321555.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
-      "runtime": "108 min"
-    },
-    {
       "id": "tt36413910",
       "type": "movie",
       "name": "The Mosquito Bowl",
@@ -323,21 +260,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/nfcXn5yvBejpbljQIBrTlOMQZoC.jpg",
       "runtime": "129 min"
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A falsely accused war hero with nothing to lose leads police on an epic televised cross-country car chase, helped by members of his former Special Forces Army battalion and closely monitored by a fascinated public rooting for his safe getaway.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13611778.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/bySCyjQXNPgsnLTlgJpSMnRazPD.jpg",
-      "runtime": "99 min"
     },
     {
       "id": "tt40657922",
@@ -464,6 +386,38 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
       "runtime": "106 min"
+    },
+    {
+      "id": "tt39850240",
+      "type": "movie",
+      "name": "Angel and the Badman",
+      "releaseInfo": "2026",
+      "genres": [
+        "Western",
+        "Action",
+        "Adventure",
+        "Romance"
+      ],
+      "description": "A wounded outlaw finds unexpected mercy in the care of a rancher's daughter. The hope of love pulls him toward a different life until the law, and his violent past, close in on his new home. Now he must choose the kind of man he'll become.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39850240.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
+      "runtime": "105 min"
+    },
+    {
+      "id": "tt36429458",
+      "type": "movie",
+      "name": "Doing Life",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "A single mother and an incarcerated man forge an unlikely bond through heartfelt letters, unlocking a door to redemption, hope and love against all odds.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36429458.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/nDScZ6YR2nfNCeK5bmJ1ujb355b.jpg",
+      "runtime": "112 min"
     },
     {
       "id": "tt31450459",
@@ -605,6 +559,21 @@
       "runtime": "100 min"
     },
     {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "The Fix",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war-torn ex-CIA operatives set out to Tehran to take down a life-changing score.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9601292.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
+      "runtime": "142 min"
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -687,6 +656,23 @@
       "runtime": "88 min"
     },
     {
+      "id": "tt34477910",
+      "type": "movie",
+      "name": "Descendants: Wicked Wonderland",
+      "releaseInfo": "2026",
+      "genres": [
+        "Fantasy",
+        "TV Movie",
+        "Family",
+        "Adventure"
+      ],
+      "description": "Now that the Queen of Hearts is nice and Cinderella is safe, things seem perfect for Red and Chloe\u2026 But little do they know that changing the past created a new villain \u2014 Maddox Hatter. When Maddox captures the Queen of Hearts, Red and Chloe must work alongside Red\u2019s new sister Pink, Luisa Madrigal\u2019s son Luis, and Maddox\u2019s son Max to save her and Wonderland.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34477910.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
+      "runtime": "98 min"
+    },
+    {
       "id": "tt32890033",
       "type": "movie",
       "name": "Minions & Monsters",
@@ -720,6 +706,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
       "runtime": "79 min"
+    },
+    {
+      "id": "tt35309713",
+      "type": "movie",
+      "name": "Citizen Vigilante",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Action"
+      ],
+      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35309713.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
+      "runtime": "90 min"
     },
     {
       "id": "tt32547691",
