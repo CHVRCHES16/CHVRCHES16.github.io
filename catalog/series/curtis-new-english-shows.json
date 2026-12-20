@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43098190",
-      "type": "series",
-      "name": "Raising the Cannons",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Nick Cannon has spent decades entertaining the world. Now he\u2019s letting cameras into the one role that matters most to him: fatherhood.",
-      "background": "https://live.metahub.space/background/medium/tt43098190/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43098190/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43098190.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt38935871",
       "type": "series",
       "name": "Living the Dream",
@@ -348,6 +334,23 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt50688819",
+      "type": "series",
+      "name": "Oobah: Scams for a Better Tomorrow",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Reality-TV"
+      ],
+      "description": "Oobah Butler sets his sights on the world's biggest industries and most powerful institutions.",
+      "background": "https://images.metahub.space/background/medium/tt50688819/img",
+      "logo": "https://images.metahub.space/logo/medium/tt50688819/img",
+      "imdbRating": "6.9",
+      "runtime": "31 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50688819.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt50666033",
       "type": "series",
       "name": "MELANIA the Series",
@@ -502,22 +505,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt50135019/img",
       "imdbRating": "5.9",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50135019.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33398233",
-      "type": "series",
-      "name": "The Well",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes.",
-      "background": "https://live.metahub.space/background/medium/tt33398233/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33398233/img",
-      "imdbRating": "6.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33398233.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1441,6 +1428,21 @@
       "logo": "https://images.metahub.space/logo/medium/tt38218082/img",
       "runtime": "47 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38218082.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44933696",
+      "type": "series",
+      "name": "The Center Seat II: 60 Years of Star Trek",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "The Center Seat II: 60 Years of Star Trek chronicles Star Trek\u2019s passing of the baton from Kirk and crew to the cast of The Next Generation as they make the leap from the small screen to the big screen. Then watch as JJ. Abrams\u2019 three picture \u201cKelvin Timeline\u201d sends a ripple through the Star Trek Universe - for better or worse. The inside scoop comes directly from the stars who were there, like Leonard Nimoy, Jonathan Frakes, F. Murray Abraham, Brent Spiner Walter Koenig, James Cromwell, Malcolm McDowell, Shohreh Aghdashloo, Alice Kriege, Deep Roy, and more with narration by Gates McFadden.",
+      "background": "https://live.metahub.space/background/medium/tt44933696/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44933696/img",
+      "imdbRating": "7.2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44933696.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
