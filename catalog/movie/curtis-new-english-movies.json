@@ -128,18 +128,10 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt52701409",
+      "id": "tt52701399",
       "type": "movie",
-      "name": "WWE Raw: John Cena Classic",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "History is made with the inaugural John Cena Classic on a special edition of Monday Night Raw.",
-      "background": "https://live.metahub.space/background/medium/tt52701409/img",
-      "logo": "https://live.metahub.space/logo/medium/tt52701409/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52701409.jpg?fallback=true",
+      "imdbRating": "7.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52701399.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -325,7 +317,7 @@
       "description": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
       "background": "https://images.metahub.space/background/medium/tt29719182/img",
       "logo": "https://images.metahub.space/logo/medium/tt29719182/img",
-      "imdbRating": "5.8",
+      "imdbRating": "4.1",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29719182.jpg?fallback=true",
       "posterShape": "poster"
@@ -1243,6 +1235,17 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt53564838",
+      "type": "movie",
+      "name": "KISS: End of the Road",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53564838.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32251643",
       "type": "movie",
       "name": "Above Ground",
@@ -1607,7 +1610,7 @@
       "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
       "background": "https://images.metahub.space/background/medium/tt34385689/img",
       "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
       "posterShape": "poster"
@@ -1626,22 +1629,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt38258118/img",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38258118.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37675123",
-      "type": "movie",
-      "name": "Allen",
-      "releaseInfo": "2026",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "Family"
-      ],
-      "background": "https://images.metahub.space/background/medium/tt37675123/img",
-      "logo": "https://images.metahub.space/logo/medium/tt37675123/img",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37675123.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
