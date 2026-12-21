@@ -32,6 +32,21 @@
       "runtime": "66 min"
     },
     {
+      "id": "tt30495117",
+      "type": "series",
+      "name": "The Twin",
+      "releaseInfo": "2027",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Suffocating in a loveless marriage to Adam, Nicola's life takes a dramatic turn when Adam's long-estranged identical twin brother Lee comes crashing back into her life, and their tangled romantic past threatens to destroy the present. Six-episode Netflix miniseries starring Jamie Dornan as both twins and Mackenzie Davis as Nicola.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30495117.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt30495117/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30495117/img"
+    },
+    {
       "id": "tt38556610",
       "type": "series",
       "name": "Poser",
