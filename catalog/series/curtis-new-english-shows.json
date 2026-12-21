@@ -708,8 +708,15 @@
       "id": "tt48356732",
       "type": "series",
       "name": "Swipe Right on the Devil",
-      "releaseInfo": "2026",
-      "description": "After 24-year-old Sydney Loofe vanishes following a Tinder date, a missing-person case unravels into a dark world of manipulation, witchcraft and mind control\u2014shocking even FBI agents and becoming an unforgettable cautionary tale.",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "Revisits the 2017 murder of 24-year-old Sydney Loofe, who disappeared and was later found dead after going on a Tinder date with Bailey Boswell.",
+      "background": "https://live.metahub.space/background/medium/tt48356732/img",
+      "logo": "https://live.metahub.space/logo/medium/tt48356732/img",
+      "imdbRating": "6.7",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48356732.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1509,7 +1516,7 @@
     {
       "id": "tt44870166",
       "type": "series",
-      "name": "How the Tudors Lost Their Heads",
+      "name": "Die Tudors: Wenn Macht den Kopf kostet",
       "releaseInfo": "2026\u2013",
       "genres": [
         "Documentary"
