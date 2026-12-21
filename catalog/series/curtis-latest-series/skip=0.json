@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Comedy"
+      ],
+      "description": "New Orleans gangster Russell Lee Washington Jr. lands in Frisco, Texas, where he transforms small hustles into big business, with the help of an ambitious prot\u00e9g\u00e9, a loyal driver, and a growing network of eccentric partners.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
+    },
+    {
       "id": "tt31614143",
       "type": "series",
       "name": "The Murder of JonBen\u00e9t Ramsey",
@@ -751,20 +766,6 @@
       "background": "https://image.tmdb.org/t/p/original/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg"
     },
     {
-      "id": "tt37788031",
-      "type": "series",
-      "name": "Ann Droid",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "It\u2019s Sue\u2019s worst nightmare - an overly attentive, socially inept, second-hand robot carer. But maybe this droid has its uses...",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37788031.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
-      "runtime": "29 min"
-    },
-    {
       "id": "tt27550719",
       "type": "series",
       "name": "The Hawk",
@@ -1213,6 +1214,21 @@
       "runtime": "43 min"
     },
     {
+      "id": "tt38504111",
+      "type": "series",
+      "name": "Small Prophets",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "The magical and mundane unfold in a suburban shed as a lonely man stumbles on the supernatural.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38504111.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/x5OnfR9mcpHvtsrXg1ZxB1Vk6lW.jpg"
+    },
+    {
       "id": "tt23734948",
       "type": "series",
       "name": "The Pendragon Cycle: Rise of the Merlin",
@@ -1269,20 +1285,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268630.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
-    },
-    {
-      "id": "tt35826715",
-      "type": "series",
-      "name": "Boston Blue",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35826715.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg"
     },
     {
       "id": "tt33550053",
