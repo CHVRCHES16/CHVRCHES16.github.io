@@ -32,6 +32,35 @@
       "runtime": "66 min"
     },
     {
+      "id": "tt38556610",
+      "type": "series",
+      "name": "Poser",
+      "releaseInfo": "2027",
+      "genres": [
+        "Thriller",
+        "Drama"
+      ],
+      "description": "Ex-best friends Emmy Hunter and Taylor Evans reunite during their senior year of high school, but their unresolved past sparks a psychological game of manipulation, obsession, betrayal and heartbreak. Eight-episode Netflix limited series.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38556610.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt38556610/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38556610/img"
+    },
+    {
+      "id": "tt37543857",
+      "type": "series",
+      "name": "Postcards from Italy",
+      "releaseInfo": "2027",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Mia Dellarosa, a spoiled New York heiress, has her credit cards frozen by her grandfather and is shipped off to Palermo, where she must work as a junior real estate agent selling villas and palazzi to keep her inheritance. Six-episode series premiering March 2027 on Prime Video (exact day TBA; 2027-03-01 is the window start used for sorting).",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37543857.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt37543857/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37543857/img"
+    },
+    {
       "id": "tt38362320",
       "type": "series",
       "name": "Rally",
