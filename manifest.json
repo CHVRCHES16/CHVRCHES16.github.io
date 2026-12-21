@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.6.13",
+  "version": "1.6.14",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
