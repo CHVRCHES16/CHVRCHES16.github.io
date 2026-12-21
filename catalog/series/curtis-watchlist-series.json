@@ -41,6 +41,22 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39789523.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt39789523/img",
       "logo": "https://live.metahub.space/logo/medium/tt39789523/img"
+    },
+    {
+      "id": "tt13918446",
+      "type": "series",
+      "name": "Harry Potter",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "Fantasy"
+      ],
+      "description": "On his 11th birthday, Harry Potter receives a letter of admission to Hogwarts School of Witchcraft and Wizardry, opening a hidden world of magic, friendship and adventure. Season 1 adapts Harry Potter and the Philosopher's Stone.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13918446.jpg?fallback=true",
+      "background": "https://images.metahub.space/background/medium/tt13918446/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13918446/img",
+      "runtime": "66 min"
     }
   ]
 }
