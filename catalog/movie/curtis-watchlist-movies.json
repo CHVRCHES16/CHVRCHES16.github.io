@@ -61,7 +61,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675558.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt35675558/img",
       "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "runtime": "91 min"
     },
     {
@@ -109,6 +109,19 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9077514.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt9077514/img",
       "logo": "https://live.metahub.space/logo/medium/tt9077514/img"
+    },
+    {
+      "id": "tt32492552",
+      "type": "movie",
+      "name": "The Exorcist: Martyrs",
+      "releaseInfo": "2027",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Thirteen years ago, NYC detective Julie Miller ended the terror reign of satanic serial killer Father Sunday. Now a new killer scrawls her name in an altar boy's blood on the walls of a church crypt, dragging her back into the darkness she believed she had buried with him.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32492552.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt32492552/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32492552/img"
     },
     {
       "id": "tt4540534",
