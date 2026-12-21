@@ -12,7 +12,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "runtime": "116 min"
     },
     {
@@ -79,22 +79,6 @@
       "runtime": "103 min"
     },
     {
-      "id": "tt17055444",
-      "type": "movie",
-      "name": "Hershey",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Drama",
-        "Family"
-      ],
-      "description": "The origin story of Milton and Kitty Hershey, who, when confronted by tragedy, determine to leave their chocolate fortune in the hands of children.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17055444.jpg?fallback=true",
-      "background": "https://images.metahub.space/background/medium/tt17055444/img",
-      "logo": "https://images.metahub.space/logo/medium/tt17055444/img",
-      "runtime": "110 min"
-    },
-    {
       "id": "tt40047746",
       "type": "movie",
       "name": "Namaslay",
@@ -122,7 +106,8 @@
       "description": "Naomi and Nick are about to get married except they have fallen completely out of love, so both secretly resolve to push the other into calling off the wedding through pranks, sabotage and all-out emotional warfare.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37498811.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt37498811/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37498811/img"
+      "logo": "https://live.metahub.space/logo/medium/tt37498811/img",
+      "runtime": "101 min"
     },
     {
       "id": "tt38353629",
