@@ -1,6 +1,53 @@
 {
   "metas": [
     {
+      "id": "tt36789137",
+      "type": "series",
+      "name": "The Kevin Langue Show",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
+      "background": "https://live.metahub.space/background/medium/tt36789137/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
+      "imdbRating": "8.7",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "background": "https://live.metahub.space/background/medium/tt44842745/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
+      "imdbRating": "7.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43723095",
+      "type": "series",
+      "name": "Meet the Owens",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Forget everything you think you know about Michael Owen. This is an action-packed and unexpectedly hilarious year in the life of the footballer-turned-Horse-Racing-Stable-owner & his famous family. Michael juggles a business on the edge with a chaotic home life, while daughter Gemma swaps social media for the saddle to become a jockey. Funny, warm\u2026 and far from boring.",
+      "background": "https://live.metahub.space/background/medium/tt43723095/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43723095/img",
+      "imdbRating": "7.2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43723095.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44113382",
       "type": "series",
       "name": "Death of the Pastor's Wife",
@@ -104,7 +151,7 @@
       "description": "The extraordinary true story of lion cub Kio, on his journey to become a king.",
       "background": "https://live.metahub.space/background/medium/tt43661815/img",
       "logo": "https://live.metahub.space/logo/medium/tt43661815/img",
-      "imdbRating": "8.1",
+      "imdbRating": "8.2",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43661815.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -178,7 +225,7 @@
       "description": "Like the plot of a Hollywood spy movie, the true story of a glamorous Russian spy who infiltrated UK society and America's corridors of power.",
       "background": "https://live.metahub.space/background/medium/tt44112696/img",
       "logo": "https://live.metahub.space/logo/medium/tt44112696/img",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44112696.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -576,7 +623,7 @@
       "description": "An oddball team of quirky security guards navigates the frenzied backlot of a big Hollywood studio, managing out-of-control actors, rebellious crew, and their own spectacularly messy personal lives.",
       "background": "https://live.metahub.space/background/medium/tt15321014/img",
       "logo": "https://live.metahub.space/logo/medium/tt15321014/img",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15321014.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -608,7 +655,7 @@
       "description": "From production setbacks to financial crises, the \"Baahubali\" cast and crew recount the demanding journey behind the beloved epic film series.",
       "background": "https://live.metahub.space/background/medium/tt43620256/img",
       "logo": "https://live.metahub.space/logo/medium/tt43620256/img",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43620256.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -690,7 +737,7 @@
         "Drama",
         "Mystery"
       ],
-      "description": "A cosmic mystery intertwines with horror as a gruesome massacre at a remote research station plunges a detective into an inexplicable, decades-long mystery.",
+      "description": "It\u2019s 1987, and Detective Georgia Cooke is called in to investigate the massacre of four scientists who have been brutally murdered in inexplicable ways, with a lone survivor the obvious suspect. But as Georgia digs deeper, unravelling a complex case entangled in mania, ritual, and the occult, her obsessive quest for the truth spirals into a nightmare that will put her family, career, and sanity on the line.  37 years later, a chilling new spree of murders will pull Georgia back into this nightmare as she confronts the terrifying possibility that the horrors at Parrish Station were never fully buried.",
       "background": "https://live.metahub.space/background/medium/tt38448408/img",
       "logo": "https://live.metahub.space/logo/medium/tt38448408/img",
       "imdbRating": "6.4",
@@ -741,6 +788,21 @@
       "logo": "https://live.metahub.space/logo/medium/tt43492459/img",
       "runtime": "25 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43492459.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36237567",
+      "type": "series",
+      "name": "The Season",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A group of friends in Hong Kong's elite boating scene find their summer getaway descending into betrayal and power plays as hidden agendas surface.",
+      "background": "https://live.metahub.space/background/medium/tt36237567/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36237567/img",
+      "imdbRating": "5.4",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36237567.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
