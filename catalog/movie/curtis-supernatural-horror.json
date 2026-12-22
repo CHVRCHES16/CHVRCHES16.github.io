@@ -75,6 +75,21 @@
       "runtime": "89 min"
     },
     {
+      "id": "tt39649289",
+      "type": "movie",
+      "name": "Vampire Carnival",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Romance"
+      ],
+      "description": "When a grief-stricken young woman visits a mysterious, traveling carnival in her small town, she becomes seduced into a dangerous world of pleasure and deception.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39649289.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ttko8eB0KwTTcfgIPmm8JqKH14Y.jpg",
+      "runtime": "106 min"
+    },
+    {
       "id": "tt36647890",
       "type": "movie",
       "name": "The Mortuary Assistant",
@@ -246,6 +261,20 @@
       "runtime": "55 min"
     },
     {
+      "id": "tt26349732",
+      "type": "movie",
+      "name": "Insidious Inferno",
+      "releaseInfo": "2024",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A secluded cottage is plagued by gruesome murders and unbeknownst to the inhabitants something other worldly lurks within the halls. Can the couple solve the mystery of the cursed grounds in time or will they open the door to the inferno?",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26349732.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/8HbNKB2pMiD3mfLgbxe7DgAKjdS.jpg",
+      "runtime": "97 min"
+    },
+    {
       "id": "tt7069210",
       "type": "movie",
       "name": "The Conjuring: The Devil Made Me Do It",
@@ -260,20 +289,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/p26c040MErns7DJYhisa1CpVB5i.jpg",
       "runtime": "111 min"
-    },
-    {
-      "id": "tt26349732",
-      "type": "movie",
-      "name": "Insidious Inferno",
-      "releaseInfo": "2024",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A secluded cottage is plagued by gruesome murders and unbeknownst to the inhabitants something other worldly lurks within the halls. Can the couple solve the mystery of the cursed grounds in time or will they open the door to the inferno?",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26349732.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/8HbNKB2pMiD3mfLgbxe7DgAKjdS.jpg",
-      "runtime": "97 min"
     },
     {
       "id": "tt7798604",
@@ -371,6 +386,21 @@
       "runtime": "89 min"
     },
     {
+      "id": "tt8508734",
+      "type": "movie",
+      "name": "His House",
+      "releaseInfo": "2020",
+      "genres": [
+        "Horror",
+        "Drama"
+      ],
+      "description": "After making a harrowing escape from war-torn South Sudan, a young refugee couple struggle to adjust to their new life in a small English town that has an unspeakable evil lurking beneath the surface.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8508734.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/bNZB25TQxt0jEVgJOJ09tD2es7k.jpg",
+      "runtime": "93 min"
+    },
+    {
       "id": "tt5918982",
       "type": "movie",
       "name": "Possessor",
@@ -399,21 +429,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/vl8c6eG2i61nqKnU1uXOlYvRalG.jpg",
       "runtime": "120 min"
-    },
-    {
-      "id": "tt8508734",
-      "type": "movie",
-      "name": "His House",
-      "releaseInfo": "2020",
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "description": "After making a harrowing escape from war-torn South Sudan, a young refugee couple struggle to adjust to their new life in a small English town that has an unspeakable evil lurking beneath the surface.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8508734.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/bNZB25TQxt0jEVgJOJ09tD2es7k.jpg",
-      "runtime": "93 min"
     },
     {
       "id": "tt12829958",
@@ -468,6 +483,20 @@
       "runtime": "80 min"
     },
     {
+      "id": "tt12137964",
+      "type": "movie",
+      "name": "Anything for Jackson",
+      "releaseInfo": "2020",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A bereaved Satanist couple kidnap a pregnant woman so they can use an ancient spellbook to put their dead grandson's spirit into her unborn child, but they end up summoning more than they bargained for.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12137964.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/xo0bsMDMKvwxHzI1HWMSW5wXAbP.jpg",
+      "runtime": "96 min"
+    },
+    {
       "id": "tt8976576",
       "type": "movie",
       "name": "Vampires vs. the Bronx",
@@ -483,20 +512,6 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt12137964",
-      "type": "movie",
-      "name": "Anything for Jackson",
-      "releaseInfo": "2020",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A bereaved Satanist couple kidnap a pregnant woman so they can use an ancient spellbook to put their dead grandson's spirit into her unborn child, but they end up summoning more than they bargained for.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12137964.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/xo0bsMDMKvwxHzI1HWMSW5wXAbP.jpg",
-      "runtime": "96 min"
-    },
-    {
       "id": "tt5294518",
       "type": "movie",
       "name": "Eli",
@@ -509,6 +524,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/m7y6CkuR26eVj3ULcDnwdbgTboJ.jpg",
       "runtime": "98 min"
+    },
+    {
+      "id": "tt7390588",
+      "type": "movie",
+      "name": "Little Monsters",
+      "releaseInfo": "2019",
+      "genres": [
+        "Horror",
+        "Comedy"
+      ],
+      "description": "A washed-up musician teams up with a teacher and a kids show personality to protect young children from a sudden outbreak of zombies.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7390588.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/q9sYdqlB7zkp2KUD4MvSJgoY7xl.jpg",
+      "runtime": "94 min"
     },
     {
       "id": "tt9177882",
@@ -544,20 +574,20 @@
       "runtime": "121 min"
     },
     {
-      "id": "tt7043012",
+      "id": "tt8328716",
       "type": "movie",
-      "name": "Velvet Buzzsaw",
+      "name": "Doom: Annihilation",
       "releaseInfo": "2019",
       "genres": [
-        "Thriller",
-        "Mystery",
+        "Action",
+        "Science Fiction",
         "Horror"
       ],
-      "description": "Big money artists and mega-collectors pay a high price when art collides with commerce.\u00a0After a series of paintings by an unknown artist are discovered, a supernatural force enacts revenge on those who have allowed their greed to get in the way of art.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7043012.jpg?fallback=true",
+      "description": "A group of UAC Marines responds to a distress call from a top-secret scientific base on Phobos, a Martian moon, only to discover it's been overrun by demons.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8328716.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/u0jOKULZyFhnN47jAhclmPw5MGl.jpg",
-      "runtime": "112 min"
+      "background": "https://image.tmdb.org/t/p/original/iODdFR98xOeOzj95ptMKnCkhniN.jpg",
+      "runtime": "97 min"
     },
     {
       "id": "tt6198946",
@@ -574,20 +604,20 @@
       "runtime": "90 min"
     },
     {
-      "id": "tt8328716",
+      "id": "tt7043012",
       "type": "movie",
-      "name": "Doom: Annihilation",
+      "name": "Velvet Buzzsaw",
       "releaseInfo": "2019",
       "genres": [
-        "Action",
-        "Science Fiction",
+        "Thriller",
+        "Mystery",
         "Horror"
       ],
-      "description": "A group of UAC Marines responds to a distress call from a top-secret scientific base on Phobos, a Martian moon, only to discover it's been overrun by demons.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8328716.jpg?fallback=true",
+      "description": "Big money artists and mega-collectors pay a high price when art collides with commerce.\u00a0After a series of paintings by an unknown artist are discovered, a supernatural force enacts revenge on those who have allowed their greed to get in the way of art.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7043012.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/iODdFR98xOeOzj95ptMKnCkhniN.jpg",
-      "runtime": "97 min"
+      "background": "https://image.tmdb.org/t/p/original/u0jOKULZyFhnN47jAhclmPw5MGl.jpg",
+      "runtime": "112 min"
     },
     {
       "id": "tt0187738",
@@ -605,6 +635,22 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/86b0NGY1i0bt3ckhkcHxiCSMxk1.jpg",
       "runtime": "117 min"
+    },
+    {
+      "id": "tt3850590",
+      "type": "movie",
+      "name": "Krampus",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3850590.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
+      "runtime": "98 min"
     },
     {
       "id": "tt0120804",
@@ -636,22 +682,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/i9oyhCYxIYH2082J0Rc3a3jQjRB.jpg",
       "runtime": "106 min"
-    },
-    {
-      "id": "tt3850590",
-      "type": "movie",
-      "name": "Krampus",
-      "releaseInfo": "2015",
-      "genres": [
-        "Horror",
-        "Comedy",
-        "Fantasy"
-      ],
-      "description": "When his dysfunctional family clashes over the holidays, young Max is disillusioned and turns his back on Christmas.  Little does he know, this lack of festive spirit has unleashed the wrath of Krampus: a demonic force of ancient evil intent on punishing non-believers.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3850590.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/h3X1YZXNeklLNKRVOS6DHGRosog.jpg",
-      "runtime": "98 min"
     },
     {
       "id": "tt2554274",
@@ -750,22 +780,6 @@
       "runtime": "122 min"
     },
     {
-      "id": "tt0829150",
-      "type": "movie",
-      "name": "Dracula Untold",
-      "releaseInfo": "2014",
-      "genres": [
-        "Horror",
-        "Action",
-        "Fantasy"
-      ],
-      "description": "Vlad Tepes is a great hero, but when he learns the Sultan is preparing for battle and needs to form an army of 1,000 boys, he vows to find a way to protect his family. Vlad turns to dark forces in order to get the power to destroy his enemies and agrees to go from hero to monster as he's turned into the mythological vampire, Dracula.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0829150.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/oa0bHsnrD96miW3Yx10HWb211Sj.jpg",
-      "runtime": "92 min"
-    },
-    {
       "id": "tt0389722",
       "type": "movie",
       "name": "30 Days of Night",
@@ -779,6 +793,20 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/w8VDpCcKezdBbXJEWMHwttI35mU.jpg",
       "runtime": "113 min"
+    },
+    {
+      "id": "tt0455760",
+      "type": "movie",
+      "name": "Dead Silence",
+      "releaseInfo": "2007",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Jamie returns to his hometown in search of answers to his wife's murder, which occurred after receiving a weird package containing a ventriloquist dummy named Billy, which may be linked to the legend of ventriloquist Mary Shaw. Destined to find out the truth, Jamie goes to the town of Raven's Fair, where Shaw used to perform and is buried. But Jamie is in for more than he expected.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0455760.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/xMjAkXpCb55FTAV7By31p3TQMxb.jpg",
+      "runtime": "89 min"
     },
     {
       "id": "tt1727776",
@@ -810,20 +838,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/3uwyXMZN93PRkShUxvLrufwVAc2.jpg",
       "runtime": "102 min"
-    },
-    {
-      "id": "tt0455760",
-      "type": "movie",
-      "name": "Dead Silence",
-      "releaseInfo": "2007",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Jamie returns to his hometown in search of answers to his wife's murder, which occurred after receiving a weird package containing a ventriloquist dummy named Billy, which may be linked to the legend of ventriloquist Mary Shaw. Destined to find out the truth, Jamie goes to the town of Raven's Fair, where Shaw used to perform and is buried. But Jamie is in for more than he expected.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0455760.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/xMjAkXpCb55FTAV7By31p3TQMxb.jpg",
-      "runtime": "89 min"
     },
     {
       "id": "tt1051904",
@@ -873,6 +887,22 @@
       "runtime": "113 min"
     },
     {
+      "id": "tt0829150",
+      "type": "movie",
+      "name": "Dracula Untold",
+      "releaseInfo": "2014",
+      "genres": [
+        "Horror",
+        "Action",
+        "Fantasy"
+      ],
+      "description": "Vlad Tepes is a great hero, but when he learns the Sultan is preparing for battle and needs to form an army of 1,000 boys, he vows to find a way to protect his family. Vlad turns to dark forces in order to get the power to destroy his enemies and agrees to go from hero to monster as he's turned into the mythological vampire, Dracula.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0829150.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/oa0bHsnrD96miW3Yx10HWb211Sj.jpg",
+      "runtime": "92 min"
+    },
+    {
       "id": "tt0318627",
       "type": "movie",
       "name": "Resident Evil: Apocalypse",
@@ -887,22 +917,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/9ISeQW8JpObgBJi9m9jdmgIJrY8.jpg",
       "runtime": "94 min"
-    },
-    {
-      "id": "tt0862856",
-      "type": "movie",
-      "name": "Trick 'r Treat",
-      "releaseInfo": "2007",
-      "genres": [
-        "Horror",
-        "Fantasy",
-        "Comedy"
-      ],
-      "description": "Four interwoven stories that occur on Halloween: an everyday high school principal has a secret life as a serial killer; a college virgin might have just met the one guy for her; a group of teenagers pull a mean prank, and a bitter old recluse receives an uninvited guest.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0862856.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/7rPwe5T63MT9GfOct0be50pYdAL.jpg",
-      "runtime": "82 min"
     },
     {
       "id": "tt0161081",
@@ -936,20 +950,20 @@
       "runtime": "99 min"
     },
     {
-      "id": "tt1496025",
+      "id": "tt0862856",
       "type": "movie",
-      "name": "Underworld: Awakening",
-      "releaseInfo": "2012",
+      "name": "Trick 'r Treat",
+      "releaseInfo": "2007",
       "genres": [
+        "Horror",
         "Fantasy",
-        "Action",
-        "Horror"
+        "Comedy"
       ],
-      "description": "Having escaped years of imprisonment, vampire warrioress Selene finds herself in a changed world where humans have discovered the existence of both Vampire and Lycan clans and are conducting an all-out war to eradicate both immortal species. Now Selene must battle the humans and a frightening new breed of super Lycans to ensure the death dealers' survival.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1496025.jpg?fallback=true",
+      "description": "Four interwoven stories that occur on Halloween: an everyday high school principal has a secret life as a serial killer; a college virgin might have just met the one guy for her; a group of teenagers pull a mean prank, and a bitter old recluse receives an uninvited guest.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0862856.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/wJJJS5ey53DqJ3cTuu7GFJsRsWu.jpg",
-      "runtime": "88 min"
+      "background": "https://image.tmdb.org/t/p/original/7rPwe5T63MT9GfOct0be50pYdAL.jpg",
+      "runtime": "82 min"
     },
     {
       "id": "tt0397101",
@@ -967,6 +981,22 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/uzHTp5aFmnSBJVkupHlHe2m70gj.jpg",
       "runtime": "104 min"
+    },
+    {
+      "id": "tt1496025",
+      "type": "movie",
+      "name": "Underworld: Awakening",
+      "releaseInfo": "2012",
+      "genres": [
+        "Fantasy",
+        "Action",
+        "Horror"
+      ],
+      "description": "Having escaped years of imprisonment, vampire warrioress Selene finds herself in a changed world where humans have discovered the existence of both Vampire and Lycan clans and are conducting an all-out war to eradicate both immortal species. Now Selene must battle the humans and a frightening new breed of super Lycans to ensure the death dealers' survival.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1496025.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/wJJJS5ey53DqJ3cTuu7GFJsRsWu.jpg",
+      "runtime": "88 min"
     },
     {
       "id": "tt2069797",
@@ -998,18 +1028,20 @@
       "runtime": "104 min"
     },
     {
-      "id": "tt7349910",
+      "id": "tt0439815",
       "type": "movie",
-      "name": "Nightmare Cinema",
-      "releaseInfo": "2018",
+      "name": "Slither",
+      "releaseInfo": "2006",
       "genres": [
-        "Horror"
+        "Horror",
+        "Science Fiction",
+        "Comedy"
       ],
-      "description": "A series of down-on-their-luck individuals enter the decrepit and spine-chilling Rialto theater, only to have their deepest and darkest fears brought to life on the silver screen by The Projectionist \u2013 a mysterious, ghostly figure who holds the nightmarish futures of all who attend his screenings.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7349910.jpg?fallback=true",
+      "description": "A small town is taken over by an alien plague, turning residents into zombies and all forms of mutant monsters.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0439815.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ow1CdUbmZPMKqDj2bow98A2cwCT.jpg",
-      "runtime": "119 min"
+      "background": "https://image.tmdb.org/t/p/original/wd0bjZUmaa4doKwDnKn3ldXDha9.jpg",
+      "runtime": "96 min"
     },
     {
       "id": "tt1374989",
@@ -1029,20 +1061,19 @@
       "runtime": "108 min"
     },
     {
-      "id": "tt1596365",
+      "id": "tt2828996",
       "type": "movie",
-      "name": "The Woman in Black",
-      "releaseInfo": "2012",
+      "name": "A Haunted House 2",
+      "releaseInfo": "2014",
       "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
+        "Comedy",
+        "Horror"
       ],
-      "description": "The story follows a young lawyer, Arthur Kipps, who is ordered to travel to a remote village and sort out a recently deceased client\u2019s papers. As he works alone in the client\u2019s isolated house, Kipps begins to uncover tragic secrets, his unease growing when he glimpses a mysterious woman dressed only in black. Receiving only silence from the locals, Kipps is forced to uncover the true identity of the Woman in Black on his own, leading to a desperate race against time when he discovers her true identity.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1596365.jpg?fallback=true",
+      "description": "After exorcising the demons of his ex, Malcolm starts afresh with his new girlfriend and her two children. After moving into their dream home, Malcolm is once again plagued by bizarre paranormal events.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2828996.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/jJ3yFKs6xeVGxtmm7GXZYQ3XAvz.jpg",
-      "runtime": "95 min"
+      "background": "https://image.tmdb.org/t/p/original/6gycezbvc8iHSune1Evq79dcYIY.jpg",
+      "runtime": "87 min"
     },
     {
       "id": "tt1486185",
@@ -1062,35 +1093,20 @@
       "runtime": "100 min"
     },
     {
-      "id": "tt2828996",
+      "id": "tt1596365",
       "type": "movie",
-      "name": "A Haunted House 2",
-      "releaseInfo": "2014",
+      "name": "The Woman in Black",
+      "releaseInfo": "2012",
       "genres": [
-        "Comedy",
-        "Horror"
-      ],
-      "description": "After exorcising the demons of his ex, Malcolm starts afresh with his new girlfriend and her two children. After moving into their dream home, Malcolm is once again plagued by bizarre paranormal events.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2828996.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/6gycezbvc8iHSune1Evq79dcYIY.jpg",
-      "runtime": "87 min"
-    },
-    {
-      "id": "tt0439815",
-      "type": "movie",
-      "name": "Slither",
-      "releaseInfo": "2006",
-      "genres": [
+        "Drama",
         "Horror",
-        "Science Fiction",
-        "Comedy"
+        "Thriller"
       ],
-      "description": "A small town is taken over by an alien plague, turning residents into zombies and all forms of mutant monsters.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0439815.jpg?fallback=true",
+      "description": "The story follows a young lawyer, Arthur Kipps, who is ordered to travel to a remote village and sort out a recently deceased client\u2019s papers. As he works alone in the client\u2019s isolated house, Kipps begins to uncover tragic secrets, his unease growing when he glimpses a mysterious woman dressed only in black. Receiving only silence from the locals, Kipps is forced to uncover the true identity of the Woman in Black on his own, leading to a desperate race against time when he discovers her true identity.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1596365.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/wd0bjZUmaa4doKwDnKn3ldXDha9.jpg",
-      "runtime": "96 min"
+      "background": "https://image.tmdb.org/t/p/original/jJ3yFKs6xeVGxtmm7GXZYQ3XAvz.jpg",
+      "runtime": "95 min"
     },
     {
       "id": "tt0245674",
@@ -1106,38 +1122,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/x30bpi16AFWrfGVhYMqujbcCAWS.jpg",
       "runtime": "91 min"
-    },
-    {
-      "id": "tt1314655",
-      "type": "movie",
-      "name": "Devil",
-      "releaseInfo": "2010",
-      "genres": [
-        "Horror",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "A group of people are trapped in an elevator high above Philadelphia, and one of them is the Devil.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1314655.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ixdki635IBcNserCl7GHbqiQOJf.jpg",
-      "runtime": "80 min"
-    },
-    {
-      "id": "tt1611224",
-      "type": "movie",
-      "name": "Abraham Lincoln: Vampire Hunter",
-      "releaseInfo": "2012",
-      "genres": [
-        "Action",
-        "Fantasy",
-        "Horror"
-      ],
-      "description": "President Lincoln's mother is killed by a supernatural creature, which fuels his passion to crush vampires and their slave-owning helpers.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1611224.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ei4bXNp4hBrfUEvWkp7usnQeGQP.jpg",
-      "runtime": "105 min"
     },
     {
       "id": "tt0418819",
@@ -1156,6 +1140,20 @@
       "runtime": "93 min"
     },
     {
+      "id": "tt4361050",
+      "type": "movie",
+      "name": "Ouija: Origin of Evil",
+      "releaseInfo": "2016",
+      "genres": [
+        "Horror"
+      ],
+      "description": "In 1967 Los Angeles, a widowed mother and her two daughters add a new stunt to bolster their s\u00e9ance scam business and unwittingly invite authentic evil into their home. When the youngest daughter is overtaken by the merciless spirit, this small family confronts unthinkable fears to save her and send her possessor back to the other side.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4361050.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/gcwRlIbVurhcqbpYeCJU9HJgYmQ.jpg",
+      "runtime": "99 min"
+    },
+    {
       "id": "tt3387648",
       "type": "movie",
       "name": "The Taking of Deborah Logan",
@@ -1172,20 +1170,20 @@
       "runtime": "90 min"
     },
     {
-      "id": "tt0822847",
+      "id": "tt1611224",
       "type": "movie",
-      "name": "Priest",
-      "releaseInfo": "2011",
+      "name": "Abraham Lincoln: Vampire Hunter",
+      "releaseInfo": "2012",
       "genres": [
         "Action",
         "Fantasy",
         "Horror"
       ],
-      "description": "In an alternate world, humanity and vampires have warred for centuries. After the last Vampire War, the veteran Warrior Priest lives in obscurity with other humans inside one of the Church's walled cities. When the Priest's niece is kidnapped by vampires, the Priest breaks his vows to hunt them down. He is accompanied by the niece's boyfriend, who is a wasteland sheriff, and a former Warrior Priestess.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0822847.jpg?fallback=true",
+      "description": "President Lincoln's mother is killed by a supernatural creature, which fuels his passion to crush vampires and their slave-owning helpers.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1611224.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/fqoNZ3X6AW8UoF6ACrBnm8l5Ii9.jpg",
-      "runtime": "87 min"
+      "background": "https://image.tmdb.org/t/p/original/ei4bXNp4hBrfUEvWkp7usnQeGQP.jpg",
+      "runtime": "105 min"
     },
     {
       "id": "tt0795351",
@@ -1204,18 +1202,50 @@
       "runtime": "109 min"
     },
     {
-      "id": "tt4361050",
+      "id": "tt0822847",
       "type": "movie",
-      "name": "Ouija: Origin of Evil",
-      "releaseInfo": "2016",
+      "name": "Priest",
+      "releaseInfo": "2011",
+      "genres": [
+        "Action",
+        "Fantasy",
+        "Horror"
+      ],
+      "description": "In an alternate world, humanity and vampires have warred for centuries. After the last Vampire War, the veteran Warrior Priest lives in obscurity with other humans inside one of the Church's walled cities. When the Priest's niece is kidnapped by vampires, the Priest breaks his vows to hunt them down. He is accompanied by the niece's boyfriend, who is a wasteland sheriff, and a former Warrior Priestess.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0822847.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/fqoNZ3X6AW8UoF6ACrBnm8l5Ii9.jpg",
+      "runtime": "87 min"
+    },
+    {
+      "id": "tt1314655",
+      "type": "movie",
+      "name": "Devil",
+      "releaseInfo": "2010",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A group of people are trapped in an elevator high above Philadelphia, and one of them is the Devil.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1314655.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ixdki635IBcNserCl7GHbqiQOJf.jpg",
+      "runtime": "80 min"
+    },
+    {
+      "id": "tt0384806",
+      "type": "movie",
+      "name": "The Amityville Horror",
+      "releaseInfo": "2005",
       "genres": [
         "Horror"
       ],
-      "description": "In 1967 Los Angeles, a widowed mother and her two daughters add a new stunt to bolster their s\u00e9ance scam business and unwittingly invite authentic evil into their home. When the youngest daughter is overtaken by the merciless spirit, this small family confronts unthinkable fears to save her and send her possessor back to the other side.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt4361050.jpg?fallback=true",
+      "description": "George Lutz, his wife Kathy, and their three children have just moved into a beautiful, and improbably cheap, Dutch colonial mansion nestled in the sleepy coastal town of Amityville, Long Island. However, their dream home is concealing a horrific past and soon each member of the Lutz family is plagued with increasingly strange and violent visions and impulses.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0384806.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/gcwRlIbVurhcqbpYeCJU9HJgYmQ.jpg",
-      "runtime": "99 min"
+      "background": "https://image.tmdb.org/t/p/original/fxgZg5oV3PKzk1xQPF673KzzLFh.jpg",
+      "runtime": "90 min"
     },
     {
       "id": "tt2377322",
@@ -1234,34 +1264,6 @@
       "runtime": "118 min"
     },
     {
-      "id": "tt0780653",
-      "type": "movie",
-      "name": "The Wolfman",
-      "releaseInfo": "2010",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Lawrence Talbot, an American man on a visit to Victorian London to make amends with his estranged father, gets bitten by a werewolf and, after a moonlight transformation, leaves him with a savage hunger for flesh.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0780653.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/kTDunJrHYsH6o1wmD6iT4wXkuHo.jpg",
-      "runtime": "103 min"
-    },
-    {
-      "id": "tt0384806",
-      "type": "movie",
-      "name": "The Amityville Horror",
-      "releaseInfo": "2005",
-      "genres": [
-        "Horror"
-      ],
-      "description": "George Lutz, his wife Kathy, and their three children have just moved into a beautiful, and improbably cheap, Dutch colonial mansion nestled in the sleepy coastal town of Amityville, Long Island. However, their dream home is concealing a horrific past and soon each member of the Lutz family is plagued with increasingly strange and violent visions and impulses.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0384806.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/fxgZg5oV3PKzk1xQPF673KzzLFh.jpg",
-      "runtime": "90 min"
-    },
-    {
       "id": "tt0210070",
       "type": "movie",
       "name": "Ginger Snaps",
@@ -1275,6 +1277,20 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/7GAgYVK29A4NADWhPbqC9c44X7P.jpg",
       "runtime": "108 min"
+    },
+    {
+      "id": "tt0780653",
+      "type": "movie",
+      "name": "The Wolfman",
+      "releaseInfo": "2010",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Lawrence Talbot, an American man on a visit to Victorian London to make amends with his estranged father, gets bitten by a werewolf and, after a moonlight transformation, leaves him with a savage hunger for flesh.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0780653.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/kTDunJrHYsH6o1wmD6iT4wXkuHo.jpg",
+      "runtime": "103 min"
     },
     {
       "id": "tt0790686",
@@ -1309,36 +1325,19 @@
       "runtime": "101 min"
     },
     {
-      "id": "tt1179056",
+      "id": "tt2326554",
       "type": "movie",
-      "name": "A Nightmare on Elm Street",
-      "releaseInfo": "2010",
+      "name": "A Girl Walks Home Alone at Night",
+      "releaseInfo": "2014",
       "genres": [
         "Horror",
-        "Mystery",
-        "Thriller"
+        "Romance"
       ],
-      "description": "Teenagers Nancy, Quentin, Kris, Jesse and Dean are all neighbourhood friends who begin having the same dream of a horribly disfigured man who wears a tattered sweater and a glove made of knives. The man terrorises them in their dreams, and the only escape is to wake up. But when, one by one, they start dying violently, the friends realise that what happens in the dream world is real, and the only way to stay alive is to stay awake.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1179056.jpg?fallback=true",
+      "description": "In the Iranian ghost-town Bad City, a place that reeks of death and loneliness, the townspeople are unaware they are being stalked by a lonesome vampire.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2326554.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/Aur8dDhjDDJBuSDa9Y9GNrvlPI5.jpg",
-      "runtime": "95 min"
-    },
-    {
-      "id": "tt0280609",
-      "type": "movie",
-      "name": "Dog Soldiers",
-      "releaseInfo": "2002",
-      "genres": [
-        "Horror",
-        "Action",
-        "Thriller"
-      ],
-      "description": "A band of soldiers is dispatched to war games deep in the woods. When they stumble across a rival team slaughtered in camp, they realize they're not alone.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0280609.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/bZVVaZK4ig2CMwbMcBfkqwK5mQU.jpg",
-      "runtime": "105 min"
+      "background": "https://image.tmdb.org/t/p/original/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
+      "runtime": "101 min"
     },
     {
       "id": "tt3713166",
@@ -1356,35 +1355,35 @@
       "runtime": "83 min"
     },
     {
-      "id": "tt2326554",
+      "id": "tt2243537",
       "type": "movie",
-      "name": "A Girl Walks Home Alone at Night",
-      "releaseInfo": "2014",
+      "name": "A Haunted House",
+      "releaseInfo": "2013",
       "genres": [
-        "Horror",
-        "Romance"
+        "Comedy",
+        "Horror"
       ],
-      "description": "In the Iranian ghost-town Bad City, a place that reeks of death and loneliness, the townspeople are unaware they are being stalked by a lonesome vampire.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2326554.jpg?fallback=true",
+      "description": "Malcolm and Kisha move into their dream home, but soon learn a demon also resides there. When Kisha becomes possessed, Malcolm - determined to keep his sex life on track - turns to a priest, a psychic, and a team of ghost-busters for help in this spoof of all the \"found-footage/documentary style\" films released in recent years.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2243537.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/5mUTmmBFbsXlJE66XOumJSzYK7M.jpg",
-      "runtime": "101 min"
+      "background": "https://image.tmdb.org/t/p/original/mgnMFeLCEaNTOiD7w2DOaqzddyJ.jpg",
+      "runtime": "86 min"
     },
     {
-      "id": "tt0238546",
+      "id": "tt1179056",
       "type": "movie",
-      "name": "Queen of the Damned",
-      "releaseInfo": "2002",
+      "name": "A Nightmare on Elm Street",
+      "releaseInfo": "2010",
       "genres": [
-        "Fantasy",
         "Horror",
-        "Romance"
+        "Mystery",
+        "Thriller"
       ],
-      "description": "Vampire Lestat awakens from his slumber and becomes a rock star. But chaos strikes when his music awakens Akasha, the vampire queen, who may not rest until she makes Lestat her new king.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0238546.jpg?fallback=true",
+      "description": "Teenagers Nancy, Quentin, Kris, Jesse and Dean are all neighbourhood friends who begin having the same dream of a horribly disfigured man who wears a tattered sweater and a glove made of knives. The man terrorises them in their dreams, and the only escape is to wake up. But when, one by one, they start dying violently, the friends realise that what happens in the dream world is real, and the only way to stay alive is to stay awake.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1179056.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/dHkKPuiPSw9BbfAt1zdEZCuAzTX.jpg",
-      "runtime": "101 min"
+      "background": "https://image.tmdb.org/t/p/original/Aur8dDhjDDJBuSDa9Y9GNrvlPI5.jpg",
+      "runtime": "95 min"
     },
     {
       "id": "tt1687901",
@@ -1403,65 +1402,36 @@
       "runtime": "107 min"
     },
     {
-      "id": "tt2243537",
+      "id": "tt0238546",
       "type": "movie",
-      "name": "A Haunted House",
-      "releaseInfo": "2013",
+      "name": "Queen of the Damned",
+      "releaseInfo": "2002",
       "genres": [
-        "Comedy",
-        "Horror"
+        "Fantasy",
+        "Horror",
+        "Romance"
       ],
-      "description": "Malcolm and Kisha move into their dream home, but soon learn a demon also resides there. When Kisha becomes possessed, Malcolm - determined to keep his sex life on track - turns to a priest, a psychic, and a team of ghost-busters for help in this spoof of all the \"found-footage/documentary style\" films released in recent years.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2243537.jpg?fallback=true",
+      "description": "Vampire Lestat awakens from his slumber and becomes a rock star. But chaos strikes when his music awakens Akasha, the vampire queen, who may not rest until she makes Lestat her new king.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0238546.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/mgnMFeLCEaNTOiD7w2DOaqzddyJ.jpg",
-      "runtime": "86 min"
+      "background": "https://image.tmdb.org/t/p/original/dHkKPuiPSw9BbfAt1zdEZCuAzTX.jpg",
+      "runtime": "101 min"
     },
     {
-      "id": "tt3467412",
+      "id": "tt0280609",
       "type": "movie",
-      "name": "Extinction",
-      "releaseInfo": "2015",
+      "name": "Dog Soldiers",
+      "releaseInfo": "2002",
       "genres": [
         "Horror",
-        "Science Fiction",
+        "Action",
         "Thriller"
       ],
-      "description": "And suddenly, overnight, the world came to a halt. Two men, two survivors, one kid, and hatred that separates them. A place forgotten by everyone, including the creatures that inhabit the Earth... until now.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3467412.jpg?fallback=true",
+      "description": "A band of soldiers is dispatched to war games deep in the woods. When they stumble across a rival team slaughtered in camp, they realize they're not alone.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0280609.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/bXtkVDYcwyg9II0cHk6zhtzZGc3.jpg",
-      "runtime": "110 min"
-    },
-    {
-      "id": "tt1082868",
-      "type": "movie",
-      "name": "Quarantine",
-      "releaseInfo": "2008",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "A television reporter and her cameraman are trapped inside a building quarantined by the CDC after the outbreak of a mysterious virus which turns humans into bloodthirsty killers.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1082868.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/v3yQYRScLl8WIqS1DnPub3hPuiE.jpg",
-      "runtime": "89 min"
-    },
-    {
-      "id": "tt2752772",
-      "type": "movie",
-      "name": "Sinister 2",
-      "releaseInfo": "2015",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A young mother and her twin sons move into a rural house that's marked for death.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2752772.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/dc45jIouR7um2qdGH9AxNMhrVcT.jpg",
-      "runtime": "97 min"
+      "background": "https://image.tmdb.org/t/p/original/bZVVaZK4ig2CMwbMcBfkqwK5mQU.jpg",
+      "runtime": "105 min"
     },
     {
       "id": "tt1778304",
@@ -1494,48 +1464,65 @@
       "runtime": "86 min"
     },
     {
-      "id": "tt2450186",
+      "id": "tt2752772",
       "type": "movie",
-      "name": "V/H/S/2",
-      "releaseInfo": "2013",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Inside a darkened house looms a column of TVs littered with VHS tapes, a pagan shrine to forgotten analog gods. The screens crackle and pop endlessly with monochrome vistas of static white noise permeating the brain and fogging concentration. But you must fight the urge to relax: this is no mere movie night. Those obsolete spools contain more than just magnetic tape. They are imprinted with the very soul of evil.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2450186.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/aELgHEHFGDCcGslMoyg9KGiDV4v.jpg",
-      "runtime": "96 min"
-    },
-    {
-      "id": "tt1204977",
-      "type": "movie",
-      "name": "Ouija",
-      "releaseInfo": "2014",
+      "name": "Sinister 2",
+      "releaseInfo": "2015",
       "genres": [
         "Horror"
       ],
-      "description": "A group of friends must confront their most terrifying fears when they awaken the dark powers of an ancient spirit board.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1204977.jpg?fallback=true",
+      "description": "A young mother and her twin sons move into a rural house that's marked for death.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2752772.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/fsuA3wUYixjLeE97CyyPGdPoQF3.jpg",
+      "background": "https://image.tmdb.org/t/p/original/dc45jIouR7um2qdGH9AxNMhrVcT.jpg",
+      "runtime": "97 min"
+    },
+    {
+      "id": "tt1082868",
+      "type": "movie",
+      "name": "Quarantine",
+      "releaseInfo": "2008",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "A television reporter and her cameraman are trapped inside a building quarantined by the CDC after the outbreak of a mysterious virus which turns humans into bloodthirsty killers.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1082868.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/v3yQYRScLl8WIqS1DnPub3hPuiE.jpg",
       "runtime": "89 min"
     },
     {
-      "id": "tt0189998",
+      "id": "tt1536044",
       "type": "movie",
-      "name": "Shadow of the Vampire",
-      "releaseInfo": "2000",
+      "name": "Paranormal Activity 2",
+      "releaseInfo": "2010",
       "genres": [
-        "Drama",
-        "Horror"
+        "Horror",
+        "Mystery"
       ],
-      "description": "Director F.W. Murnau makes a Faustian pact with a vampire to get him to star in his 1922 film \"Nosferatu.\"",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0189998.jpg?fallback=true",
+      "description": "Just as Daniel and Kristi welcome a newborn baby into their home, a demonic presence begins terrorizing them, tearing apart their perfect world and turning it into an inescapable nightmare.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1536044.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/cKKhk85c1TZSYy6ZF94QpUH8bRw.jpg",
-      "runtime": "95 min"
+      "background": "https://image.tmdb.org/t/p/original/lcw9r76AzazaUxRWVgC7YSPA4ua.jpg",
+      "runtime": "91 min"
+    },
+    {
+      "id": "tt3467412",
+      "type": "movie",
+      "name": "Extinction",
+      "releaseInfo": "2015",
+      "genres": [
+        "Horror",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "And suddenly, overnight, the world came to a halt. Two men, two survivors, one kid, and hatred that separates them. A place forgotten by everyone, including the creatures that inhabit the Earth... until now.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3467412.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/bXtkVDYcwyg9II0cHk6zhtzZGc3.jpg",
+      "runtime": "110 min"
     },
     {
       "id": "tt4267026",
@@ -1551,6 +1538,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/yIxnn3tcSwHe0DXvvQ3dfFVEPSR.jpg",
       "runtime": "91 min"
+    },
+    {
+      "id": "tt0189998",
+      "type": "movie",
+      "name": "Shadow of the Vampire",
+      "releaseInfo": "2000",
+      "genres": [
+        "Drama",
+        "Horror"
+      ],
+      "description": "Director F.W. Murnau makes a Faustian pact with a vampire to get him to star in his 1922 film \"Nosferatu.\"",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0189998.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/cKKhk85c1TZSYy6ZF94QpUH8bRw.jpg",
+      "runtime": "95 min"
     }
   ]
 }
