@@ -28,6 +28,7 @@
       "description": "A year after her wedding, Mary is determined to excel in her new role as Mrs Hayward and throws herself into the preparations for an important dinner. But when an old rival arrives at her door in trouble, the evening descends into crisis, and Mary is forced to enlist the help of an unlikely ally.",
       "background": "https://live.metahub.space/background/medium/tt43616890/img",
       "logo": "https://live.metahub.space/logo/medium/tt43616890/img",
+      "imdbRating": "7.6",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43616890.jpg?fallback=true",
       "posterShape": "poster"
@@ -48,6 +49,20 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt46076921",
+      "type": "movie",
+      "name": "Barking All the Way",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ],
+      "description": "Billie (Anderson) is a workaholic realtor who heads home for Christmas but her journey is derailed after a loveable but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious yet ...",
+      "background": "https://images.metahub.space/background/medium/tt46076921/img",
+      "logo": "https://images.metahub.space/logo/medium/tt46076921/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076921.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43674919",
       "type": "movie",
       "name": "Christmas Wrapped in Love",
@@ -62,6 +77,41 @@
       "logo": "https://live.metahub.space/logo/medium/tt43674919/img",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43674919.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39480279",
+      "type": "movie",
+      "name": "Rain Catcher",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Thriller",
+        "Mystery"
+      ],
+      "description": "In rainy, nocturnal London, photographer Miles obsessively captures unforgiving, morbid portraits of oblivious strangers. When not selling them, he shares them online as 'Rain Catcher'. But soon he notices something unsettling: a mysterious woman watching him and photographing him\u2014turning the lens back on Miles. As her gaze closes in, his world fractures\u2014his work is sabotaged, his name defamed, his loved ones endangered. Consumed by paranoia, he spirals into a dark, delirious obsession to uncover the truth behind her motives. Based on the 2018 short film of the same name.",
+      "background": "https://live.metahub.space/background/medium/tt39480279/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39480279/img",
+      "imdbRating": "5.1",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39480279.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9149942",
+      "type": "movie",
+      "name": "Magic Hour",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Harriet, a once-promising filmmaker, is stuck in the suburbs of New Jersey. Alienated from her cheating husband and spurned by her teenage daughter, she secretly enrolls in film school to revive her long-lost dream.",
+      "background": "https://live.metahub.space/background/medium/tt9149942/img",
+      "logo": "https://live.metahub.space/logo/medium/tt9149942/img",
+      "imdbRating": "8.1",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9149942.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -115,15 +165,7 @@
       "type": "movie",
       "name": "Santa Claus Conquers the Martians",
       "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
-        "Science Fiction"
-      ],
-      "description": "On Mars, children learn everything from machines. Then Bomar and Girmar catch a broadcast from the North Pole and discover what they\u2019ve been missing. Their father, Kimar, sets out to bring Christmas to Mars by kidnapping Santa Claus. Earth kids Billy and Betty Foster get swept up in the mission, too. With a Martian toy factory to run, a saboteur to outwit and a sleigh waiting back home, Santa has to find someone who can keep Christmas going on Mars before time runs out on Earth.",
-      "background": "https://live.metahub.space/background/medium/tt53579359/img",
-      "logo": "https://live.metahub.space/logo/medium/tt53579359/img",
+      "description": "When Martian children discover Christmas through an Earth broadcast, their father kidnaps Santa Claus. Two Earth children join the adventure as Santa works to bring Christmas to Mars and return home in time.",
       "runtime": "77 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53579359.jpg?fallback=true",
       "posterShape": "poster"
@@ -182,7 +224,7 @@
     {
       "id": "tt52701399",
       "type": "movie",
-      "imdbRating": "7.2",
+      "imdbRating": "7.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52701399.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -281,6 +323,8 @@
       "description": "In Ariana Grande's long-awaited return to the stage, she journeys through the collapse of her reality, a cosmic rebirth, a reconnection with her inner child, and the memories that shaped her. She transforms the Eternal Sunshine Tour into a cinematic celebration of healing, connection, and the music that has defined her life.",
       "background": "https://live.metahub.space/background/medium/tt42694116/img",
       "logo": "https://live.metahub.space/logo/medium/tt42694116/img",
+      "imdbRating": "8.1",
+      "runtime": "102 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42694116.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -616,7 +660,7 @@
       "description": "Jake, a by the numbers single dad, sets off on a cruise with his quirky family and his childhood friend Reuben. Onboard, he unexpectedly crosses paths with Meg, a woman he once had an awkward date with on the mainland. As they get a second chance to connect, Jake and Meg discover that while neither of them is perfect, they might actually be perfectly imperfect for each other.",
       "background": "https://live.metahub.space/background/medium/tt33035778/img",
       "logo": "https://live.metahub.space/logo/medium/tt33035778/img",
-      "imdbRating": "5.5",
+      "imdbRating": "5.4",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33035778.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -846,7 +890,7 @@
       "description": "An epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football.",
       "background": "https://live.metahub.space/background/medium/tt52718300/img",
       "logo": "https://live.metahub.space/logo/medium/tt52718300/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.3",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52718300.jpg?fallback=true",
       "posterShape": "poster"
@@ -1018,7 +1062,7 @@
       "description": "When Christmas-averse business executive Jen is reluctantly tasked with looking after her sister\u2019s two kids, handsome neighbor Adam helps her navigate holiday disasters, rediscover family, and open her heart to an unexpected romance this holiday season.",
       "background": "https://live.metahub.space/background/medium/tt42669145/img",
       "logo": "https://live.metahub.space/logo/medium/tt42669145/img",
-      "imdbRating": "5.8",
+      "imdbRating": "5.7",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669145.jpg?fallback=true",
       "posterShape": "poster"
@@ -1417,7 +1461,7 @@
       "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
       "background": "https://live.metahub.space/background/medium/tt36303063/img",
       "logo": "https://live.metahub.space/logo/medium/tt36303063/img",
-      "imdbRating": "4.7",
+      "imdbRating": "4.6",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36303063.jpg?fallback=true",
       "posterShape": "poster"
@@ -1589,56 +1633,6 @@
       "imdbRating": "7.1",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33056326.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt50969289",
-      "type": "movie",
-      "name": "Russell Brand: Open Secret",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography",
-        "Crime"
-      ],
-      "description": "Charts Russell Brand's rise to stardom and subsequent fall after allegations of sexual misconduct.",
-      "background": "https://images.metahub.space/background/medium/tt50969289/img",
-      "logo": "https://images.metahub.space/logo/medium/tt50969289/img",
-      "imdbRating": "6.3",
-      "runtime": "83 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50969289.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43699691",
-      "type": "movie",
-      "name": "The Other Mother's Child",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "Andy's son is kidnapped by mistake. The target was her friend Katrina's child. The kidnappers give her one way to get him back: kill Katrina.",
-      "background": "https://live.metahub.space/background/medium/tt43699691/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43699691/img",
-      "imdbRating": "7.2",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43699691.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10643344",
-      "type": "movie",
-      "name": "Deadbolt",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Anne Harrington is weighing a run for Congress when she comes home to find a door cracked open, one she is certain she locked. Within minutes, silence turns to dread, and dread turns to terror, as she realizes she is not alone in her own house. Trapped and hunted through the dark, she must outwit two violent predators who will stop at nothing.",
-      "background": "https://live.metahub.space/background/medium/tt10643344/img",
-      "logo": "https://live.metahub.space/logo/medium/tt10643344/img",
-      "runtime": "75 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10643344.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
