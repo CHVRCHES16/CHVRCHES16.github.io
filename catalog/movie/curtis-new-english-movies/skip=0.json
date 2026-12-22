@@ -1,6 +1,53 @@
 {
   "metas": [
     {
+      "id": "tt51227859",
+      "type": "movie",
+      "name": "Untold: One Giant Upset",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "The story of the greatest upset in Super Bowl history as the New York Giants defeated the undefeated New England Patriots in Super Bowl XLII.",
+      "background": "https://live.metahub.space/background/medium/tt51227859/img",
+      "logo": "https://live.metahub.space/logo/medium/tt51227859/img",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51227859.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43616890",
+      "type": "movie",
+      "name": "The Other Bennet Sister: Becoming Mrs Hayward",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance",
+        "Family"
+      ],
+      "description": "A year after her wedding, Mary is determined to excel in her new role as Mrs Hayward and throws herself into the preparations for an important dinner. But when an old rival arrives at her door in trouble, the evening descends into crisis, and Mary is forced to enlist the help of an unlikely ally.",
+      "background": "https://live.metahub.space/background/medium/tt43616890/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43616890/img",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43616890.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46076940",
+      "type": "movie",
+      "name": "Save the Date for Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ],
+      "description": "Susie (Ricci) has checked out on dating while Alec (Bennett) is a hopeless romantic, and these longtime friends have both struck out in the love department after failing to meet the right man. After being each other's plus-one to ...",
+      "background": "https://images.metahub.space/background/medium/tt46076940/img",
+      "logo": "https://images.metahub.space/logo/medium/tt46076940/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076940.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43674919",
       "type": "movie",
       "name": "Christmas Wrapped in Love",
@@ -44,6 +91,7 @@
       "description": "Worlds Collide: Doomsday is an upcoming professional wrestling streaming event and supercard co-produced by the American promotion WWE and its Mexican sister promotion AAA. It will be the seventh Worlds Collide under the WWE banner and the fourth between both promotions. It will take place on Tuesday, December 15, 2026, at the ESPN Wide World of Sports Complex within Walt Disney World in Kissimmee, Florida. It will serve as a crossover with the Marvel Studios superhero film Avengers: Doomsday, ahead of its theatrical release on December 18.",
       "background": "https://live.metahub.space/background/medium/tt51596631/img",
       "logo": "https://live.metahub.space/logo/medium/tt51596631/img",
+      "runtime": "131 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51596631.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -58,6 +106,7 @@
       "description": "A Chicago bakery owner's life takes an extraordinary turn when a mysterious revelation leads her on a journey of redemption, forcing her to confront her past and embrace new possibilities.",
       "background": "https://images.metahub.space/background/medium/tt38884617/img",
       "logo": "https://images.metahub.space/logo/medium/tt38884617/img",
+      "runtime": "99 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38884617.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -92,6 +141,8 @@
       "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
       "background": "https://live.metahub.space/background/medium/tt50289081/img",
       "logo": "https://live.metahub.space/logo/medium/tt50289081/img",
+      "imdbRating": "3.1",
+      "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50289081.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -123,6 +174,7 @@
       "description": "Cheerleaders attending a cheer camp are stalked by a masked murder.",
       "background": "https://live.metahub.space/background/medium/tt14069222/img",
       "logo": "https://live.metahub.space/logo/medium/tt14069222/img",
+      "imdbRating": "4.6",
       "runtime": "93 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14069222.jpg?fallback=true",
       "posterShape": "poster"
@@ -130,14 +182,30 @@
     {
       "id": "tt52701399",
       "type": "movie",
-      "imdbRating": "7.0",
+      "imdbRating": "7.2",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52701399.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt51436666",
+      "type": "movie",
+      "name": "RAYE: THIS SYMPHONY MAY CONTAIN HOPE.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music"
+      ],
+      "description": "RAYE brings her acclaimed album THIS MUSIC MAY CONTAIN HOPE. to the big screen in a breathtaking orchestral experience filmed at London\u2019s Royal Albert Hall. Joined by 117 musicians, she reimagines the album in a powerful four-act journey through love, loss, faith, joy and the complexities of being human. Blending cinematic grandeur with intimate, heartfelt moments, this extraordinary performance celebrates family, resilience and the healing power of music.",
+      "background": "https://live.metahub.space/background/medium/tt51436666/img",
+      "logo": "https://live.metahub.space/logo/medium/tt51436666/img",
+      "imdbRating": "9.4",
+      "runtime": "131 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51436666.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
       "id": "tt50414384",
       "type": "movie",
-      "name": "A Second Chance Christmas Letter",
+      "name": "Letters from Christmas Past",
       "releaseInfo": "2026",
       "genres": [
         "TV Movie",
@@ -160,9 +228,11 @@
         "Romance",
         "TV Movie"
       ],
-      "description": "Before they can embark on their luxurious Hawaiian holiday, uptight sports medicine physician Joseph and his daughter Annie must first begrudgingly make a pit stop at a remote campground and deliver a package from his late father to a mysterious person named Birdie. Their plans are derailed when Joseph accidentally crashes into free-spirited Nora's RV at a rest stop. Things go from bad to worse when they not only fail to find the elusive Birdie, but their ancient Winnebago breaks down as well. Forced to spend the next few days at the campground while they wait for replacement parts, Nora introduces Joseph and Annie to the eccentric campers who lovingly dub themselves the Nomads. The embers of romance begin to glow as Nora shows Joseph how to embrace the freedom of camp life. When the mystery of who Birdie is becomes clearer and the much-awaited parts arrive, allowing Joseph and Annie to finally make their Hawaiian getaway,",
+      "description": "Stranded at a remote campground with his daughter, an uptight physician falls for a free-spirited woman who teaches him to embrace a simpler life.",
       "background": "https://live.metahub.space/background/medium/tt46076883/img",
       "logo": "https://live.metahub.space/logo/medium/tt46076883/img",
+      "imdbRating": "6.3",
+      "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076883.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -179,6 +249,7 @@
       "description": "Abby inherits her aunt's tree farm under the condition she spends two weeks working there. With the help from Ethan, the farm's longtime caretaker and Abby's best childhood friend, Abby learns that the farm is much more than just a place.",
       "background": "https://live.metahub.space/background/medium/tt38973069/img",
       "logo": "https://live.metahub.space/logo/medium/tt38973069/img",
+      "imdbRating": "5.9",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38973069.jpg?fallback=true",
       "posterShape": "poster"
@@ -224,6 +295,7 @@
       "description": "The 2026 NXT TLC: Tables, Ladders & Chairs is an upcoming professional wrestling premium live event produced by WWE. It is the first TLC held for the NXT brand and the 13th TLC overall. It will take place on Saturday, December 12, 2026, at the WWE Performance Center in Orlando, Florida.",
       "background": "https://live.metahub.space/background/medium/tt50414416/img",
       "logo": "https://live.metahub.space/logo/medium/tt50414416/img",
+      "imdbRating": "7.1",
       "runtime": "178 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50414416.jpg?fallback=true",
       "posterShape": "poster"
@@ -241,7 +313,7 @@
       "description": "Two lifelong friends embark on a hometown holiday walking tour that leads to unexpected romantic possibilities with a former travel crush and a recently divorced neighbor.",
       "background": "https://live.metahub.space/background/medium/tt50414173/img",
       "logo": "https://live.metahub.space/logo/medium/tt50414173/img",
-      "imdbRating": "7.5",
+      "imdbRating": "7.3",
       "runtime": "88 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50414173.jpg?fallback=true",
       "posterShape": "poster"
@@ -334,7 +406,7 @@
       "description": "Marie accidentally swaps diaries with a stranger at speed dating. As Christmas approaches, the holiday magic helps her find the right diary, and the right man, to make her Christmas season truly unforgettable.",
       "background": "https://live.metahub.space/background/medium/tt34006829/img",
       "logo": "https://live.metahub.space/logo/medium/tt34006829/img",
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34006829.jpg?fallback=true",
       "posterShape": "poster"
@@ -356,6 +428,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt53223165",
+      "type": "movie",
+      "name": "Rhod Gilbert & The Giant Grapefruit Live",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "The Welsh Comedian returns with his uproarious new stand-up show, Rhod Gilbert & the Giant Grapefruit Live! Hilariously dark, passionate and way too personal, this is classic Gilbert, squeezing every last drop out of life\u2019s latest curveballs. Filmed on the sold-out nationwide tour, Gilbert delivers a barnstorming performance The Guardian calls \u2018a knockout show with big laughs and a big heart\u2019.",
+      "background": "https://live.metahub.space/background/medium/tt53223165/img",
+      "logo": "https://live.metahub.space/logo/medium/tt53223165/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53223165.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38228065",
       "type": "movie",
       "name": "Christmas by the Spoonful",
@@ -368,7 +455,7 @@
       "description": "When a food critic with no culinary abilities of her own is tasked with preparing her family's first Christmas dinner since the passing of their beloved matriarch, she is forced to enlist the help of a local French food truck owner whom she nearly put out of business with a bad review.",
       "background": "https://live.metahub.space/background/medium/tt38228065/img",
       "logo": "https://live.metahub.space/logo/medium/tt38228065/img",
-      "imdbRating": "6.7",
+      "imdbRating": "6.2",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38228065.jpg?fallback=true",
       "posterShape": "poster"
@@ -398,7 +485,7 @@
       "description": "When Hailey awakens from a coma to find her fianc\u00e9 engaged to another woman, she must uncover the truth of their betrayal before secrets consume her.",
       "background": "https://live.metahub.space/background/medium/tt41960207/img",
       "logo": "https://live.metahub.space/logo/medium/tt41960207/img",
-      "imdbRating": "5.2",
+      "imdbRating": "5.3",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41960207.jpg?fallback=true",
       "posterShape": "poster"
@@ -414,7 +501,7 @@
       "description": "Spencer takes on the ultimate endurance challenge: seven Ironman-distance triathlons across all seven continents in 21 days. But this isn\u2019t just a test of physical endurance. As his body breaks down, Spencer confronts his past, the loss of his brother, his relationship with alcohol and the persona he has spent years hiding behind. How far will he push himself?",
       "background": "https://live.metahub.space/background/medium/tt44810179/img",
       "logo": "https://live.metahub.space/logo/medium/tt44810179/img",
-      "imdbRating": "7.1",
+      "imdbRating": "7.2",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44810179.jpg?fallback=true",
       "posterShape": "poster"
@@ -430,7 +517,8 @@
       "description": "A woman joins her boyfriend and his two childhood friends on a weekend getaway, where she is drawn into a high-stakes game tournament that makes her question her sanity and safety.",
       "background": "https://live.metahub.space/background/medium/tt38643318/img",
       "logo": "https://live.metahub.space/logo/medium/tt38643318/img",
-      "imdbRating": "7.2",
+      "imdbRating": "6.7",
+      "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38643318.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -476,7 +564,7 @@
       "description": "A librarian and a reporter discover forgotten Christmas ornaments beneath a historic library and set out to reunite them with their original families.",
       "background": "https://live.metahub.space/background/medium/tt44127243/img",
       "logo": "https://live.metahub.space/logo/medium/tt44127243/img",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44127243.jpg?fallback=true",
       "posterShape": "poster"
@@ -493,7 +581,7 @@
       "description": "The film centers on Gino, whose traditional Italian family Christmas Eve celebration descends into chaos when his deceased grandmother returns from the dead and embarks on a killing spree.  As more dead relatives begin appearing throughout the neighborhood, Gino must find a way to eliminate the holiday revenants and make it through the family gathering alive.",
       "background": "https://live.metahub.space/background/medium/tt39386269/img",
       "logo": "https://live.metahub.space/logo/medium/tt39386269/img",
-      "imdbRating": "5.0",
+      "imdbRating": "5.1",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39386269.jpg?fallback=true",
       "posterShape": "poster"
@@ -511,7 +599,7 @@
       "description": "When a magical curse forces a stressed-out single mother to say yes to every Christmas request, she navigates the festive chaos with her charming neighbor and rediscovers the joy of the season.",
       "background": "https://live.metahub.space/background/medium/tt43586597/img",
       "logo": "https://live.metahub.space/logo/medium/tt43586597/img",
-      "imdbRating": "6.1",
+      "imdbRating": "6.4",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43586597.jpg?fallback=true",
       "posterShape": "poster"
@@ -528,8 +616,23 @@
       "description": "Jake, a by the numbers single dad, sets off on a cruise with his quirky family and his childhood friend Reuben. Onboard, he unexpectedly crosses paths with Meg, a woman he once had an awkward date with on the mainland. As they get a second chance to connect, Jake and Meg discover that while neither of them is perfect, they might actually be perfectly imperfect for each other.",
       "background": "https://live.metahub.space/background/medium/tt33035778/img",
       "logo": "https://live.metahub.space/logo/medium/tt33035778/img",
-      "imdbRating": "5.6",
+      "imdbRating": "5.5",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33035778.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt50954289",
+      "type": "movie",
+      "name": "The 510th: A Fighter Squadron in World War II",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "The 510th: A Fighter Squadron in World War II is a 2026 U.S. documentary about World War II veterans of the 510th Fighter Squadron who flew P-47 Thunderbolts across Europe.",
+      "background": "https://live.metahub.space/background/medium/tt50954289/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50954289/img",
+      "runtime": "71 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50954289.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -570,7 +673,7 @@
       "description": "A former bowling prodigy returns to the lanes to face his longtime rival in a winner-take-all tournament to save the bowling alley that raised him.",
       "background": "https://live.metahub.space/background/medium/tt43675250/img",
       "logo": "https://live.metahub.space/logo/medium/tt43675250/img",
-      "imdbRating": "8.1",
+      "imdbRating": "7.8",
       "runtime": "89 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43675250.jpg?fallback=true",
       "posterShape": "poster"
@@ -587,7 +690,7 @@
       "description": "Two witless fish delivery guys are forced to dispose of a body by local gangsters, but soon discover the old lady in the bodybag is very much alive.",
       "background": "https://live.metahub.space/background/medium/tt34230169/img",
       "logo": "https://live.metahub.space/logo/medium/tt34230169/img",
-      "imdbRating": "7.3",
+      "imdbRating": "7.1",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34230169.jpg?fallback=true",
       "posterShape": "poster"
@@ -638,7 +741,7 @@
       "description": "When a snowstorm cancels her flight, Cassidy joins two siblings on a chaotic road trip to Tennessee for Christmas, discovering unexpected romance and learning to embrace life's unpredictability.",
       "background": "https://live.metahub.space/background/medium/tt40629979/img",
       "logo": "https://live.metahub.space/logo/medium/tt40629979/img",
-      "imdbRating": "6.8",
+      "imdbRating": "6.9",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40629979.jpg?fallback=true",
       "posterShape": "poster"
@@ -656,7 +759,7 @@
       "description": "London fashion photographer Elise St. Lawrence reluctantly returns to her childhood estate in the Cotswolds to settle her estranged father's will. She's stunned to discover she must share the inheritance\u2014and the family perfumery\u2014with Matthew, her former best friend and first kiss who never forgave her for leaving without goodbye.",
       "background": "https://live.metahub.space/background/medium/tt39318038/img",
       "logo": "https://live.metahub.space/logo/medium/tt39318038/img",
-      "imdbRating": "3.4",
+      "imdbRating": "3.2",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39318038.jpg?fallback=true",
       "posterShape": "poster"
@@ -674,7 +777,7 @@
       "description": "Fancy prepares for the biggest season of her life and to secure the future of her boutique while planning her dream Christmas wedding to fiance Jaylen, with the help of her mother Evelyn and sister Belle.",
       "background": "https://live.metahub.space/background/medium/tt48360114/img",
       "logo": "https://live.metahub.space/logo/medium/tt48360114/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.3",
       "runtime": "88 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48360114.jpg?fallback=true",
       "posterShape": "poster"
@@ -692,7 +795,7 @@
       "description": "A burned-out art teacher visiting family for Christmas is chosen for a town's traditional holiday scavenger hunt, reigniting her passion for teaching and sparking romance with a charming electrician.",
       "background": "https://live.metahub.space/background/medium/tt46076602/img",
       "logo": "https://live.metahub.space/logo/medium/tt46076602/img",
-      "imdbRating": "5.3",
+      "imdbRating": "5.2",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076602.jpg?fallback=true",
       "posterShape": "poster"
@@ -710,7 +813,7 @@
       "description": "Ambitious writer Claire visits a new Christmas retreat for a career-making article, but falling for owner Julian forces her to choose between chasing headlines and embracing the season's true magic and her heart.",
       "background": "https://live.metahub.space/background/medium/tt40870410/img",
       "logo": "https://live.metahub.space/logo/medium/tt40870410/img",
-      "imdbRating": "6.4",
+      "imdbRating": "6.1",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40870410.jpg?fallback=true",
       "posterShape": "poster"
@@ -743,7 +846,7 @@
       "description": "An epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football.",
       "background": "https://live.metahub.space/background/medium/tt52718300/img",
       "logo": "https://live.metahub.space/logo/medium/tt52718300/img",
-      "imdbRating": "7.8",
+      "imdbRating": "6.5",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52718300.jpg?fallback=true",
       "posterShape": "poster"
@@ -760,7 +863,7 @@
       "description": "Christmas Eve becomes a night of terror when demonic beings invade an apartment building and begin hunting everyone inside. Trapped with her teenage son Curtis, Sadie must battle alongside a group of survivors as their home is transformed into a nightmare. But as the night grows bloodier, they discover these creatures haven\u2019t come by chance. They\u2019re searching for something in particular and they\u2019ll slaughter everyone in the building to find it.",
       "background": "https://live.metahub.space/background/medium/tt42940046/img",
       "logo": "https://live.metahub.space/logo/medium/tt42940046/img",
-      "imdbRating": "3.4",
+      "imdbRating": "3.5",
       "runtime": "108 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42940046.jpg?fallback=true",
       "posterShape": "poster"
@@ -796,7 +899,7 @@
       "description": "When Santa discovers Jake's long-lost childhood letter and begins granting his forgotten wishes, he enlists his childhood best friend Julie to help manage the ensuing chaos, rekindling their connection along the way.",
       "background": "https://live.metahub.space/background/medium/tt46076498/img",
       "logo": "https://live.metahub.space/logo/medium/tt46076498/img",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076498.jpg?fallback=true",
       "posterShape": "poster"
@@ -814,7 +917,7 @@
       "description": "A New York chef returns to Boston to prepare her family's traditional Italian Christmas feast, rediscovering her passion for cooking and finding romance with a local photographer.",
       "background": "https://live.metahub.space/background/medium/tt43655245/img",
       "logo": "https://live.metahub.space/logo/medium/tt43655245/img",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655245.jpg?fallback=true",
       "posterShape": "poster"
@@ -848,7 +951,7 @@
       "description": "When a group of life-long friends take a floatplane to a remote lake house to celebrate their terminally ill friend, they are horrified when they discover she's become a vessel for a parasite that threatens to infect the entire group.",
       "background": "https://live.metahub.space/background/medium/tt28769441/img",
       "logo": "https://live.metahub.space/logo/medium/tt28769441/img",
-      "imdbRating": "5.0",
+      "imdbRating": "4.9",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28769441.jpg?fallback=true",
       "posterShape": "poster"
@@ -866,7 +969,7 @@
       "description": "While visiting her grandmother in Canada for Christmas, Kimberly helps a local tree farmer fix his struggling delivery app, discovering unexpected romance and questioning the direction of her own life.",
       "background": "https://live.metahub.space/background/medium/tt41442843/img",
       "logo": "https://live.metahub.space/logo/medium/tt41442843/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.4",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41442843.jpg?fallback=true",
       "posterShape": "poster"
@@ -883,7 +986,7 @@
       "description": "Tracing her journey from the Bronx to global icon, Jennifer Lopez delivers a production that is as intimate as it is spectacular, backed by a full orchestra, vocal ensemble, and 16 dancers. The show blends her most iconic hits with personal storytelling, featuring the artists and songs that influenced her. The result is a show that feels modern, nostalgic, and timeless.",
       "background": "https://live.metahub.space/background/medium/tt46076014/img",
       "logo": "https://live.metahub.space/logo/medium/tt46076014/img",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "runtime": "110 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076014.jpg?fallback=true",
       "posterShape": "poster"
@@ -891,16 +994,14 @@
     {
       "id": "tt42576213",
       "type": "movie",
-      "name": "Sidelined 3: End Game",
+      "name": "Sidelined 3",
       "releaseInfo": "2026",
       "genres": [
-        "Drama",
         "Romance"
       ],
-      "description": "A rising college football star arrives in New York as a Heisman hopeful, but his visit takes a personal turn when he reconnects with his former high school sweetheart, who is focused on building a new life without him.",
-      "background": "https://live.metahub.space/background/medium/tt42576213/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42576213/img",
-      "imdbRating": "6.1",
+      "description": "USC quarterback Drayton Lahey arrives in New York City as a Heisman hopeful, but he's also searching for his former high school sweetheart Dallas Bryan, who has moved on to build her career and chase her own dreams.",
+      "background": "https://images.metahub.space/background/medium/tt42576213/img",
+      "logo": "https://images.metahub.space/logo/medium/tt42576213/img",
       "runtime": "94 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42576213.jpg?fallback=true",
       "posterShape": "poster"
@@ -917,7 +1018,7 @@
       "description": "When Christmas-averse business executive Jen is reluctantly tasked with looking after her sister\u2019s two kids, handsome neighbor Adam helps her navigate holiday disasters, rediscover family, and open her heart to an unexpected romance this holiday season.",
       "background": "https://live.metahub.space/background/medium/tt42669145/img",
       "logo": "https://live.metahub.space/logo/medium/tt42669145/img",
-      "imdbRating": "5.9",
+      "imdbRating": "5.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669145.jpg?fallback=true",
       "posterShape": "poster"
@@ -999,9 +1100,27 @@
       "description": "A father and daughter's search for family answers leads to an abandoned reform school - where the past is still alive and waiting for them.",
       "background": "https://live.metahub.space/background/medium/tt38038824/img",
       "logo": "https://live.metahub.space/logo/medium/tt38038824/img",
-      "imdbRating": "3.3",
+      "imdbRating": "3.1",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38038824.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt52455576",
+      "type": "movie",
+      "name": "Doctor Who: The Satan Pit",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Fantasy",
+        "Drama"
+      ],
+      "description": "Join the Doctor and Rose as they travel to Sanctuary Base 6, a remote outpost perched on a planet orbiting a black hole. When an ancient force awakens beneath the surface, the crew find themselves trapped in a battle against an evil older than time itself.",
+      "background": "https://live.metahub.space/background/medium/tt52455576/img",
+      "logo": "https://live.metahub.space/logo/medium/tt52455576/img",
+      "imdbRating": "8.3",
+      "runtime": "119 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52455576.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1015,7 +1134,7 @@
       "description": "After her brother dies in a horrifying and brutal suicide, a young woman takes into possession his last few items, including a strange and creepy looking doll. As the nights pass, she becomes terrorized by a series of terrifying events, each one of them linked to the doll.",
       "background": "https://live.metahub.space/background/medium/tt39009460/img",
       "logo": "https://live.metahub.space/logo/medium/tt39009460/img",
-      "imdbRating": "8.0",
+      "imdbRating": "8.2",
       "runtime": "78 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39009460.jpg?fallback=true",
       "posterShape": "poster"
@@ -1051,22 +1170,6 @@
       "imdbRating": "6.1",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46064711.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt45368835",
-      "type": "movie",
-      "name": "The Impossible Journey",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "In 2013 Danish adventurer, Thor Pedersen, left his loved ones behind and set off in an attempt to become the first person to visit every country in the world without flying. He wanted adventure, a title, and to show that the world is a much better place than is portrayed in the news. He got an experience that tested every layer of him as a human being.",
-      "background": "https://live.metahub.space/background/medium/tt45368835/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45368835/img",
-      "imdbRating": "8.9",
-      "runtime": "103 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45368835.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1113,7 +1216,7 @@
       "description": "The dead shall inherit the Earth in this trilogy of twisted tales that will strip the flesh from your bones and put you in an early grave. In \"Unborn on the Bayou\", the heir to a Louisiana plantation uncovers his father's macabre legacy of debauchery and Voodoo magic in a local bordello of bird-worshipping beauties. Then, in \"Ghouls Night Out\", the dead walk among us, and just as in life, they return to the places they love. In this case, it's the local nude bar. Finally, in \"Family Plot\", the world recovers from a zombie plague, and a hunt for the Mortense family fortune digs up more than buried treasure.",
       "background": "https://live.metahub.space/background/medium/tt43634562/img",
       "logo": "https://live.metahub.space/logo/medium/tt43634562/img",
-      "imdbRating": "3.7",
+      "imdbRating": "3.6",
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43634562.jpg?fallback=true",
       "posterShape": "poster"
@@ -1130,7 +1233,7 @@
       "description": "Gracie Madden can plan the perfect wedding, but an impossible Christmas Eve deadline and the bride's charming brother, Charlie, turn her perfectly ordered life upside down.",
       "background": "https://live.metahub.space/background/medium/tt51456225/img",
       "logo": "https://live.metahub.space/logo/medium/tt51456225/img",
-      "imdbRating": "5.4",
+      "imdbRating": "5.5",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51456225.jpg?fallback=true",
       "posterShape": "poster"
@@ -1166,7 +1269,7 @@
       "description": "A young romance author leaves New York City after her novel is panned, hoping to write a redemption novel from home in Alaska. Finding inspiration in her former lover, and the mysterious Christmas cards left at her keys, newfound success has her making the difficult choice between returning to New York for a career of fictional romance, and her real romance in Alaska.",
       "background": "https://live.metahub.space/background/medium/tt42025545/img",
       "logo": "https://live.metahub.space/logo/medium/tt42025545/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42025545.jpg?fallback=true",
       "posterShape": "poster"
@@ -1198,7 +1301,7 @@
       "description": "World champion tennis trailblazer Billie Jean King has had a game-changing impact on culture and sports. Rare archive and candid interviews with Billie Jean and those closest to her reveal how one woman put changing the world ahead of saving herself.",
       "background": "https://live.metahub.space/background/medium/tt39150093/img",
       "logo": "https://live.metahub.space/logo/medium/tt39150093/img",
-      "imdbRating": "7.7",
+      "imdbRating": "7.8",
       "runtime": "101 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150093.jpg?fallback=true",
       "posterShape": "poster"
@@ -1237,11 +1340,17 @@
     {
       "id": "tt53564838",
       "type": "movie",
-      "name": "KISS: End of the Road",
+      "name": "KISS: End of The Road - The Documentary",
       "releaseInfo": "2026",
       "genres": [
+        "Music",
         "Documentary"
       ],
+      "description": "The final chapter of KISSTORY. Go all-access backstage on the farewell tour, from the triumphs to the disasters, health scares and cancellations.",
+      "background": "https://live.metahub.space/background/medium/tt53564838/img",
+      "logo": "https://live.metahub.space/logo/medium/tt53564838/img",
+      "imdbRating": "7.0",
+      "runtime": "146 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53564838.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1257,7 +1366,7 @@
       "description": "When once-successful writer Tom retreats from the world after a devastating loss, he\u2019s forced to confront his isolation and the ghosts of his past. Through unexpected connections and painful self-discovery, he begins to uncover what it truly means to come back to life.",
       "background": "https://live.metahub.space/background/medium/tt32251643/img",
       "logo": "https://live.metahub.space/logo/medium/tt32251643/img",
-      "imdbRating": "4.4",
+      "imdbRating": "4.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32251643.jpg?fallback=true",
       "posterShape": "poster"
@@ -1275,7 +1384,7 @@
       "description": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank\u2014a legendary song-and-dance man\u2014prepares to sell the family\u2019s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving \u2014 and how faith, family, and home can quietly lead us back to where we belong.",
       "background": "https://live.metahub.space/background/medium/tt46666760/img",
       "logo": "https://live.metahub.space/logo/medium/tt46666760/img",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46666760.jpg?fallback=true",
       "posterShape": "poster"
@@ -1359,7 +1468,7 @@
       "description": "In a locked-down megacity where reality is optional, a lonely programmer risks his mind to rescue his girlfriend from a virtual prison \u2014 only to face a truth that challenges the very meaning of salvation and free will.",
       "background": "https://live.metahub.space/background/medium/tt35871285/img",
       "logo": "https://live.metahub.space/logo/medium/tt35871285/img",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "runtime": "94 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35871285.jpg?fallback=true",
       "posterShape": "poster"
@@ -1376,7 +1485,7 @@
       "description": "Darius Rucker gets deeply personal about the cost of stardom, revealing his struggles with drugs and alcohol, the breakdown of his marriage and brushes with death. Through candid interviews with collaborators, friends and family, new footage from the road and in the studio as he records his forthcoming album and never-before-seen tape dating back to the start of Hootie & the Blowfish, this documentary traces the full journey of his extraordinary career, revealing a deeply personal story of ambition, resilience and reinvention.",
       "background": "https://live.metahub.space/background/medium/tt51201053/img",
       "logo": "https://live.metahub.space/logo/medium/tt51201053/img",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51201053.jpg?fallback=true",
       "posterShape": "poster"
@@ -1394,7 +1503,7 @@
       "description": "While waiting in the same hospital ICU for their respective partners\u2014Laura's husband, Carl, and Jack's wife, Brenda\u2014to wake up or pass away, Laura and Jack find comfort in each other. Shared grief and understanding gradually turn into an emotional affair, forcing them to confront guilt, loyalty, and longing as the reality of recovery or loss approaches",
       "background": "https://live.metahub.space/background/medium/tt51317823/img",
       "logo": "https://live.metahub.space/logo/medium/tt51317823/img",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51317823.jpg?fallback=true",
       "posterShape": "poster"
@@ -1530,105 +1639,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt10643344/img",
       "runtime": "75 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10643344.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46075976",
-      "type": "movie",
-      "name": "My Christmas Cowboy",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "TV Movie"
-      ],
-      "description": "When a disgraced TV host returns to his Texas hometown for Christmas, he reconnects with a former college crush while preparing to host a holiday event at her family's ranch.",
-      "background": "https://live.metahub.space/background/medium/tt46075976/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46075976/img",
-      "imdbRating": "6.2",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46075976.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38060517",
-      "type": "movie",
-      "name": "God with Us",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In an urban Maryland neighborhood, virginal Mary Anne Thomas and her boyfriend Joseph 'Junie' Love find their lives turned upside down when Mary discovers she\u2019s miraculously pregnant without ever being with a man. As disbelief, danger, and divine destiny converge, their love is tested in a community desperate for hope.",
-      "background": "https://live.metahub.space/background/medium/tt38060517/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38060517/img",
-      "imdbRating": "7.9",
-      "runtime": "105 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38060517.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38213251",
-      "type": "movie",
-      "name": "Heartland",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "Former country star Misty Jones leaves seclusion to search for her missing niece, an emerging musician, in Nashville. Her investigation exposes dark secrets and forces her to face her own past.",
-      "background": "https://images.metahub.space/background/medium/tt38213251/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38213251/img",
-      "runtime": "114 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38213251.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38040871",
-      "type": "movie",
-      "name": "Drink Coffee, Talk Fast: A Documentary About Gilmore Girls",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Cast, crew, and fans trace the making of Gilmore Girls and the enduring pull of Stars Hollow, revealing how its stories shaped lives and connected generations.",
-      "background": "https://live.metahub.space/background/medium/tt38040871/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38040871/img",
-      "imdbRating": "8.1",
-      "runtime": "103 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38040871.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34385689",
-      "type": "movie",
-      "name": "Paper Tiger",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
-      "background": "https://images.metahub.space/background/medium/tt34385689/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "imdbRating": "6.9",
-      "runtime": "115 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38258118",
-      "type": "movie",
-      "name": "Best Pancakes in the County",
-      "releaseInfo": "2027",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A cunning criminal returns to his remote diner after a botched FBI heist, where rival assassins, corrupt agents, and an underestimated waitress collide in a deadly confrontation.",
-      "background": "https://images.metahub.space/background/medium/tt38258118/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38258118/img",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38258118.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
