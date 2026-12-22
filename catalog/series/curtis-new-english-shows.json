@@ -89,7 +89,22 @@
       "description": "A family in turmoil. Suspicion at every turn. And a house divided. When a beloved husband is burned alive, his wife swears it\u2019s an accident, and the family is left bitterly torn apart over who\u2019s to blame.",
       "background": "https://live.metahub.space/background/medium/tt52829160/img",
       "logo": "https://live.metahub.space/logo/medium/tt52829160/img",
+      "imdbRating": "5.8",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52829160.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39026337",
+      "type": "series",
+      "name": "Recap",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A K Period Media indie series",
+      "background": "https://live.metahub.space/background/medium/tt39026337/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39026337/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39026337.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -98,7 +113,8 @@
       "name": "All the Love Our Hearts Carry",
       "releaseInfo": "2026\u20132026",
       "genres": [
-        "Drama"
+        "Drama",
+        "Mystery"
       ],
       "description": "Story follows a group of interconnected people whose lives are shaped by love, friendship, family ties, and past wounds. As their stories come together, they face emotional struggles, difficult choices, and unexpected challenges\u2014without revealing what lies ahead.",
       "background": "https://live.metahub.space/background/medium/tt28756872/img",
@@ -119,7 +135,7 @@
       "description": "Karen Kilgariff and Georgia Hardstark take their wildly popular podcast on tour across the United States, blending true crime, comedy, and deeply personal storytelling from their passionate community of Murderinos.",
       "background": "https://live.metahub.space/background/medium/tt51612504/img",
       "logo": "https://live.metahub.space/logo/medium/tt51612504/img",
-      "imdbRating": "7.1",
+      "imdbRating": "7.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51612504.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -152,7 +168,7 @@
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "background": "https://images.metahub.space/background/medium/tt50986405/img",
       "logo": "https://images.metahub.space/logo/medium/tt50986405/img",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "runtime": "44 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50986405.jpg?fallback=true",
       "posterShape": "poster"
@@ -200,7 +216,7 @@
       "description": "At 30, Sam Bankman-Fried ran a $32 billion crypto empire until he was convicted of stealing $8 billion in customer funds, one of the biggest frauds in U.S. history. For the first time, he tells his story from prison.",
       "background": "https://live.metahub.space/background/medium/tt48343927/img",
       "logo": "https://live.metahub.space/logo/medium/tt48343927/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.4",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48343927.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -215,7 +231,7 @@
       "description": "Discover the true meaning of the season in this touching anthology featuring estranged friends, a snowy Christmas, office rivals, and clashing sisters.",
       "background": "https://live.metahub.space/background/medium/tt39741417/img",
       "logo": "https://live.metahub.space/logo/medium/tt39741417/img",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39741417.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -231,7 +247,7 @@
       "description": "Andrew Tate: Toxic Empire is a four-part documentary miniseries from Investigation Discovery (ID) examining the rise of Andrew and Tristan Tate and the allegations surrounding their business ventures and online influence.",
       "background": "https://live.metahub.space/background/medium/tt50289581/img",
       "logo": "https://live.metahub.space/logo/medium/tt50289581/img",
-      "imdbRating": "5.9",
+      "imdbRating": "6.1",
       "runtime": "43 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50289581.jpg?fallback=true",
       "posterShape": "poster"
@@ -280,7 +296,7 @@
       "description": "Billy Bob Thornton exposes Plymouth Rock myths: a deadly voyage, an improbable alliance, the First Thanksgiving, and King Philip's War.",
       "background": "https://live.metahub.space/background/medium/tt50200724/img",
       "logo": "https://live.metahub.space/logo/medium/tt50200724/img",
-      "imdbRating": "7.3",
+      "imdbRating": "7.2",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50200724.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -305,14 +321,14 @@
       "id": "tt46218028",
       "type": "series",
       "name": "New Wave",
-      "releaseInfo": "2026\u2013",
+      "releaseInfo": "2026\u20132026",
       "genres": [
         "Documentary"
       ],
       "description": "The fascinating story of New Wave music and the decade from 1977 to 1987 that brought alternative culture into the mainstream.",
       "background": "https://live.metahub.space/background/medium/tt46218028/img",
       "logo": "https://live.metahub.space/logo/medium/tt46218028/img",
-      "imdbRating": "8.3",
+      "imdbRating": "8.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46218028.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -392,7 +408,7 @@
       "description": "In 2017, a mysterious jogger dubbed the \"Mad Pooper\" turned a quiet Colorado Springs neighborhood upside down after she is repeatedly caught defecating on a family's front lawn, leaving behind one burning question: WHO is the Mad Pooper?",
       "background": "https://live.metahub.space/background/medium/tt50141720/img",
       "logo": "https://live.metahub.space/logo/medium/tt50141720/img",
-      "imdbRating": "4.6",
+      "imdbRating": "4.7",
       "runtime": "120 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50141720.jpg?fallback=true",
       "posterShape": "poster"
@@ -426,7 +442,7 @@
       "description": "A 100-kilogram gold coin called the Big Maple Leaf is stolen from Berlin's Bode Museum, leading investigators into the city's clan gang milieu in a cat-and-mouse pursuit of the perpetrators.",
       "background": "https://live.metahub.space/background/medium/tt45643443/img",
       "logo": "https://live.metahub.space/logo/medium/tt45643443/img",
-      "imdbRating": "6.6",
+      "imdbRating": "6.5",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45643443.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -474,22 +490,8 @@
       "description": "Real police footage unveils the twisted motives and dark desires that drive ordinary women to murder. When greed, obsession, or revenge collide, the consequences can be deadly.",
       "background": "https://live.metahub.space/background/medium/tt51991551/img",
       "logo": "https://live.metahub.space/logo/medium/tt51991551/img",
-      "imdbRating": "7.9",
+      "imdbRating": "8.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51991551.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42281320",
-      "type": "series",
-      "name": "Love & Hip Hop: The Final Chapter",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Follows the definitive look back at Love and Hip Hop's 15-year impact, featuring interviews with cast from New York, Atlanta, Hollywood, Miami, plus producers and critics.",
-      "background": "https://live.metahub.space/background/medium/tt42281320/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42281320/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42281320.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -505,6 +507,22 @@
       "logo": "https://live.metahub.space/logo/medium/tt50135019/img",
       "imdbRating": "5.9",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50135019.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33398233",
+      "type": "series",
+      "name": "The Well",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes.",
+      "background": "https://live.metahub.space/background/medium/tt33398233/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33398233/img",
+      "imdbRating": "5.9",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33398233.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -581,7 +599,7 @@
       "description": "Parmiss falls for her new roomie Nava, while escaping her overbearing Iranian family. After moving out to escape her overbearing Iranian family, sheltered grad student-to-be Parmiss navigates her newfound queer identity, chaotic roommates, and her family's expectations, all while falling for her Jewish roommate, Nava.",
       "background": "https://live.metahub.space/background/medium/tt43703703/img",
       "logo": "https://live.metahub.space/logo/medium/tt43703703/img",
-      "imdbRating": "8.2",
+      "imdbRating": "8.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43703703.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -597,7 +615,7 @@
       "description": "While the world was distracted by the media circus around O.J. Simpson's trial, they might have ignored a chilling possibility: he may have had help.",
       "background": "https://live.metahub.space/background/medium/tt50390958/img",
       "logo": "https://live.metahub.space/logo/medium/tt50390958/img",
-      "imdbRating": "5.7",
+      "imdbRating": "5.8",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50390958.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -612,7 +630,7 @@
       "description": "When overachieving perfectionist Mmabatho Nkomo meets her fianc\u00e9\u2019s traditional Indian family for the first time, her desperate attempt to make a good impression goes badly wrong. She accidentally exposes her future father-in-law\u2019s secret affair. With Diwali only days away, Mmabatho must navigate unfamiliar cultural territory and try to reunite the family she has torn apart \u2014 without creating even more chaos.",
       "background": "https://live.metahub.space/background/medium/tt45859537/img",
       "logo": "https://live.metahub.space/logo/medium/tt45859537/img",
-      "imdbRating": "5.5",
+      "imdbRating": "5.4",
       "runtime": "43 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45859537.jpg?fallback=true",
       "posterShape": "poster"
@@ -625,7 +643,7 @@
       "description": "Cars That Changed History is a 2026 documentary docuseries airing on National Geographic.  Format: 1-season docuseries consisting of 6 episodes exploring engineering breakthroughs, historic rivalries, and the social impact of iconic vehicles.",
       "background": "https://live.metahub.space/background/medium/tt50369345/img",
       "logo": "https://live.metahub.space/logo/medium/tt50369345/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.2",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50369345.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -683,7 +701,7 @@
       "description": "Jack Dee, Daisy May Cooper, Phil Wang, Lou Sanders, Reece Shearsmith, Harriet Dyer and Tom Allen face off in a tense mind game, aiming to crack rivals without losing composure. Jimmy Carr returns as host, with Roisin Conaty back a...",
       "background": "https://images.metahub.space/background/medium/tt44385073/img",
       "logo": "https://images.metahub.space/logo/medium/tt44385073/img",
-      "imdbRating": "7.7",
+      "imdbRating": "7.2",
       "runtime": "32 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44385073.jpg?fallback=true",
       "posterShape": "poster"
@@ -736,6 +754,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt49655853",
+      "type": "series",
+      "name": "Sam Lovegrove: Race Mechanic",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Sam Lovegrove prepares cars and bikes for Britain's iconic motorsport events. Can he beat mechanical setbacks to get owners from start line to finish?",
+      "background": "https://live.metahub.space/background/medium/tt49655853/img",
+      "logo": "https://live.metahub.space/logo/medium/tt49655853/img",
+      "imdbRating": "5.6",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49655853.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt50060945",
       "type": "series",
       "name": "Catfish Murders",
@@ -747,7 +780,7 @@
       "description": "The series explores real-world true crime cases where online deception, false identities, and digital manipulation resulted in fatal violence",
       "background": "https://live.metahub.space/background/medium/tt50060945/img",
       "logo": "https://live.metahub.space/logo/medium/tt50060945/img",
-      "imdbRating": "7.3",
+      "imdbRating": "7.4",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50060945.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1033,7 +1066,7 @@
       "description": "Their relationship's over. Their tenancy isn't. Break Clause follows Ben and Lil as they navigate their breakup whilst stuck in the same flat. Moving on from your first love is hard enough. Moving out is even harder...",
       "background": "https://live.metahub.space/background/medium/tt32750414/img",
       "logo": "https://live.metahub.space/logo/medium/tt32750414/img",
-      "imdbRating": "6.0",
+      "imdbRating": "6.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32750414.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1194,7 +1227,7 @@
       "description": "A riveting true crime documentary series that chronicles the stories of unsuspecting travelers whose lives are tragically cut short, and gradually reveals how their final stop holds critical clues needed to catch their killer.",
       "background": "https://live.metahub.space/background/medium/tt43658158/img",
       "logo": "https://live.metahub.space/logo/medium/tt43658158/img",
-      "imdbRating": "7.4",
+      "imdbRating": "7.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43658158.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1516,7 +1549,7 @@
     {
       "id": "tt44870166",
       "type": "series",
-      "name": "Die Tudors: Wenn Macht den Kopf kostet",
+      "name": "How the Tudors Lost Their Heads",
       "releaseInfo": "2026\u2013",
       "genres": [
         "Documentary"
@@ -1541,40 +1574,9 @@
       "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
       "background": "https://images.metahub.space/background/medium/tt38128417/img",
       "logo": "https://images.metahub.space/logo/medium/tt38128417/img",
-      "imdbRating": "6.1",
+      "imdbRating": "6.3",
       "runtime": "52 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44842745",
-      "type": "series",
-      "name": "Welcome to the Family: The Murder of Dan Markel",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Crime",
-        "Documentary"
-      ],
-      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
-      "background": "https://live.metahub.space/background/medium/tt44842745/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
-      "imdbRating": "7.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43723095",
-      "type": "series",
-      "name": "Meet the Owens",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Forget everything you think you know about Michael Owen. This is an action-packed and unexpectedly hilarious year in the life of the footballer-turned-Horse-Racing-Stable-owner & his famous family. Michael juggles a business on the edge with a chaotic home life, while daughter Gemma swaps social media for the saddle to become a jockey. Funny, warm\u2026 and far from boring.",
-      "background": "https://live.metahub.space/background/medium/tt43723095/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43723095/img",
-      "imdbRating": "7.1",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43723095.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
