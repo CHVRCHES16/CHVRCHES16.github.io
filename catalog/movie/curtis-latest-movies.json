@@ -139,21 +139,6 @@
       "runtime": "107 min"
     },
     {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis\u2014from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
-      "runtime": "110 min"
-    },
-    {
       "id": "tt34385689",
       "type": "movie",
       "name": "Paper Tiger",
@@ -200,6 +185,22 @@
       "runtime": "33 min"
     },
     {
+      "id": "tt38420997",
+      "type": "movie",
+      "name": "The Gospel of Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Family",
+        "Drama"
+      ],
+      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38420997.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+      "runtime": "103 min"
+    },
+    {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
@@ -232,6 +233,21 @@
       "runtime": "129 min"
     },
     {
+      "id": "tt38058097",
+      "type": "movie",
+      "name": "Club Kid",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38058097.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
+      "runtime": "122 min"
+    },
+    {
       "id": "tt38515310",
       "type": "movie",
       "name": "A Dog's Perfect Christmas",
@@ -245,6 +261,24 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/hhQT0TySg3LXCE8BEPpfPJ5zJA2.jpg",
       "runtime": "102 min"
+    },
+    {
+      "id": "tt2321555",
+      "type": "movie",
+      "name": "The Cat in the Hat",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Adventure",
+        "Family",
+        "Comedy"
+      ],
+      "description": "Assigned his toughest mission yet, the Cat must cheer up siblings Gabby and Sebastian as they adjust to life in a new town. Known for pushing boundaries, this agent of chaos must prove himself or risk losing his magical hat forever.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2321555.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/9y9o686DsQg0KzPtERzcW7Cf8IE.jpg",
+      "runtime": "108 min"
     },
     {
       "id": "tt36413910",
@@ -656,23 +690,6 @@
       "runtime": "88 min"
     },
     {
-      "id": "tt34477910",
-      "type": "movie",
-      "name": "Descendants: Wicked Wonderland",
-      "releaseInfo": "2026",
-      "genres": [
-        "Fantasy",
-        "TV Movie",
-        "Family",
-        "Adventure"
-      ],
-      "description": "Now that the Queen of Hearts is nice and Cinderella is safe, things seem perfect for Red and Chloe\u2026 But little do they know that changing the past created a new villain \u2014 Maddox Hatter. When Maddox captures the Queen of Hearts, Red and Chloe must work alongside Red\u2019s new sister Pink, Luisa Madrigal\u2019s son Luis, and Maddox\u2019s son Max to save her and Wonderland.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34477910.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/qlfqDJ9Piv5ufzYA8j2319mwKZU.jpg",
-      "runtime": "98 min"
-    },
-    {
       "id": "tt32890033",
       "type": "movie",
       "name": "Minions & Monsters",
@@ -706,21 +723,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/caBIySpwuFi2i7ynvHIlnxJLOdN.jpg",
       "runtime": "79 min"
-    },
-    {
-      "id": "tt35309713",
-      "type": "movie",
-      "name": "Citizen Vigilante",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Action"
-      ],
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35309713.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
-      "runtime": "90 min"
     },
     {
       "id": "tt32547691",
