@@ -185,6 +185,22 @@
       "runtime": "88 min"
     },
     {
+      "id": "tt15940132",
+      "type": "movie",
+      "name": "War Machine",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Science Fiction",
+        "Thriller"
+      ],
+      "description": "On one last grueling mission during Army Ranger training, a combat engineer must lead his unit in a fight against a giant otherworldly killing machine.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15940132.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/6yeVcxFR0j08vlv2OlL6zbewm4D.jpg",
+      "runtime": "110 min"
+    },
+    {
       "id": "tt13609648",
       "type": "movie",
       "name": "Sense and Sensibility",
@@ -966,21 +982,6 @@
       "runtime": "124 min"
     },
     {
-      "id": "tt5726616",
-      "type": "movie",
-      "name": "Call Me by Your Name",
-      "releaseInfo": "2017",
-      "genres": [
-        "Romance",
-        "Drama"
-      ],
-      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5726616.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/4Xh2a1WeTp6b8Ksvug0pAMbX3dT.jpg",
-      "runtime": "132 min"
-    },
-    {
       "id": "tt8522006",
       "type": "movie",
       "name": "Happiest Season",
@@ -1012,6 +1013,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/2XSeKDmIa2KxaiJy4J9e8FrIZhk.jpg",
       "runtime": "95 min"
+    },
+    {
+      "id": "tt5726616",
+      "type": "movie",
+      "name": "Call Me by Your Name",
+      "releaseInfo": "2017",
+      "genres": [
+        "Romance",
+        "Drama"
+      ],
+      "description": "In the summer of 1983, a 17-year-old Elio spends his days in his family's villa in Italy. One day Oliver, a graduate student, arrives to assist Elio's father, a professor of Greco-Roman culture. Soon, Elio and Oliver discover a summer that will alter their lives forever.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt5726616.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/4Xh2a1WeTp6b8Ksvug0pAMbX3dT.jpg",
+      "runtime": "132 min"
     },
     {
       "id": "tt1392214",
@@ -1110,6 +1126,22 @@
       "runtime": "141 min"
     },
     {
+      "id": "tt3460252",
+      "type": "movie",
+      "name": "The Hateful Eight",
+      "releaseInfo": "2015",
+      "genres": [
+        "Drama",
+        "Mystery",
+        "Western"
+      ],
+      "description": "Bounty hunters seek shelter from a raging blizzard and get caught up in a plot of betrayal and deception.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt3460252.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/7gfDVfaw0VaIkUGiEH13o3TIC7A.jpg",
+      "runtime": "188 min"
+    },
+    {
       "id": "tt2872718",
       "type": "movie",
       "name": "Nightcrawler",
@@ -1160,21 +1192,20 @@
       "runtime": "144 min"
     },
     {
-      "id": "tt1690953",
+      "id": "tt0770828",
       "type": "movie",
-      "name": "Despicable Me 2",
+      "name": "Man of Steel",
       "releaseInfo": "2013",
       "genres": [
-        "Animation",
-        "Comedy",
-        "Family",
+        "Action",
+        "Adventure",
         "Science Fiction"
       ],
-      "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1690953.jpg?fallback=true",
+      "description": "A young boy learns that he has extraordinary powers and is not of this earth. As a young man, he journeys to discover where he came from and what he was sent here to do. But the hero in him must emerge if he is to save the world from annihilation and become the symbol of hope for all mankind.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt0770828.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/uD267eSiACfWLxp47t3gYymOQRj.jpg",
-      "runtime": "98 min"
+      "background": "https://image.tmdb.org/t/p/original/69EFgWWPFWbRNHmQgYdSnyJ94Ge.jpg",
+      "runtime": "143 min"
     },
     {
       "id": "tt1981115",
@@ -1256,6 +1287,24 @@
       "runtime": "143 min"
     },
     {
+      "id": "tt1490017",
+      "type": "movie",
+      "name": "The Lego Movie",
+      "releaseInfo": "2014",
+      "genres": [
+        "Animation",
+        "Family",
+        "Adventure",
+        "Comedy",
+        "Fantasy"
+      ],
+      "description": "An ordinary Lego mini-figure, mistakenly thought to be the extraordinary MasterBuilder, is recruited to join a quest to stop an evil Lego tyrant from conquering the universe.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1490017.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/6gI1dAkOaUQ6659OdRPsTLlsem5.jpg",
+      "runtime": "100 min"
+    },
+    {
       "id": "tt1570728",
       "type": "movie",
       "name": "Crazy, Stupid, Love.",
@@ -1270,6 +1319,23 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/vyrCniZsrXZAW08eECKIp1BMLPh.jpg",
       "runtime": "118 min"
+    },
+    {
+      "id": "tt1690953",
+      "type": "movie",
+      "name": "Despicable Me 2",
+      "releaseInfo": "2013",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Family",
+        "Science Fiction"
+      ],
+      "description": "Gru is recruited by the Anti-Villain League to help deal with a powerful new super criminal.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1690953.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/uD267eSiACfWLxp47t3gYymOQRj.jpg",
+      "runtime": "98 min"
     },
     {
       "id": "tt1981677",
@@ -1350,22 +1416,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/xXhta1NIKn09IXy0mfp68cabdWS.jpg",
       "runtime": "100 min"
-    },
-    {
-      "id": "tt2975590",
-      "type": "movie",
-      "name": "Batman v Superman: Dawn of Justice",
-      "releaseInfo": "2016",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "Fearing the actions of a god-like Super Hero left unchecked, Gotham City\u2019s own formidable, forceful vigilante takes on Metropolis\u2019s most revered, modern-day savior, while the world wrestles with what sort of hero it really needs. And with Batman and Superman at war with one another, a new threat quickly arises, putting mankind in greater danger than it\u2019s ever known before.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2975590.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/5fX1oSGuYdKgwWmUTAN5MNSQGzr.jpg",
-      "runtime": "152 min"
     },
     {
       "id": "tt1661199",
@@ -1559,52 +1609,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/p5HKeRbNRTZL2tvFhmXF8oVL1y6.jpg",
       "runtime": "109 min"
-    },
-    {
-      "id": "tt1262416",
-      "type": "movie",
-      "name": "Scream 4",
-      "releaseInfo": "2011",
-      "genres": [
-        "Horror",
-        "Mystery"
-      ],
-      "description": "Fifteen years after the original Woodsboro murders, Sidney Prescott returns home to promote her new book about surviving trauma, only for a new Ghostface killer to emerge, targeting a new group of teens.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1262416.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/c5EmNhLQsTTKAyUHULnKYQjlloz.jpg",
-      "runtime": "111 min"
-    },
-    {
-      "id": "tt2554274",
-      "type": "movie",
-      "name": "Crimson Peak",
-      "releaseInfo": "2015",
-      "genres": [
-        "Horror",
-        "Romance"
-      ],
-      "description": "In the aftermath of a family tragedy, an aspiring author is torn between love for her childhood friend and the temptation of a mysterious outsider. Trying to escape the ghosts of her past, she is swept away to a house that breathes, bleeds\u2026 and remembers.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2554274.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/xXhuRXar7BfPUG7rog0C6pgLZlh.jpg",
-      "runtime": "119 min"
-    },
-    {
-      "id": "tt2381941",
-      "type": "movie",
-      "name": "Focus",
-      "releaseInfo": "2015",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "Nicky, an accomplished con artist, gets romantically involved with his disciple Jess but later ends their relationship. Years later, she returns as a femme fatale to spoil his plans.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2381941.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/cWWM1TTGnOoglZKLpVERGtQ6HJ4.jpg",
-      "runtime": "105 min"
     }
   ]
 }
