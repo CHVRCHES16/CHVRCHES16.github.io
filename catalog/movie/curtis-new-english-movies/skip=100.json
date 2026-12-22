@@ -1,6 +1,105 @@
 {
   "metas": [
     {
+      "id": "tt46075976",
+      "type": "movie",
+      "name": "My Christmas Cowboy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "description": "When a disgraced TV host returns to his Texas hometown for Christmas, he reconnects with a former college crush while preparing to host a holiday event at her family's ranch.",
+      "background": "https://live.metahub.space/background/medium/tt46075976/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46075976/img",
+      "imdbRating": "6.1",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46075976.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38060517",
+      "type": "movie",
+      "name": "God with Us",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "In an urban Maryland neighborhood, virginal Mary Anne Thomas and her boyfriend Joseph 'Junie' Love find their lives turned upside down when Mary discovers she\u2019s miraculously pregnant without ever being with a man. As disbelief, danger, and divine destiny converge, their love is tested in a community desperate for hope.",
+      "background": "https://live.metahub.space/background/medium/tt38060517/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38060517/img",
+      "imdbRating": "7.9",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38060517.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38213251",
+      "type": "movie",
+      "name": "Heartland",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Former country star Misty Jones leaves seclusion to search for her missing niece, an emerging musician, in Nashville. Her investigation exposes dark secrets and forces her to face her own past.",
+      "background": "https://images.metahub.space/background/medium/tt38213251/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38213251/img",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38213251.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38040871",
+      "type": "movie",
+      "name": "Drink Coffee, Talk Fast: A Documentary About Gilmore Girls",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Cast, crew, and fans trace the making of Gilmore Girls and the enduring pull of Stars Hollow, revealing how its stories shaped lives and connected generations.",
+      "background": "https://live.metahub.space/background/medium/tt38040871/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38040871/img",
+      "imdbRating": "8.0",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38040871.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34385689",
+      "type": "movie",
+      "name": "Paper Tiger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
+      "background": "https://images.metahub.space/background/medium/tt34385689/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
+      "imdbRating": "6.9",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38258118",
+      "type": "movie",
+      "name": "Best Pancakes in the County",
+      "releaseInfo": "2027",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A cunning criminal returns to his remote diner after a botched FBI heist, where rival assassins, corrupt agents, and an underestimated waitress collide in a deadly confrontation.",
+      "background": "https://images.metahub.space/background/medium/tt38258118/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38258118/img",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38258118.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt37675123",
       "type": "movie",
       "name": "Allen",
@@ -27,7 +126,7 @@
       "description": "A \u201ccanceled\u201d theater director summons a troupe of conservative actors to an abandoned cabin in rural Georgia to plot revenge on the Atlanta theater community with a musical retelling of the 1692 Salem witch trials.",
       "background": "https://live.metahub.space/background/medium/tt35877960/img",
       "logo": "https://live.metahub.space/logo/medium/tt35877960/img",
-      "imdbRating": "7.6",
+      "imdbRating": "7.2",
       "runtime": "83 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35877960.jpg?fallback=true",
       "posterShape": "poster"
@@ -44,7 +143,7 @@
       "description": "Home for the holidays, Adam longs for the magic of his childhood. Amid the chaos of the annual Foxhall Village Christmas party, he dodges relatives, evades the political turmoil, and-surprise!-falls for his childhood friend.",
       "background": "https://live.metahub.space/background/medium/tt33320831/img",
       "logo": "https://live.metahub.space/logo/medium/tt33320831/img",
-      "imdbRating": "6.0",
+      "imdbRating": "5.7",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33320831.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -60,7 +159,7 @@
       "description": "Rap icon D.A. Mann is murdered at the height of his fame and returns from the dead three decades later after forging a dark pact with a blood demon and unleashes a wave of supernatural retribution wielding a cursed boombox in this dark action fantasy.",
       "background": "https://live.metahub.space/background/medium/tt39397627/img",
       "logo": "https://live.metahub.space/logo/medium/tt39397627/img",
-      "imdbRating": "9.1",
+      "imdbRating": "8.9",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39397627.jpg?fallback=true",
       "posterShape": "poster"
@@ -130,7 +229,7 @@
       "description": "A lonely man's quiet winter routine hides a string of killings that spiral out of control when his dark double urges him toward madness.",
       "background": "https://live.metahub.space/background/medium/tt39125559/img",
       "logo": "https://live.metahub.space/logo/medium/tt39125559/img",
-      "imdbRating": "5.6",
+      "imdbRating": "5.4",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39125559.jpg?fallback=true",
       "posterShape": "poster"
@@ -247,7 +346,7 @@
       "description": "Though a years-ago rift following their mother's passing has pulled the sisters apart, Heidi and Sophie share is a deep love for their father, Ed. As they work together to prepare Ed for the dating world in the hope he'll find someone special in time for the holiday, they each go on their own journeys that bring them unexpected joy, love and peace for Christmas.",
       "background": "https://live.metahub.space/background/medium/tt46075510/img",
       "logo": "https://live.metahub.space/logo/medium/tt46075510/img",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46075510.jpg?fallback=true",
       "posterShape": "poster"
@@ -280,7 +379,7 @@
       "description": "When a driven Wall Street executive and a down-to-earth Christmas-tree salesman cross paths, their lives collide. Four years later, fate knocks on her door. Amid city lights and second chances, the two strangers discover love finds its way home in this holiday romantic drama.",
       "background": "https://live.metahub.space/background/medium/tt35622641/img",
       "logo": "https://live.metahub.space/logo/medium/tt35622641/img",
-      "imdbRating": "5.5",
+      "imdbRating": "5.2",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35622641.jpg?fallback=true",
       "posterShape": "poster"
@@ -298,7 +397,7 @@
       "description": "Sarah, a nurse and single mom, is struggling to buy the home her family loves before Christmas. Her new landlord holds the deed, her kids hold his attention, and this Christmas, everyone stands to lose something they didn't expect to want.",
       "background": "https://live.metahub.space/background/medium/tt39044960/img",
       "logo": "https://live.metahub.space/logo/medium/tt39044960/img",
-      "imdbRating": "8.2",
+      "imdbRating": "7.7",
       "runtime": "81 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39044960.jpg?fallback=true",
       "posterShape": "poster"
@@ -333,7 +432,7 @@
       "description": "A protective mother discovers a wealthy, older woman is showering her young son with gifts and money. As she sets out to expose her, she discovers the woman's obsession with her son is far more dangerous than she ever could have imagined.",
       "background": "https://live.metahub.space/background/medium/tt49735612/img",
       "logo": "https://live.metahub.space/logo/medium/tt49735612/img",
-      "imdbRating": "5.3",
+      "imdbRating": "5.4",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49735612.jpg?fallback=true",
       "posterShape": "poster"
@@ -380,10 +479,9 @@
       "genres": [
         "Comedy"
       ],
-      "description": "An amateur production of A Christmas Carol at a retirement home is reluctantly directed by a reclusive man on community service.",
-      "background": "https://live.metahub.space/background/medium/tt19499670/img",
-      "logo": "https://live.metahub.space/logo/medium/tt19499670/img",
-      "imdbRating": "6.9",
+      "description": "Aubrey Flint navigates family relationships and unexpected love during the holiday season, as magical moments unfold and bring everyone closer together.",
+      "background": "https://images.metahub.space/background/medium/tt19499670/img",
+      "logo": "https://images.metahub.space/logo/medium/tt19499670/img",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt19499670.jpg?fallback=true",
       "posterShape": "poster"
@@ -397,11 +495,11 @@
         "Drama",
         "Comedy"
       ],
-      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "description": "In 2002 Arkansas, Callie and Minnie\u2019s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie\u2019s mother.",
       "background": "https://live.metahub.space/background/medium/tt13652154/img",
       "logo": "https://live.metahub.space/logo/medium/tt13652154/img",
-      "imdbRating": "7.8",
-      "runtime": "121 min",
+      "imdbRating": "7.9",
+      "runtime": "120 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13652154.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -466,7 +564,7 @@
       "description": "While visiting her family, Eva is introduced to her mother\u2019s new partner, Lucian. When the group play Lucian\u2019s mysterious old board game for the first time, they begin to believe it has summoned a demonic entity that punishes those who have committed terrible sins. After a series of terrifying encounters, the players begin going missing one by one. Eva soon realizes the game is more deadly than she could ever have imagined.",
       "background": "https://live.metahub.space/background/medium/tt37599451/img",
       "logo": "https://live.metahub.space/logo/medium/tt37599451/img",
-      "imdbRating": "4.6",
+      "imdbRating": "3.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37599451.jpg?fallback=true",
       "posterShape": "poster"
@@ -482,7 +580,7 @@
       "description": "This feature-length documentary traces the meteoric rise of one of the most talented, accomplished, and polarizing athletes of America's most popular sport and examines his role as the preeminent \"prima donna\" wide receiver of his era, while catching up with Owens in present-day to see how he is evolving and discovering a new personal path forward.",
       "background": "https://live.metahub.space/background/medium/tt36939482/img",
       "logo": "https://live.metahub.space/logo/medium/tt36939482/img",
-      "imdbRating": "6.7",
+      "imdbRating": "6.6",
       "runtime": "103 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36939482.jpg?fallback=true",
       "posterShape": "poster"
@@ -498,7 +596,7 @@
       "description": "After the death of his estranged father, a struggling screenwriter returns to his small hometown and discovers that stepping inside his father's old diner transports him back to the 1950s, where he meets the younger version of the man he never truly knew. As he forms an unexpected bond with his father and brings the woman he loves into the diner's magic, he begins to understand the quiet sacrifices, love, and legacy that shaped both his family and the town. Faced with losing the diner forever, he must choose between returning to his old life or staying to preserve the place-and the purpose-that finally brought him home.",
       "background": "https://live.metahub.space/background/medium/tt41050820/img",
       "logo": "https://live.metahub.space/logo/medium/tt41050820/img",
-      "imdbRating": "8.3",
+      "imdbRating": "7.9",
       "runtime": "81 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41050820.jpg?fallback=true",
       "posterShape": "poster"
@@ -529,7 +627,7 @@
       "description": "An aspiring author gets more than she bargained for when she writes an article for the local paper about her small town\u2019s dark history, prompting unwanted speculation on what monsters may lie within.",
       "background": "https://live.metahub.space/background/medium/tt37808582/img",
       "logo": "https://live.metahub.space/logo/medium/tt37808582/img",
-      "imdbRating": "6.5",
+      "imdbRating": "6.3",
       "runtime": "118 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37808582.jpg?fallback=true",
       "posterShape": "poster"
@@ -560,6 +658,7 @@
       "description": "Christmas in the Hood follows two struggling friends who believe their luck has finally changed when they stumble upon a large sum of money. Eager to escape their financial hardships, they quickly spend it - only to discover the cash belongs to a powerful drug lord. With Christmas fast approaching, the pair are thrown into a frantic and hilarious race to repay money that's already gone. As pressure mounts and danger closes in, they must rely on their friendship and wits to survive the holiday season - and the consequences of their choices.",
       "background": "https://live.metahub.space/background/medium/tt39928518/img",
       "logo": "https://live.metahub.space/logo/medium/tt39928518/img",
+      "imdbRating": "6.4",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39928518.jpg?fallback=true",
       "posterShape": "poster"
@@ -593,7 +692,7 @@
       "description": "Hitman Hank Carter is trying to save his marriage with the perfect family Christmas. Unfortunately for him, a hit has been put on his head \u2014 and a gang of festive bounty hunters will stop at nothing to collect the payday.",
       "background": "https://live.metahub.space/background/medium/tt34378341/img",
       "logo": "https://live.metahub.space/logo/medium/tt34378341/img",
-      "imdbRating": "4.5",
+      "imdbRating": "4.8",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34378341.jpg?fallback=true",
       "posterShape": "poster"
@@ -603,8 +702,16 @@
       "type": "movie",
       "name": "A Proper Christmas",
       "releaseInfo": "2026",
-      "description": "When her beloved British grandmother Iris arrives just in time for Christmas, Nora, a warm-hearted small-town schoolteacher and devoted single mom, finds her carefully ordered life beginning to shift in ways she never anticipated....",
-      "imdbRating": "7.8",
+      "genres": [
+        "TV Movie",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "When her beloved British grandmother Iris arrives just in time for Christmas, Nora, a warm-hearted small-town schoolteacher and devoted single mom, finds her carefully ordered life beginning to shift in ways she never anticipated. Settling into their cozy coastal Southern town, Iris brings with her six generations of family Christmas ornaments, an arsenal of proper British recipes, and an unmistakable talent for gentle meddling.",
+      "background": "https://live.metahub.space/background/medium/tt39602716/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39602716/img",
+      "imdbRating": "6.1",
+      "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39602716.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -635,7 +742,7 @@
       "description": "When chef Emily Parker takes a job at Verdonia's royal palace for Christmas, she begins a romance with the castle's handyman Nick. But she doesn't know he's really Prince Nicholas and that his parents already have a bride picked for him.",
       "background": "https://live.metahub.space/background/medium/tt37345055/img",
       "logo": "https://live.metahub.space/logo/medium/tt37345055/img",
-      "imdbRating": "5.4",
+      "imdbRating": "5.3",
       "runtime": "82 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37345055.jpg?fallback=true",
       "posterShape": "poster"
@@ -670,7 +777,7 @@
       "description": "When a wealthy family loses everything before the holidays, their world falls apart \u2014 but in the chaos, they discover the true meaning of Christmas.",
       "background": "https://live.metahub.space/background/medium/tt36445151/img",
       "logo": "https://live.metahub.space/logo/medium/tt36445151/img",
-      "imdbRating": "4.6",
+      "imdbRating": "4.9",
       "runtime": "88 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36445151.jpg?fallback=true",
       "posterShape": "poster"
@@ -687,7 +794,7 @@
       "description": "After waking from a sleepwalking episode to find her best friend murdered and a bloody knife in her hand, a small-town writer must prove her innocence despite having no memory of the night.",
       "background": "https://live.metahub.space/background/medium/tt44112858/img",
       "logo": "https://live.metahub.space/logo/medium/tt44112858/img",
-      "imdbRating": "6.9",
+      "imdbRating": "7.0",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44112858.jpg?fallback=true",
       "posterShape": "poster"
@@ -705,7 +812,7 @@
       "description": "Seeking a buyer for her family\u2019s antique store this Christmas, tech guru Delphia butts heads with history buff Keenan, who wants to buy it. But when she discovers a mystery in the store\u2019s famous Christmas Dollhouse, he\u2019s the only one who can help her solve it.",
       "background": "https://live.metahub.space/background/medium/tt39696743/img",
       "logo": "https://live.metahub.space/logo/medium/tt39696743/img",
-      "imdbRating": "5.9",
+      "imdbRating": "6.1",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39696743.jpg?fallback=true",
       "posterShape": "poster"
@@ -722,7 +829,7 @@
       "description": "Hannah Norton moves to Mistletoe Valley for the holidays to work at the post office alongside her best friend from college. She discovers that the post office is full of undeliverable mail, including several love letters from the same man. Hannah sets out to solve the mystery - with the help of Ford Montgomery, a DJ at a local radio station.",
       "background": "https://live.metahub.space/background/medium/tt50880016/img",
       "logo": "https://live.metahub.space/logo/medium/tt50880016/img",
-      "imdbRating": "5.8",
+      "imdbRating": "5.7",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50880016.jpg?fallback=true",
       "posterShape": "poster"
@@ -739,7 +846,7 @@
       "description": "Marie helps her family's Copenhagen inn at Christmas when Ryan arrives, and she mistakes him for a travel writer. She curates a tour in search of hygge and the two find a connection as well.",
       "background": "https://live.metahub.space/background/medium/tt46066911/img",
       "logo": "https://live.metahub.space/logo/medium/tt46066911/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46066911.jpg?fallback=true",
       "posterShape": "poster"
@@ -757,7 +864,7 @@
       "description": "When ambitious assistant Lindsay must track down the season\u2019s most sought-after toy to land a long-awaited promotion, she teams up with handsome widowed dad Erik on the same quest for his daughter. But as their practical mission turns into a heartwarming holiday journey, she\u2019s forced to choose between the career she\u2019s always chased and the unexpected joy of love, family, and Christmas magic!",
       "background": "https://live.metahub.space/background/medium/tt40646612/img",
       "logo": "https://live.metahub.space/logo/medium/tt40646612/img",
-      "imdbRating": "6.0",
+      "imdbRating": "6.2",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40646612.jpg?fallback=true",
       "posterShape": "poster"
@@ -773,7 +880,7 @@
       "description": "When a complacent young bartender living in small-town Maine agrees to model for a existentially floundering painter on an artist's retreat, both women must confront their preconceptions of what makes a good life.",
       "background": "https://live.metahub.space/background/medium/tt21275854/img",
       "logo": "https://live.metahub.space/logo/medium/tt21275854/img",
-      "imdbRating": "5.5",
+      "imdbRating": "5.3",
       "runtime": "82 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21275854.jpg?fallback=true",
       "posterShape": "poster"
@@ -807,7 +914,7 @@
       "description": "A single mother finds unexpected romance while helping her daughter connect with a Santa-like resident at a retirement community.",
       "background": "https://live.metahub.space/background/medium/tt43749818/img",
       "logo": "https://live.metahub.space/logo/medium/tt43749818/img",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43749818.jpg?fallback=true",
       "posterShape": "poster"
@@ -856,7 +963,7 @@
       "description": "In an isolated house, a father and his son discover a painting that seems disturbingly alive. When their darkest nightmares begin bleeding into reality, a sinister presence emerges from the canvas, feeding on buried trauma and forgotten memories.",
       "background": "https://live.metahub.space/background/medium/tt39773403/img",
       "logo": "https://live.metahub.space/logo/medium/tt39773403/img",
-      "imdbRating": "3.8",
+      "imdbRating": "3.9",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39773403.jpg?fallback=true",
       "posterShape": "poster"
@@ -890,7 +997,7 @@
       "description": "After relocating to a new town, Julie uses pieces inherited from her late grandmother to create a beautiful Christmas Eve dinner table for eight, trusting that the right guests will find their way to it. As she befriends her neighbor Mark and his young daughter, her holiday plans seem complete, but with only three seats filled, Julie must rely on a series of small Christmas miracles to bring her dream holiday table to life.",
       "background": "https://live.metahub.space/background/medium/tt43636041/img",
       "logo": "https://live.metahub.space/logo/medium/tt43636041/img",
-      "imdbRating": "6.8",
+      "imdbRating": "6.7",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43636041.jpg?fallback=true",
       "posterShape": "poster"
@@ -922,7 +1029,7 @@
       "description": "A horror take on the classic tale. When cruel businessman Ebenezer Scrooge is visited by ghosts on Christmas Eve, he will have to decide whether to heed their warning to change for the better or remain cold-hearted and merciless.",
       "background": "https://live.metahub.space/background/medium/tt44071505/img",
       "logo": "https://live.metahub.space/logo/medium/tt44071505/img",
-      "imdbRating": "4.4",
+      "imdbRating": "3.6",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44071505.jpg?fallback=true",
       "posterShape": "poster"
@@ -974,7 +1081,7 @@
       "description": "To win back his wife, Christmas-obsessed Ralph concocts a crazy plan to kidnap the washed-up child star of his favorite Christmas movie. His scheme goes awry and spirals darkly out of control in an outrageous dark comedy with a horror twist that reveals two sides of one very desperate man determined to have his \"Perfekt Christmas,\" no matter what - even if it lands him on the Naughty List.",
       "background": "https://live.metahub.space/background/medium/tt30218528/img",
       "logo": "https://live.metahub.space/logo/medium/tt30218528/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.0",
       "runtime": "119 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30218528.jpg?fallback=true",
       "posterShape": "poster"
@@ -1018,7 +1125,7 @@
       "description": "The foundations of Grayson Manor are shaken when an accident leaves Boyd Grayson handless and his mother invests in radical new technology to help him.",
       "background": "https://live.metahub.space/background/medium/tt32767134/img",
       "logo": "https://live.metahub.space/logo/medium/tt32767134/img",
-      "imdbRating": "5.4",
+      "imdbRating": "5.3",
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32767134.jpg?fallback=true",
       "posterShape": "poster"
@@ -1085,7 +1192,7 @@
       "description": "93-year-old documentarian Chris Hesse\u2014personal cinematographer to forgotten African icon Kwame Nkrumah\u2014races against blindness and time to rescue and repatriate a secret trove of over 1,300 films that captured the birth of African independence in the fifties and sixties. Yet unseen by the public, these films may not only rewrite Ghanaian and African history\u2014but world history itself.",
       "background": "https://live.metahub.space/background/medium/tt37815334/img",
       "logo": "https://live.metahub.space/logo/medium/tt37815334/img",
-      "imdbRating": "6.9",
+      "imdbRating": "6.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37815334.jpg?fallback=true",
       "posterShape": "poster"
@@ -1118,7 +1225,7 @@
       "description": "When a straightlaced young woman moves into a chic bungalow in the Hollywood Hills she imagines nothing but raging parties and romance in her future. But Sandra's new dream house quickly becomes a den of horrors after she discovers her landlords are ancient vampires and her first party guests are the victims of a bloody massacre. As the night grows more sinister and twisted, Sandra unearths the most terrifying secret of all.",
       "background": "https://live.metahub.space/background/medium/tt14374794/img",
       "logo": "https://live.metahub.space/logo/medium/tt14374794/img",
-      "imdbRating": "2.6",
+      "imdbRating": "2.5",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14374794.jpg?fallback=true",
       "posterShape": "poster"
@@ -1201,7 +1308,7 @@
       "description": "Set against the backdrop of the relentless pursuit of stardom in Tinseltown, \u2018Sticky\u2019 delves deep into the lives of three intertwined souls, each grappling with their own demons amidst the whirlwind of love, manipulation, and the chilling realization that in Hollywood, the line between obsession and rejection is dangerously thin.",
       "background": "https://live.metahub.space/background/medium/tt10118256/img",
       "logo": "https://live.metahub.space/logo/medium/tt10118256/img",
-      "imdbRating": "7.7",
+      "imdbRating": "7.8",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10118256.jpg?fallback=true",
       "posterShape": "poster"
@@ -1237,7 +1344,7 @@
       "description": "When Rob surprises Kathryn with a pre-Christmas proposal, her fear of a failed relationship sends her dashing away without giving him an answer. When Rob is in a car accident that leaves him without memories of the past year, Kathryn agrees to help trigger Rob\u2019s memory by retracing their romance and reintroducing him to the holidays.",
       "background": "https://live.metahub.space/background/medium/tt46071998/img",
       "logo": "https://live.metahub.space/logo/medium/tt46071998/img",
-      "imdbRating": "7.0",
+      "imdbRating": "6.9",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46071998.jpg?fallback=true",
       "posterShape": "poster"
@@ -1335,7 +1442,7 @@
       "description": "Four foster kids on the run find shelter in a mansion after rescuing a stray dog. When they uncover a robbery plot, they risk everything to stop it\u2014earning a second chance at family and love by Christmas",
       "background": "https://live.metahub.space/background/medium/tt45077719/img",
       "logo": "https://live.metahub.space/logo/medium/tt45077719/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.0",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45077719.jpg?fallback=true",
       "posterShape": "poster"
@@ -1352,7 +1459,7 @@
       "description": "When the ambitious of a beloved toy company faces a looming corporate takeover, she must rediscover the true meaning of the holiday with the help of the Christmas Spirits  and a charming former flame who has always believed in her  or risk losing everything she\u2019s worked so hard to build.",
       "background": "https://live.metahub.space/background/medium/tt39140891/img",
       "logo": "https://live.metahub.space/logo/medium/tt39140891/img",
-      "imdbRating": "6.4",
+      "imdbRating": "6.3",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39140891.jpg?fallback=true",
       "posterShape": "poster"
@@ -1368,7 +1475,7 @@
       "description": "When a mother's sudden mental illness pushes a father and son to their breaking point, ten-year-old Junior refuses to lose hope. Finding strength in friendship, Junior and his friends each navigate their own family struggles with courage, heart and an unbreakable bond. A heartwarming and triumphant story filled with faith, love, hope and redemption, proving that through prayer and unwavering perseverance, healing always finds its way in.",
       "background": "https://live.metahub.space/background/medium/tt43599166/img",
       "logo": "https://live.metahub.space/logo/medium/tt43599166/img",
-      "imdbRating": "7.7",
+      "imdbRating": "7.9",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43599166.jpg?fallback=true",
       "posterShape": "poster"
@@ -1385,7 +1492,7 @@
       "description": "When Tina's teenage daughter doesn't return home from a sleepover with her closest friends, she goes on a frantic hunt to find her before it's too late. In the process, she unravels dark secrets of a forbidden romance and a tryst among BFFs.",
       "background": "https://live.metahub.space/background/medium/tt39524091/img",
       "logo": "https://live.metahub.space/logo/medium/tt39524091/img",
-      "imdbRating": "5.5",
+      "imdbRating": "5.4",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39524091.jpg?fallback=true",
       "posterShape": "poster"
@@ -1435,7 +1542,7 @@
       "description": "A celebration of the artist, songwriter, entertainer, humanitarian and entrepreneur whose music and generosity carried her from the mountains of east Tennessee into the hearts of generations around the world.",
       "background": "https://live.metahub.space/background/medium/tt46078866/img",
       "logo": "https://live.metahub.space/logo/medium/tt46078866/img",
-      "imdbRating": "8.7",
+      "imdbRating": "8.5",
       "runtime": "120 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46078866.jpg?fallback=true",
       "posterShape": "poster"
@@ -1500,7 +1607,7 @@
       "description": "A couple travel to a remote hotel hoping to repair their relationship, only to discover that the mysterious owner is hiding a deadly secret involving his hungry pet shark, Cinnamon.",
       "background": "https://live.metahub.space/background/medium/tt39291785/img",
       "logo": "https://live.metahub.space/logo/medium/tt39291785/img",
-      "imdbRating": "5.3",
+      "imdbRating": "6.0",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39291785.jpg?fallback=true",
       "posterShape": "poster"
@@ -1516,7 +1623,7 @@
       "description": "Undercover filming of senior Reform politicians and officials working at its UK headquarters, and politicians campaigning for the party across Britain.",
       "background": "https://live.metahub.space/background/medium/tt49487273/img",
       "logo": "https://live.metahub.space/logo/medium/tt49487273/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.1",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49487273.jpg?fallback=true",
       "posterShape": "poster"
@@ -1553,107 +1660,6 @@
       "imdbRating": "5.8",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46070651.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43622611",
-      "type": "movie",
-      "name": "A Christmas Ornament to Remember",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "A big city veterinarian rushes home to help her family recover from a devastating storm and save the tree lighting, but finds her mission complicated when a mysterious Christmas ornament arrives and sets her back on a path back to love.",
-      "background": "https://live.metahub.space/background/medium/tt43622611/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43622611/img",
-      "imdbRating": "5.9",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43622611.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42916727",
-      "type": "movie",
-      "name": "Sins of an Amish Husband",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "Sarah is a devout Amish woman who suspects foul play after her sister, Ida, dies in a mysterious barn fire. Driven to protect her young nephew, Sarah begins investigating her brother-in-law.",
-      "background": "https://live.metahub.space/background/medium/tt42916727/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42916727/img",
-      "imdbRating": "6.3",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42916727.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43662087",
-      "type": "movie",
-      "name": "Holiday Touchdown: A Bears Love Story",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "A Chicago firefighter seeks media coverage for his grandmother's 500th Bears game attendance. When a reporter is assigned to the story, romance develops between them.",
-      "background": "https://images.metahub.space/background/medium/tt43662087/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43662087/img",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43662087.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41835771",
-      "type": "movie",
-      "name": "Silver Bells at Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "In Comfort, Kentucky, Ginny Nolan tries to keep her family's Christmas shop afloat as coffee-chain owner Nick Day offers to buy it. Meanwhile, Ginny's ex-flame and former songwriting partner Tyler Benton returns to town, seeking her help.",
-      "background": "https://live.metahub.space/background/medium/tt41835771/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41835771/img",
-      "imdbRating": "6.2",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41835771.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt49367282",
-      "type": "movie",
-      "name": "Long Game: The Bernie Sanders Effect",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "History"
-      ],
-      "description": "Ahead of the 2026 midterm elections, MS NOW Senior Contributing Editor Michele Norris takes an in-depth look at the groundbreaking career and burgeoning influence of Sen. Bernie Sanders. Through exclusive sit-down interviews with Sanders, Rep. Alexandria Ocasio-Cortez, and New York City Mayor Zohran Mamdani, Norris explores the Senator\u2019s role in shaping a new generation of candidates and political leaders who are redefining the Democratic Party.",
-      "background": "https://live.metahub.space/background/medium/tt49367282/img",
-      "logo": "https://live.metahub.space/logo/medium/tt49367282/img",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49367282.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46068382",
-      "type": "movie",
-      "name": "Psycho Side Chick",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "After being dumped by her married lover, a crazed woman fights to win him back and will get rid of anyone who stands in her way.",
-      "background": "https://live.metahub.space/background/medium/tt46068382/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46068382/img",
-      "imdbRating": "6.1",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46068382.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
