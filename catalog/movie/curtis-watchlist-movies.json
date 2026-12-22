@@ -45,7 +45,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt46665146/img",
       "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "runtime": "116 min"
     },
     {
@@ -108,7 +108,8 @@
       "description": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9077514.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt9077514/img",
-      "logo": "https://live.metahub.space/logo/medium/tt9077514/img"
+      "logo": "https://live.metahub.space/logo/medium/tt9077514/img",
+      "runtime": "120 min"
     },
     {
       "id": "tt32492552",
