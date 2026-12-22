@@ -1,6 +1,6 @@
 {
   "id": "ca.curtis.watchlist",
-  "version": "1.6.15",
+  "version": "1.6.16",
   "name": "Curtis's Watchlist",
   "description": "Personal watchlist and recommendation catalogues maintained by Fawkes. Catalogue only; metadata and streams come from your other addons via IMDb IDs.",
   "resources": [
@@ -67,7 +67,7 @@
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Romantic Comedies to Fall in Love With",
+      "name": "Zombie Outbreaks",
       "extra": [
         {
           "name": "skip"
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Supernatural Horror",
+      "name": "Alien Invasions",
       "extra": [
         {
           "name": "skip"
@@ -87,7 +87,7 @@
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Nightmares Await",
+      "name": "Romantic Dramas",
       "extra": [
         {
           "name": "skip"
