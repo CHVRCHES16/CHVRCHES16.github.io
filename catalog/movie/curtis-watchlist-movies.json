@@ -29,7 +29,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675558.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt35675558/img",
       "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "runtime": "91 min"
     },
     {
@@ -47,6 +47,23 @@
       "logo": "https://live.metahub.space/logo/medium/tt40047746/img",
       "imdbRating": "8.1",
       "runtime": "112 min"
+    },
+    {
+      "id": "tt34385135",
+      "type": "movie",
+      "name": "Colony",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Professor Se Jeong attends a biotech conference that spirals into catastrophe when a rapidly mutating virus is unleashed; as the infected transform, authorities seal off the building. Korean zombie thriller from Train to Busan director Yeon Sang-ho, starring Jun Ji-hyun, Koo Kyo-hwan and Ji Chang-wook.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385135.jpg?fallback=true",
+      "background": "https://images.metahub.space/background/medium/tt34385135/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34385135/img",
+      "imdbRating": "6.5",
+      "runtime": "123 min"
     },
     {
       "id": "tt15284556",
