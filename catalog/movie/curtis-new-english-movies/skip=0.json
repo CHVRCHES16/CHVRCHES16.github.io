@@ -120,12 +120,14 @@
       "name": "After the Silence",
       "releaseInfo": "2026",
       "genres": [
+        "Crime",
         "Mystery",
         "Thriller"
       ],
-      "description": "When his sister vanishes without a trace, a former true-crime podcaster returns to rural New England and finds himself locked in a dangerous game with a powerful man and drawn to a grieving widow who may be his only ally.",
-      "background": "https://live.metahub.space/background/medium/tt32637236/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32637236/img",
+      "description": "When his sister disappears without a trace, Ethan Walker (D\u00f3nall \u00d3 H\u00e9alai), a former true-crime podcaster who burned too many bridges chasing the truth returns to his cold New England hometown. What begins as a search for answers ...",
+      "background": "https://images.metahub.space/background/medium/tt32637236/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32637236/img",
+      "imdbRating": "5.9",
       "runtime": "99 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32637236.jpg?fallback=true",
       "posterShape": "poster"
