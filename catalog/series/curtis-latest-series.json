@@ -171,19 +171,6 @@
       "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
     },
     {
-      "id": "tt43681696",
-      "type": "series",
-      "name": "Taken: Natalee Holloway",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43681696.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg"
-    },
-    {
       "id": "tt15715850",
       "type": "series",
       "name": "The Greatest",
@@ -195,6 +182,19 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15715850.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg"
+    },
+    {
+      "id": "tt43681696",
+      "type": "series",
+      "name": "Taken: Natalee Holloway",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43681696.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg"
     },
     {
       "id": "tt39957390",
@@ -766,6 +766,20 @@
       "background": "https://image.tmdb.org/t/p/original/pSFJys8tIv7mll6Fv1LqMbrWxLt.jpg"
     },
     {
+      "id": "tt37788031",
+      "type": "series",
+      "name": "Ann Droid",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "It\u2019s Sue\u2019s worst nightmare - an overly attentive, socially inept, second-hand robot carer. But maybe this droid has its uses...",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37788031.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/deUtNgB5zf7uyAzH7BbkRHF2S80.jpg",
+      "runtime": "29 min"
+    },
+    {
       "id": "tt27550719",
       "type": "series",
       "name": "The Hawk",
@@ -1073,31 +1087,17 @@
       "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
     },
     {
-      "id": "tt41508977",
+      "id": "tt39656291",
       "type": "series",
-      "name": "Hulk Hogan: Real American",
+      "name": "The Dark Wizard",
       "releaseInfo": "2026",
       "genres": [
         "Documentary"
       ],
-      "description": "Before he was Hulk Hogan, he was Terry Bollea. Uncover the man behind the legend in this unfiltered documentary featuring his very last interview.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41508977.jpg?fallback=true",
+      "description": "An unflinching portrait of Dean Potter, the world's most influential and controversial climber, base jumper and highline walker, who achieves jaw-dropping feats while battling his inner demons.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39656291.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg"
-    },
-    {
-      "id": "tt36957934",
-      "type": "series",
-      "name": "Big Mistakes",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "description": "Blackmailed into working for some very dangerous people, two deeply incapable siblings become the most disorganized duo in organized crime.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36957934.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/oGORe3yzIPBueHVHroSmsaMVKDi.jpg"
+      "background": "https://image.tmdb.org/t/p/original/7it9nEObNN6dfsJH92QlJZd2Chx.jpg"
     },
     {
       "id": "tt10970762",
@@ -1300,6 +1300,19 @@
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
     },
     {
+      "id": "tt36998986",
+      "type": "series",
+      "name": "Mr. Scorsese",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36998986.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/yvToMgv3CHs7T4yQe9EPsMgEXG3.jpg"
+    },
+    {
       "id": "tt33550053",
       "type": "series",
       "name": "9-1-1: Nashville",
@@ -1400,21 +1413,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg"
-    },
-    {
-      "id": "tt15716776",
-      "type": "series",
-      "name": "Devil May Cry",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15716776.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg"
     },
     {
       "id": "tt31510819",
