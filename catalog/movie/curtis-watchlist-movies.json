@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt46665146",
-      "type": "movie",
-      "name": "Fresh Meat",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Thirteen horror shorts from emerging filmmakers are framed by a butcher-shop story about a girl watching tales on a screen that must be fed.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46665146.jpg?fallback=true",
-      "background": "https://live.metahub.space/background/medium/tt46665146/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46665146/img",
-      "imdbRating": "6.2",
-      "runtime": "116 min"
-    },
-    {
       "id": "tt35675558",
       "type": "movie",
       "name": "The Alice Paradox",
@@ -28,7 +13,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675558.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt35675558/img",
       "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "5.9",
+      "imdbRating": "6.0",
       "runtime": "91 min"
     },
     {
