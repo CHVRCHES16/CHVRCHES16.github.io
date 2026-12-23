@@ -94,20 +94,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt39026337",
-      "type": "series",
-      "name": "Recap",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A K Period Media indie series",
-      "background": "https://live.metahub.space/background/medium/tt39026337/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39026337/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39026337.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
@@ -350,23 +336,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt50688819",
-      "type": "series",
-      "name": "Oobah: Scams for a Better Tomorrow",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Reality-TV"
-      ],
-      "description": "Oobah Butler sets his sights on the world's biggest industries and most powerful institutions.",
-      "background": "https://images.metahub.space/background/medium/tt50688819/img",
-      "logo": "https://images.metahub.space/logo/medium/tt50688819/img",
-      "imdbRating": "6.9",
-      "runtime": "31 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50688819.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt50666033",
       "type": "series",
       "name": "MELANIA the Series",
@@ -526,6 +495,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt50623990",
+      "type": "series",
+      "name": "True Tales of the Mob",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Crime"
+      ],
+      "description": "These are the real stories of life and death on the mean streets. True Tales of the Mob, hosted by musician, actor and mob aficionado Stevie Van Zandt, exposes the deadly power plays of organized crime in America.",
+      "background": "https://live.metahub.space/background/medium/tt50623990/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50623990/img",
+      "imdbRating": "7.6",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50623990.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43681696",
       "type": "series",
       "name": "Taken: Natalee Holloway",
@@ -589,18 +573,6 @@
       "imdbRating": "8.8",
       "runtime": "30 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43702986.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43703703",
-      "type": "series",
-      "name": "Pass the Salt",
-      "releaseInfo": "2026\u2013",
-      "description": "Parmiss falls for her new roomie Nava, while escaping her overbearing Iranian family. After moving out to escape her overbearing Iranian family, sheltered grad student-to-be Parmiss navigates her newfound queer identity, chaotic roommates, and her family's expectations, all while falling for her Jewish roommate, Nava.",
-      "background": "https://live.metahub.space/background/medium/tt43703703/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43703703/img",
-      "imdbRating": "8.3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43703703.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1395,7 +1367,7 @@
       "id": "tt9142920",
       "type": "series",
       "name": "High Value Target: The Hunt for Saddam",
-      "releaseInfo": "2026\u2013",
+      "releaseInfo": "2026",
       "genres": [
         "Biography",
         "Drama",
@@ -1404,6 +1376,7 @@
       "description": "The first American to interrogate Saddam Hussein slowly starts to realize that the US invasion of Iraq is not as cut and dry, nor its outlook as positive, as Washington believes.",
       "background": "https://images.metahub.space/background/medium/tt9142920/img",
       "logo": "https://images.metahub.space/logo/medium/tt9142920/img",
+      "imdbRating": "6.3",
       "runtime": "42 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9142920.jpg?fallback=true",
       "posterShape": "poster"
@@ -1574,9 +1547,41 @@
       "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
       "background": "https://images.metahub.space/background/medium/tt38128417/img",
       "logo": "https://images.metahub.space/logo/medium/tt38128417/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.1",
       "runtime": "52 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36789137",
+      "type": "series",
+      "name": "The Kevin Langue Show",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
+      "background": "https://live.metahub.space/background/medium/tt36789137/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
+      "imdbRating": "8.7",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "background": "https://live.metahub.space/background/medium/tt44842745/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
+      "imdbRating": "7.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
