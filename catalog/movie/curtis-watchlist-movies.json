@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt32358390",
+      "type": "movie",
+      "name": "The Cycle",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A daughter unravels her father's dark past after his body, missing for 36 years, is found at a horrific crime scene.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32358390.jpg?fallback=true",
+      "background": "https://images.metahub.space/background/medium/tt32358390/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32358390/img",
+      "runtime": "111 min"
+    },
+    {
       "id": "tt35675558",
       "type": "movie",
       "name": "The Alice Paradox",
@@ -13,7 +29,7 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675558.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt35675558/img",
       "logo": "https://live.metahub.space/logo/medium/tt35675558/img",
-      "imdbRating": "6.0",
+      "imdbRating": "5.9",
       "runtime": "91 min"
     },
     {
