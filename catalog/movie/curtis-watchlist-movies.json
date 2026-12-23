@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt32557122",
+      "type": "movie",
+      "name": "The Angry Birds Movie 3",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy",
+        "Family"
+      ],
+      "description": "Red is now a stay-at-home dad raising three kids with Silver, when strange geological events threaten Bird Island and the family has to save their home.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32557122.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt32557122/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32557122/img",
+      "runtime": "96 min"
+    },
+    {
       "id": "tt38077943",
       "type": "movie",
       "name": "Hexed",
@@ -106,8 +123,7 @@
       "description": "Two children discover a wood full of pools leading to other worlds. One takes them to a dead city beneath a dying sun, where they wake a queen who exterminated its population and accidentally bring her back to London.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9077514.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt9077514/img",
-      "logo": "https://live.metahub.space/logo/medium/tt9077514/img",
-      "runtime": "120 min"
+      "logo": "https://live.metahub.space/logo/medium/tt9077514/img"
     },
     {
       "id": "tt32492552",
