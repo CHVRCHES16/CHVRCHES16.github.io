@@ -1,6 +1,18 @@
 {
   "metas": [
     {
+      "id": "tt53392347",
+      "type": "series",
+      "name": "Marked",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Mystery"
+      ],
+      "description": "Three young horror creators in Ashgrove unleash a supernatural entity while filming, and must contain the mark it leaves before their recordings spread the threat. Eight-episode Tubi series created and directed by Andreas Eskander, starring Josh Kemp, Marissa Harder and Anna Kuzmin.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53392347.jpg?fallback=true"
+    },
+    {
       "id": "tt33078239",
       "type": "series",
       "name": "Eternally Yours",
