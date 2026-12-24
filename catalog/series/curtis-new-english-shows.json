@@ -207,6 +207,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt50366235",
+      "type": "series",
+      "name": "Salish's 12 Games of Christmas",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
+      "background": "https://live.metahub.space/background/medium/tt50366235/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50366235/img",
+      "imdbRating": "4.1",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50366235.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39741417",
       "type": "series",
       "name": "A Filipino Christmas",
@@ -708,21 +723,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt48356732/img",
       "imdbRating": "6.7",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48356732.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35926686",
-      "type": "series",
-      "name": "It Gets Worse",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Three best friends from college face eviction in London. As they scatter across the city, they navigate friendship, dating disasters, and adulting - all while the world crumbles around them.",
-      "background": "https://images.metahub.space/background/medium/tt35926686/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35926686/img",
-      "runtime": "25 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35926686.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
