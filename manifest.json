@@ -67,7 +67,7 @@
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Supernatural Horror",
+      "name": "Nightmares Await",
       "extra": [
         {
           "name": "skip"
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Whole New Worlds",
+      "name": "Disney & Pixar Magic",
       "extra": [
         {
           "name": "skip"
@@ -87,7 +87,7 @@
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Romantic Comedies to Fall in Love With",
+      "name": "Love & Crime",
       "extra": [
         {
           "name": "skip"
