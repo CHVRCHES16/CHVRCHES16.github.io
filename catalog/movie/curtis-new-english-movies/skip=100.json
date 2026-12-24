@@ -1,6 +1,89 @@
 {
   "metas": [
     {
+      "id": "tt46076026",
+      "type": "movie",
+      "name": "Mistletoe and Mimosas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "TV Movie"
+      ],
+      "description": "After inheriting her uncle's struggling Christmas-themed bar, a Manhattan businesswoman competes with a rival club owner in a series of holiday challenges, only to find herself falling for him.",
+      "background": "https://live.metahub.space/background/medium/tt46076026/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46076026/img",
+      "imdbRating": "6.2",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076026.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41054296",
+      "type": "movie",
+      "name": "Christmas at Moose Lake",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "Comedy",
+        "TV Movie"
+      ],
+      "description": "When successful New Yorker Alyssa Dawson retreats to her family's lakeside cabin for Christmas to heal from a painful breakup, she is forced to confront shifting family dynamics and past grief. She connects with Sean and finds a Christmas spark of her own.",
+      "background": "https://live.metahub.space/background/medium/tt41054296/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41054296/img",
+      "imdbRating": "6.2",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41054296.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt48434154",
+      "type": "movie",
+      "name": "Primetime Preacher$",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
+      "background": "https://images.metahub.space/background/medium/tt48434154/img",
+      "logo": "https://images.metahub.space/logo/medium/tt48434154/img",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48434154.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46076002",
+      "type": "movie",
+      "name": "The Nights Before Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ],
+      "description": "One Christmas Eve, Marty (Hynes), whose life is in a bit of a rut, finds himself wishing he had more time. Thanks to some holiday magic, he awakes the next morning to discover it's Christmas Eve \u2013 again. Confused at first, Marty l...",
+      "background": "https://images.metahub.space/background/medium/tt46076002/img",
+      "logo": "https://images.metahub.space/logo/medium/tt46076002/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076002.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33056326",
+      "type": "movie",
+      "name": "FTX: Descent Into Madness",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Crime"
+      ],
+      "description": "An unknown web documentarian schemes his way into covering Sam Bankman-Fried, and his cryptocurrency exchange FTX, as they move into their new headquarters in the Bahamas. Along the way, he accidentally uncovers an illegal scheme which leads to one of the biggest financial collapses in history.",
+      "background": "https://live.metahub.space/background/medium/tt33056326/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33056326/img",
+      "imdbRating": "7.1",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33056326.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt50969289",
       "type": "movie",
       "name": "Russell Brand: Open Secret",
@@ -537,19 +620,35 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Drama"
+      ],
+      "description": "America's most-beloved actor and the iconic role that saved him.",
+      "background": "https://images.metahub.space/background/medium/tt31179962/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31179962/img",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31179962.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt13652154",
       "type": "movie",
       "name": "Mouse",
       "releaseInfo": "2026",
       "genres": [
-        "Drama",
-        "Comedy"
+        "Comedy",
+        "Drama"
       ],
-      "description": "In 2002 Arkansas, Callie and Minnie\u2019s friendship is suddenly upended the summer before their senior year of high school. Left rudderless without her best friend, Minnie forms a complicated bond with Callie\u2019s mother.",
-      "background": "https://live.metahub.space/background/medium/tt13652154/img",
-      "logo": "https://live.metahub.space/logo/medium/tt13652154/img",
-      "imdbRating": "7.9",
-      "runtime": "120 min",
+      "description": "In 2002, best friends Minnie and Callie's relationship is upended on the eve of their senior year.",
+      "background": "https://images.metahub.space/background/medium/tt13652154/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13652154/img",
+      "imdbRating": "7.7",
+      "runtime": "121 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13652154.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1294,7 +1393,7 @@
       "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
       "background": "https://live.metahub.space/background/medium/tt46055956/img",
       "logo": "https://live.metahub.space/logo/medium/tt46055956/img",
-      "imdbRating": "9.0",
+      "imdbRating": "8.9",
       "runtime": "147 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46055956.jpg?fallback=true",
       "posterShape": "poster"
@@ -1563,105 +1662,6 @@
       "imdbRating": "7.9",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43599166.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39524091",
-      "type": "movie",
-      "name": "The Night Everything Changed",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "When Tina's teenage daughter doesn't return home from a sleepover with her closest friends, she goes on a frantic hunt to find her before it's too late. In the process, she unravels dark secrets of a forbidden romance and a tryst among BFFs.",
-      "background": "https://live.metahub.space/background/medium/tt39524091/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39524091/img",
-      "imdbRating": "5.4",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39524091.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43655467",
-      "type": "movie",
-      "name": "Ali G: Who Iz I?",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Hip-hop journalist Ali G returns after 20 years to make a documentary with real people. Cameras follow him for over a year as he takes classes, walks the streets, and appears on shows, often with his pregnant girlfriend.",
-      "background": "https://images.metahub.space/background/medium/tt43655467/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43655467/img",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655467.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt2056785",
-      "type": "movie",
-      "name": "Wildwood",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Fantasy"
-      ],
-      "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
-      "background": "https://images.metahub.space/background/medium/tt2056785/img",
-      "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
-      "imdbRating": "8.7",
-      "runtime": "132 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2056785.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46078866",
-      "type": "movie",
-      "name": "CMA Presents I Will Always Love You: A Celebration of Dolly Parton",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "description": "A celebration of the artist, songwriter, entertainer, humanitarian and entrepreneur whose music and generosity carried her from the mountains of east Tennessee into the hearts of generations around the world.",
-      "background": "https://live.metahub.space/background/medium/tt46078866/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46078866/img",
-      "imdbRating": "8.6",
-      "runtime": "120 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46078866.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38983842",
-      "type": "movie",
-      "name": "One in a Million",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Filmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
-      "background": "https://live.metahub.space/background/medium/tt38983842/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38983842/img",
-      "imdbRating": "7.8",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38983842.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37405791",
-      "type": "movie",
-      "name": "Hanging by a Wire",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "On a Tuesday morning in August 2023, a group of kids set off for school, climbing into a makeshift cable car for the journey across a mountain pass in northwest Pakistan. What happened next would make headlines around the world. Suddenly, 900 feet above the ground, two cables snapped, putting the teenagers in mortal danger.",
-      "background": "https://live.metahub.space/background/medium/tt37405791/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37405791/img",
-      "imdbRating": "6.7",
-      "runtime": "77 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37405791.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
