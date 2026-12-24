@@ -168,20 +168,7 @@
       "description": "A heist takes 12 months to plan, 12 hours to execute\u2014and a thief not caught within 12 days won't be caught at all. Across three pulse-pounding timelines, an FBI agent and a career criminal face off in a deadly game of cat and mouse through Europe.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32375763.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ckCaOSGPdM2FqYyMqKlZxGqlGI1.jpg"
-    },
-    {
-      "id": "tt15715850",
-      "type": "series",
-      "name": "The Greatest",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15715850.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg"
+      "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg"
     },
     {
       "id": "tt43681696",
@@ -195,6 +182,19 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43681696.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg"
+    },
+    {
+      "id": "tt15715850",
+      "type": "series",
+      "name": "The Greatest",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Fresh off gold at the 1960 Olympics, young boxer Muhammad Ali (then known as Cassius Clay) sets his sights on the Heavyweight Championship. Contending with newfound fame, self-doubt, family conflict and a politically charged America, the once-in-a-generation prodigy discovers his greatest opponent won't be in the ring, but in a society that isn't ready for him to become his own man.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15715850.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/baMHKUmvzRFp34hZ21TYPLw2HG4.jpg"
     },
     {
       "id": "tt39957390",
@@ -379,6 +379,20 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33406999.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg"
+    },
+    {
+      "id": "tt37350966",
+      "type": "series",
+      "name": "The Reluctant Vampire",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A young vampire finds out he is not in fact a vampire at all, and has to live a double life.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37350966.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/2QChVbIhtQFJI6VYi8W5FQoHVy4.jpg",
+      "runtime": "29 min"
     },
     {
       "id": "tt37972251",
@@ -581,20 +595,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg",
       "runtime": "20 min"
-    },
-    {
-      "id": "tt32132697",
-      "type": "series",
-      "name": "Route 187",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Citizens combat urban violence until a bus driver and student's murders by thugs spark outrage, leading authorities to hunt the culprits captured on video.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32132697.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
     },
     {
       "id": "tt38218082",
@@ -1087,17 +1087,17 @@
       "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
     },
     {
-      "id": "tt39656291",
+      "id": "tt41508977",
       "type": "series",
-      "name": "The Dark Wizard",
+      "name": "Hulk Hogan: Real American",
       "releaseInfo": "2026",
       "genres": [
         "Documentary"
       ],
-      "description": "An unflinching portrait of Dean Potter, the world's most influential and controversial climber, base jumper and highline walker, who achieves jaw-dropping feats while battling his inner demons.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39656291.jpg?fallback=true",
+      "description": "Before he was Hulk Hogan, he was Terry Bollea. Uncover the man behind the legend in this unfiltered documentary featuring his very last interview.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41508977.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/7it9nEObNN6dfsJH92QlJZd2Chx.jpg"
+      "background": "https://image.tmdb.org/t/p/original/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg"
     },
     {
       "id": "tt10970762",
@@ -1141,21 +1141,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
       "runtime": "30 min"
-    },
-    {
-      "id": "tt14786934",
-      "type": "series",
-      "name": "Scarpetta",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "Renowned forensic pathologist Dr. Kay Scarpetta returns to her position as Virginia's Chief Medical Examiner, where she investigates a haunting murder with eerie reminders from her first big case decades ago. In 1998, Scarpetta works alongside Detective Pete Marino and FBI Agent Benton Wesley as they investigate a series of brutal stranglings. Based on the best-selling novels by Patricia Cornwell.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14786934.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/oHnlulBoE3XbI3HIYWY0dZfh5RH.jpg"
     },
     {
       "id": "tt8599532",
@@ -1357,6 +1342,22 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg"
+    },
+    {
+      "id": "tt32499579",
+      "type": "series",
+      "name": "Haunted Hotel",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "After inheriting a hotel from her late brother, a single mom moves in with his good-natured ghost \u2014 and high-maintenance guests who will never check out.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499579.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg"
     },
     {
       "id": "tt26576161",
