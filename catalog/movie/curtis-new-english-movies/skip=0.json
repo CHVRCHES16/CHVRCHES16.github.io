@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt37333639",
+      "type": "movie",
+      "name": "Melt My Heart This Christmas",
+      "releaseInfo": "2025",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "Glassblower, Holly, seizes a last-minute chance to assist her idol at a famed Christmas market. Holly must navigate the icy disapproval of Jack.",
+      "background": "https://images.metahub.space/background/medium/tt37333639/img",
+      "logo": "https://images.metahub.space/logo/medium/tt37333639/img",
+      "imdbRating": "6.1",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37333639.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2937690",
+      "type": "movie",
+      "name": "Cyndi Lauper in Paris",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music"
+      ],
+      "description": "Cyndi Lauper live at Le Z\u00e9nith Paris on the last date of her 'True Colors' world tour. Recorded on the 12th of March 1987 for an HBO special.",
+      "background": "https://live.metahub.space/background/medium/tt2937690/img",
+      "logo": "https://live.metahub.space/logo/medium/tt2937690/img",
+      "imdbRating": "8.5",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2937690.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt51227859",
       "type": "movie",
       "name": "Untold: One Giant Upset",
@@ -163,16 +196,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt53579359",
-      "type": "movie",
-      "name": "Santa Claus Conquers the Martians",
-      "releaseInfo": "2026",
-      "description": "When Martian children discover Christmas through an Earth broadcast, their father kidnaps Santa Claus. Two Earth children join the adventure as Santa works to bring Christmas to Mars and return home in time.",
-      "runtime": "77 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53579359.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt50289081",
       "type": "movie",
       "name": "True to the Game: Quadir's Redemption",
@@ -185,7 +208,7 @@
       "description": "Gena and Quadir continue to establish their life together amid Quadir's complicated ties to the drug world. Questions surrounding Gena's baby threaten to permanently change their relationship.",
       "background": "https://live.metahub.space/background/medium/tt50289081/img",
       "logo": "https://live.metahub.space/logo/medium/tt50289081/img",
-      "imdbRating": "3.1",
+      "imdbRating": "2.9",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50289081.jpg?fallback=true",
       "posterShape": "poster"
@@ -365,6 +388,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt41783274",
+      "type": "movie",
+      "name": "Snow Globe Town",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Snow Globe Town is about a woman who is helping to plan her sister's Christmas engagement and unexpectedly finds romance with a skeptical journalist in a town known for holiday proposals",
+      "background": "https://images.metahub.space/background/medium/tt41783274/img",
+      "logo": "https://images.metahub.space/logo/medium/tt41783274/img",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41783274.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt52316149",
       "type": "movie",
       "name": "The Eternal Sunshine Diaries: The Making of the Tour",
@@ -407,6 +445,24 @@
       "logo": "https://images.metahub.space/logo/medium/tt30057115/img",
       "runtime": "102 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30057115.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29491627",
+      "type": "movie",
+      "name": "Santa's List",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Sisters Eve and Charlotte escape to Deep Haven for its Christmas in July celebration, expecting a relaxing getaway. However, cheer turns to terror when a murderous Santa begins killing. As fear grows, the sisters must identify the killer before becoming his next victims.",
+      "background": "https://live.metahub.space/background/medium/tt29491627/img",
+      "logo": "https://live.metahub.space/logo/medium/tt29491627/img",
+      "imdbRating": "4.8",
+      "runtime": "79 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29491627.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -829,6 +885,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt43768739",
+      "type": "movie",
+      "name": "A Rescue Dog for Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie"
+      ],
+      "description": "Set in the charming town of Cedar Ridge, A Christmas Rescue follows dedicated physician Emma Ross who along with her dog, Shep, is determined to make her beloved community\u2019s annual Christmas Cares celebration the most meaningful yet. When traveling veterinarian, Dr. Matthew McGuire arrives to temporarily take over the local animal clinic, he proposes adding a Christmas pet adoption event to the festivities. As they work side by side to bring people \u2013 and rescue animals \u2013 together for the holidays, Emma and Matthew discover that the greatest Christmas miracle may be finding a place where both hearts and shelter pets finally belong.",
+      "background": "https://live.metahub.space/background/medium/tt43768739/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43768739/img",
+      "imdbRating": "6.3",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43768739.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt46076602",
       "type": "movie",
       "name": "The Most Wonderful Secret",
@@ -892,7 +964,7 @@
       "description": "An epic documentary,an emotional journey into the greatest sporting event on Earth: the FIFA World Cup 2026. From the three host nations to every corner of the globe, the film captures the universal passion for football, revealing why it means so much more than a game. A breathtaking cinematic experience that immerses audiences in the extraordinary power of football.",
       "background": "https://live.metahub.space/background/medium/tt52718300/img",
       "logo": "https://live.metahub.space/logo/medium/tt52718300/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.0",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52718300.jpg?fallback=true",
       "posterShape": "poster"
@@ -1067,6 +1139,23 @@
       "imdbRating": "5.7",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669145.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36408401",
+      "type": "movie",
+      "name": "The Further Mis-Adventures of Cliff Booth",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "Showcases more of Cliff Booth's backstory in his new role as a Hollywood fixer.",
+      "background": "https://images.metahub.space/background/medium/tt36408401/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
+      "runtime": "141 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36408401.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1262,7 +1351,7 @@
       "description": "The dead shall inherit the Earth in this trilogy of twisted tales that will strip the flesh from your bones and put you in an early grave. In \"Unborn on the Bayou\", the heir to a Louisiana plantation uncovers his father's macabre legacy of debauchery and Voodoo magic in a local bordello of bird-worshipping beauties. Then, in \"Ghouls Night Out\", the dead walk among us, and just as in life, they return to the places they love. In this case, it's the local nude bar. Finally, in \"Family Plot\", the world recovers from a zombie plague, and a hunt for the Mortense family fortune digs up more than buried treasure.",
       "background": "https://live.metahub.space/background/medium/tt43634562/img",
       "logo": "https://live.metahub.space/logo/medium/tt43634562/img",
-      "imdbRating": "3.6",
+      "imdbRating": "3.5",
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43634562.jpg?fallback=true",
       "posterShape": "poster"
@@ -1552,89 +1641,6 @@
       "imdbRating": "6.5",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51317823.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46076026",
-      "type": "movie",
-      "name": "Mistletoe and Mimosas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "TV Movie"
-      ],
-      "description": "After inheriting her uncle's struggling Christmas-themed bar, a Manhattan businesswoman competes with a rival club owner in a series of holiday challenges, only to find herself falling for him.",
-      "background": "https://live.metahub.space/background/medium/tt46076026/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46076026/img",
-      "imdbRating": "6.2",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076026.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41054296",
-      "type": "movie",
-      "name": "Christmas at Moose Lake",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "Comedy",
-        "TV Movie"
-      ],
-      "description": "When successful New Yorker Alyssa Dawson retreats to her family's lakeside cabin for Christmas to heal from a painful breakup, she is forced to confront shifting family dynamics and past grief. She connects with Sean and finds a Christmas spark of her own.",
-      "background": "https://live.metahub.space/background/medium/tt41054296/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41054296/img",
-      "imdbRating": "6.2",
-      "runtime": "88 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41054296.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt48434154",
-      "type": "movie",
-      "name": "Primetime Preacher$",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Chronicles the 1980s golden age of Christian broadcasting, detailing how three of America's most prominent televangelists shifted evangelical Christianity into a massive political force.",
-      "background": "https://images.metahub.space/background/medium/tt48434154/img",
-      "logo": "https://images.metahub.space/logo/medium/tt48434154/img",
-      "runtime": "115 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48434154.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46076002",
-      "type": "movie",
-      "name": "The Nights Before Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance"
-      ],
-      "description": "One Christmas Eve, Marty (Hynes), whose life is in a bit of a rut, finds himself wishing he had more time. Thanks to some holiday magic, he awakes the next morning to discover it's Christmas Eve \u2013 again. Confused at first, Marty l...",
-      "background": "https://images.metahub.space/background/medium/tt46076002/img",
-      "logo": "https://images.metahub.space/logo/medium/tt46076002/img",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076002.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33056326",
-      "type": "movie",
-      "name": "FTX: Descent Into Madness",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "description": "An unknown web documentarian schemes his way into covering Sam Bankman-Fried, and his cryptocurrency exchange FTX, as they move into their new headquarters in the Bahamas. Along the way, he accidentally uncovers an illegal scheme which leads to one of the biggest financial collapses in history.",
-      "background": "https://live.metahub.space/background/medium/tt33056326/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33056326/img",
-      "imdbRating": "7.1",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33056326.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
