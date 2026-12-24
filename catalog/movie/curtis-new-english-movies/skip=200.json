@@ -1,6 +1,105 @@
 {
   "metas": [
     {
+      "id": "tt39524091",
+      "type": "movie",
+      "name": "The Night Everything Changed",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "TV Movie"
+      ],
+      "description": "When Tina's teenage daughter doesn't return home from a sleepover with her closest friends, she goes on a frantic hunt to find her before it's too late. In the process, she unravels dark secrets of a forbidden romance and a tryst among BFFs.",
+      "background": "https://live.metahub.space/background/medium/tt39524091/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39524091/img",
+      "imdbRating": "5.4",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39524091.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43655467",
+      "type": "movie",
+      "name": "Ali G: Who Iz I?",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Hip-hop journalist Ali G returns after 20 years to make a documentary with real people. Cameras follow him for over a year as he takes classes, walks the streets, and appears on shows, often with his pregnant girlfriend.",
+      "background": "https://images.metahub.space/background/medium/tt43655467/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43655467/img",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655467.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt2056785",
+      "type": "movie",
+      "name": "Wildwood",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "The adventures of Prue McKeel as she sets off to the forests outside Portland to find her kidnapped brother.",
+      "background": "https://images.metahub.space/background/medium/tt2056785/img",
+      "logo": "https://images.metahub.space/logo/medium/tt2056785/img",
+      "imdbRating": "8.7",
+      "runtime": "132 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt2056785.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46078866",
+      "type": "movie",
+      "name": "CMA Presents I Will Always Love You: A Celebration of Dolly Parton",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "description": "A celebration of the artist, songwriter, entertainer, humanitarian and entrepreneur whose music and generosity carried her from the mountains of east Tennessee into the hearts of generations around the world.",
+      "background": "https://live.metahub.space/background/medium/tt46078866/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46078866/img",
+      "imdbRating": "8.6",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46078866.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38983842",
+      "type": "movie",
+      "name": "One in a Million",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Filmed over 10 years, one girl's epic journey from Syria to Germany and back again. She and her family navigate war, exile, and heartbreak in a foreign land, illuminating the complexities of the refugee experience.",
+      "background": "https://live.metahub.space/background/medium/tt38983842/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38983842/img",
+      "imdbRating": "7.8",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38983842.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37405791",
+      "type": "movie",
+      "name": "Hanging by a Wire",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "On a Tuesday morning in August 2023, a group of kids set off for school, climbing into a makeshift cable car for the journey across a mountain pass in northwest Pakistan. What happened next would make headlines around the world. Suddenly, 900 feet above the ground, two cables snapped, putting the teenagers in mortal danger.",
+      "background": "https://live.metahub.space/background/medium/tt37405791/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37405791/img",
+      "imdbRating": "6.7",
+      "runtime": "77 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37405791.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt31457111",
       "type": "movie",
       "name": "Capturing Bigfoot",
@@ -166,157 +265,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt49367282/img",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49367282.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46068382",
-      "type": "movie",
-      "name": "Psycho Side Chick",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "After being dumped by her married lover, a crazed woman fights to win him back and will get rid of anyone who stands in her way.",
-      "background": "https://live.metahub.space/background/medium/tt46068382/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46068382/img",
-      "imdbRating": "6.1",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46068382.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38907742",
-      "type": "movie",
-      "name": "Wuthering Heights: The House of the Damned",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Mr. Lockwood arrives at the remote and storm-battered Wuthering Heights, unaware that Catherine's vengeful ghost walks its halls. Her obsessed lover, Heathcliff, feeds her bloodlust with human sacrifice, hoping to give her soul a new body to inhabit. As Lockwood grows sick and delusional, he is drawn deeper into their deadly, undying love, and must escape before he becomes their next victim.",
-      "background": "https://live.metahub.space/background/medium/tt38907742/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38907742/img",
-      "imdbRating": "4.0",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907742.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44822485",
-      "type": "movie",
-      "name": "Norm: The Tale of Norm MacDonald",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Biography"
-      ],
-      "description": "Judd Apatow's documentary on Norm Macdonald uses archival footage, photos, and home videos to chronicle the SNL legend's career\u2014from \"Weekend Update\" anchor to master of absurd, deadpan comedy whose influence endures.",
-      "background": "https://images.metahub.space/background/medium/tt44822485/img",
-      "logo": "https://images.metahub.space/logo/medium/tt44822485/img",
-      "runtime": "127 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44822485.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38672588",
-      "type": "movie",
-      "name": "Masterplan",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "A master thief enlists two strangers for a Louvre heist targeting the Mona Lisa, then reveals they're his children and siblings who must cooperate to pull off history's greatest art theft.",
-      "background": "https://images.metahub.space/background/medium/tt38672588/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38672588/img",
-      "runtime": "110 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38672588.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27558029",
-      "type": "movie",
-      "name": "Goody Goody",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Drama"
-      ],
-      "description": "During a prolonged home birth trapped by a raging blizzard, expecting parents and their midwife begin to suspect something sinister is lurking nearby as labor complications escalate and their sense of safety unravels.",
-      "background": "https://live.metahub.space/background/medium/tt27558029/img",
-      "logo": "https://live.metahub.space/logo/medium/tt27558029/img",
-      "imdbRating": "4.4",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27558029.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36482679",
-      "type": "movie",
-      "name": "The Only Living Pickpocket in New York",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Sci-Fi",
-        "Thriller"
-      ],
-      "description": "When a theft goes awry, a veteran pickpocket is sent on a mission through New York to reclaim it.",
-      "background": "https://images.metahub.space/background/medium/tt36482679/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36482679/img",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36482679.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36271247",
-      "type": "movie",
-      "name": "Clean Hands",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "description": "The inspirational true story of hero drug cop turned recovery advocate Kevin Simmers and his daughter Brooke. The film examines the American drug crisis from the opposing eyes of cop and addict who were also father and daughter.",
-      "background": "https://images.metahub.space/background/medium/tt36271247/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36271247/img",
-      "runtime": "108 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36271247.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt17422830",
-      "type": "movie",
-      "name": "LOOT: A Story of Crime and Redemption",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Crime",
-        "History"
-      ],
-      "description": "A daring look at the underbelly of the global art market, LOOT exposes the criminal network that used child soldiers to violently raid Cambodian temples then delivered blood antiquities to the homes of billionaires and elite western museums.",
-      "background": "https://live.metahub.space/background/medium/tt17422830/img",
-      "logo": "https://live.metahub.space/logo/medium/tt17422830/img",
-      "imdbRating": "7.5",
-      "runtime": "87 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt17422830.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31456607",
-      "type": "movie",
-      "name": "Trust Me, I'm a Doctor",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "The life of Dr. Sandeep Kapoor was turned upside down when he's implicated in the wrongful death trial of one-time Playboy centerfold Anna Nicole Smith.",
-      "background": "https://live.metahub.space/background/medium/tt31456607/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31456607/img",
-      "imdbRating": "5.8",
-      "runtime": "111 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31456607.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
