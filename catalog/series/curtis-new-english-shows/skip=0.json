@@ -94,6 +94,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt51383874",
+      "type": "series",
+      "name": "Love Is Blind: South Africa",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
+      "background": "https://live.metahub.space/background/medium/tt51383874/img",
+      "logo": "https://live.metahub.space/logo/medium/tt51383874/img",
+      "imdbRating": "5.6",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51383874.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt28756872",
       "type": "series",
       "name": "All the Love Our Hearts Carry",
@@ -137,7 +152,7 @@
       "description": "Elizabeth Bennet and wealthy landowner Fitzwilliam Darcy navigate pride and prejudice as obstacles in their complex relationship before finding love and marriage.",
       "background": "https://images.metahub.space/background/medium/tt36475261/img",
       "logo": "https://images.metahub.space/logo/medium/tt36475261/img",
-      "runtime": "53 min",
+      "runtime": "54 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36475261.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -154,7 +169,7 @@
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "background": "https://images.metahub.space/background/medium/tt50986405/img",
       "logo": "https://images.metahub.space/logo/medium/tt50986405/img",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "runtime": "44 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50986405.jpg?fallback=true",
       "posterShape": "poster"
@@ -1189,18 +1204,20 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt43658158",
+      "id": "tt36258621",
       "type": "series",
-      "name": "Deadly Destinations",
+      "name": "The Golden Ticket",
       "releaseInfo": "2026\u2013",
       "genres": [
-        "Crime"
+        "Adventure",
+        "Game-Show",
+        "Reality-TV"
       ],
-      "description": "A riveting true crime documentary series that chronicles the stories of unsuspecting travelers whose lives are tragically cut short, and gradually reveals how their final stop holds critical clues needed to catch their killer.",
-      "background": "https://live.metahub.space/background/medium/tt43658158/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43658158/img",
-      "imdbRating": "7.3",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43658158.jpg?fallback=true",
+      "description": "Follows contestants who will compete to gain entry into a \"retro-futuristic\" chocolate factory by obtaining golden tickets. Once inside, they will face various challenges.",
+      "background": "https://images.metahub.space/background/medium/tt36258621/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36258621/img",
+      "runtime": "52 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36258621.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1566,22 +1583,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
       "imdbRating": "8.7",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44842745",
-      "type": "series",
-      "name": "Welcome to the Family: The Murder of Dan Markel",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Crime",
-        "Documentary"
-      ],
-      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
-      "background": "https://live.metahub.space/background/medium/tt44842745/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
-      "imdbRating": "7.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
