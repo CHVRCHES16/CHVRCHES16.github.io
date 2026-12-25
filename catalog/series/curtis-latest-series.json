@@ -381,20 +381,6 @@
       "background": "https://image.tmdb.org/t/p/original/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg"
     },
     {
-      "id": "tt37350966",
-      "type": "series",
-      "name": "The Reluctant Vampire",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A young vampire finds out he is not in fact a vampire at all, and has to live a double life.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37350966.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/2QChVbIhtQFJI6VYi8W5FQoHVy4.jpg",
-      "runtime": "29 min"
-    },
-    {
       "id": "tt37972251",
       "type": "series",
       "name": "WAR",
@@ -595,6 +581,20 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/zOcEo3oQf9KDPPxZueNhReN6TBr.jpg",
       "runtime": "20 min"
+    },
+    {
+      "id": "tt32132697",
+      "type": "series",
+      "name": "Route 187",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Citizens combat urban violence until a bus driver and student's murders by thugs spark outrage, leading authorities to hunt the culprits captured on video.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32132697.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
     },
     {
       "id": "tt38218082",
@@ -1087,19 +1087,6 @@
       "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
     },
     {
-      "id": "tt41508977",
-      "type": "series",
-      "name": "Hulk Hogan: Real American",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Before he was Hulk Hogan, he was Terry Bollea. Uncover the man behind the legend in this unfiltered documentary featuring his very last interview.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41508977.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg"
-    },
-    {
       "id": "tt10970762",
       "type": "series",
       "name": "The Testaments",
@@ -1141,6 +1128,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
       "runtime": "30 min"
+    },
+    {
+      "id": "tt14786934",
+      "type": "series",
+      "name": "Scarpetta",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "Renowned forensic pathologist Dr. Kay Scarpetta returns to her position as Virginia's Chief Medical Examiner, where she investigates a haunting murder with eerie reminders from her first big case decades ago. In 1998, Scarpetta works alongside Detective Pete Marino and FBI Agent Benton Wesley as they investigate a series of brutal stranglings. Based on the best-selling novels by Patricia Cornwell.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14786934.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/oHnlulBoE3XbI3HIYWY0dZfh5RH.jpg"
     },
     {
       "id": "tt8599532",
@@ -1186,19 +1188,6 @@
       "background": "https://image.tmdb.org/t/p/original/yGJGwt7DdIWTUXuahLfhcH1gi7G.jpg"
     },
     {
-      "id": "tt29666911",
-      "type": "series",
-      "name": "Seeking Persephone",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "To save her family, Persephone marries a cold, distant duke - never expecting to awaken a love that could change them both forever.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29666911.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/x0zAZmhH4Pbo6PctR5WzWoJ7SAV.jpg"
-    },
-    {
       "id": "tt40197357",
       "type": "series",
       "name": "Scrubs",
@@ -1240,6 +1229,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23734948.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg"
+    },
+    {
+      "id": "tt32499731",
+      "type": "series",
+      "name": "Steal",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A typical day at Lochmill Capital is upended when armed thieves burst in and force Zara and her best friend Luke to execute their demands. In the aftermath, conflicted detective Rhys races against time to find out who stole \u00a34 billion pounds of people's pensions and why.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499731.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/tSFndbpoEctuYviiSRJHjyC31V9.jpg"
     },
     {
       "id": "tt36885662",
