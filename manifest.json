@@ -67,7 +67,7 @@
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Nightmares Await",
+      "name": "Demonic Possession",
       "extra": [
         {
           "name": "skip"
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Disney & Pixar Magic",
+      "name": "Galactic Adventures",
       "extra": [
         {
           "name": "skip"
@@ -87,7 +87,7 @@
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Love & Crime",
+      "name": "Romantic Fantasy",
       "extra": [
         {
           "name": "skip"
