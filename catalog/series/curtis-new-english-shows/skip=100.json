@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "background": "https://live.metahub.space/background/medium/tt44842745/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
+      "imdbRating": "7.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43723095",
       "type": "series",
       "name": "Meet the Owens",
@@ -232,6 +248,39 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt35781996",
+      "type": "series",
+      "name": "The Chosen in the Wild with Bear Grylls",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality",
+        "Action & Adventure"
+      ],
+      "description": "Follows Grylls as he takes the cast of The Chosen, as well as series creator Dallas Jenkins, on adventures in the wilderness.",
+      "background": "https://live.metahub.space/background/medium/tt35781996/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35781996/img",
+      "imdbRating": "7.8",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35781996.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38264832",
+      "type": "series",
+      "name": "Alley Cats",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Animation",
+        "Short",
+        "Comedy"
+      ],
+      "description": "Follows the trials and tribulations of a group of feral British cats from all walks of society, who seek companionship while ruminating on everyday life.",
+      "background": "https://images.metahub.space/background/medium/tt38264832/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38264832/img",
+      "runtime": "16 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38264832.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt36643714",
       "type": "series",
       "name": "Operation Safed Sagar: The Untold Story of the Kargil War",
@@ -359,6 +408,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt43674625",
+      "type": "series",
+      "name": "Kitchen Undercover",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Kitchen Undercover, a high-stakes, sneak-attack restaurant rescue series, follows chef Antonia Lofaso and sous-chef Nestor Milian as they go undercover to help failing restaurants that are one more bad review away from total collapse. The new series premieres on Tuesday, July 28, 2026 at 9|8c on Food Network.",
+      "background": "https://live.metahub.space/background/medium/tt43674625/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43674625/img",
+      "imdbRating": "7.4",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43674625.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43707370",
       "type": "series",
       "name": "Game Day Murders",
@@ -473,6 +537,21 @@
       "logo": "https://images.metahub.space/logo/medium/tt27550719/img",
       "runtime": "31 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27550719.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38737396",
+      "type": "series",
+      "name": "Rabbit Hole",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "The first-of-its-kind variety show packed with epic challenges and chaos. High-stakes, high-key hilarious, we're going down the Rabbit Hole with your favorite creators like Topper Guild, Jesser, Dan Rhodes, Papa Jake, Matthew Beem, Mackenzie Turner, ExtraEmily, and so many more!",
+      "background": "https://live.metahub.space/background/medium/tt38737396/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38737396/img",
+      "imdbRating": "4.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38737396.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -756,36 +835,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt43719799/img",
       "imdbRating": "8.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43719799.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43492459",
-      "type": "series",
-      "name": "King & Prince: Our Meet-Up in LA",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Ren Nagase and Kaito Takahashi of King & Prince have always been by each other's side. In Los Angeles, they celebrate their bond with a uniquely themed adventure. The once inseparable pair must now part ways to complete a series of challenges before finding their way back to each other. This is the real Ren and Kaito, off-duty and offstage. Join them on their heartfelt journey across the United States and experience the simple joy of finally meeting up again.",
-      "background": "https://live.metahub.space/background/medium/tt43492459/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43492459/img",
-      "runtime": "25 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43492459.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36237567",
-      "type": "series",
-      "name": "The Season",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A group of friends in Hong Kong's elite boating scene find their summer getaway descending into betrayal and power plays as hidden agendas surface.",
-      "background": "https://live.metahub.space/background/medium/tt36237567/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36237567/img",
-      "imdbRating": "5.4",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36237567.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
