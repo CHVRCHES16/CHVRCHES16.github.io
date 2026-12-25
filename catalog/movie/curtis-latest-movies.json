@@ -185,22 +185,6 @@
       "runtime": "33 min"
     },
     {
-      "id": "tt38420997",
-      "type": "movie",
-      "name": "The Gospel of Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Family",
-        "Drama"
-      ],
-      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38420997.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "runtime": "103 min"
-    },
-    {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
@@ -215,6 +199,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/u8pxIGImNTfTFscsBuAxru7HMSF.jpg",
       "runtime": "126 min"
+    },
+    {
+      "id": "tt31179962",
+      "type": "movie",
+      "name": "Jimmy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "History"
+      ],
+      "description": "A look into the life of American actor James Stewart, whose inspiring tale of valor, purpose and faith will win over everyone.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31179962.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
+      "runtime": "120 min"
     },
     {
       "id": "tt10098420",
@@ -709,19 +708,19 @@
       "runtime": "79 min"
     },
     {
-      "id": "tt35309713",
+      "id": "tt37304295",
       "type": "movie",
-      "name": "Citizen Vigilante",
+      "name": "Fatherland",
       "releaseInfo": "2026",
       "genres": [
-        "Crime",
-        "Action"
+        "Drama",
+        "History"
       ],
-      "description": "A man takes justice into his own hands, hunting down criminals. His vigilante crusade makes him a social media star but puts him at odds with the local police chief.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35309713.jpg?fallback=true",
+      "description": "In\u00a01949,\u00a0German\u00a0writer Thomas Mann\u00a0and\u00a0his daughter Erika embark on a road trip across a Germany in ruins,\u00a0from\u00a0US-dominated Frankfurt to Soviet-controlled Weimar.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37304295.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zUninC7dOHfzwcgCqQMLQjlMtiy.jpg",
-      "runtime": "90 min"
+      "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
+      "runtime": "82 min"
     },
     {
       "id": "tt32547691",
