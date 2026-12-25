@@ -1,6 +1,276 @@
 {
   "metas": [
     {
+      "id": "tt38120423",
+      "type": "movie",
+      "name": "Super Nature",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "We\u2019re invited on a journey across 25 different countries, with people embracing both abundance and loss, to feel a sense of togetherness with our fellow dwellers on earth, human and non-human. Celebrating all we have and reflecting on all we have to lose, Super Nature proposes a new way of seeing.",
+      "background": "https://live.metahub.space/background/medium/tt38120423/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38120423/img",
+      "imdbRating": "7.1",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38120423.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21452628",
+      "type": "movie",
+      "name": "The Girl in the River",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "A seasoned criminologist and a young female psychologist are lured to a remote American town to investigate the murder of a little girl and the disappearance of her twin sister as they crawl inside the killer's mind in a race agai...",
+      "background": "https://images.metahub.space/background/medium/tt21452628/img",
+      "logo": "https://images.metahub.space/logo/medium/tt21452628/img",
+      "imdbRating": "3.9",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21452628.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32500181",
+      "type": "movie",
+      "name": "Come with Me",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Working-class Simon Ward's life unravels after a traumatic home invasion, mounting problems at work and the loss of his best friend. Falling under the influence of rhetoric-spewing radio host Dalton Kirby, Simon spirals into a violent attempt to correct the injustice he believes surrounds him.",
+      "background": "https://live.metahub.space/background/medium/tt32500181/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32500181/img",
+      "imdbRating": "4.7",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32500181.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31434090",
+      "type": "movie",
+      "name": "Badland Rising",
+      "releaseInfo": "2025",
+      "genres": [
+        "Action"
+      ],
+      "description": "An ordinary bloke embarks on a 19-hour drive home, unaware of being pursued by two unhinged criminals. Once he discovers their motive, his journey turns into a brutal fight for survival.",
+      "background": "https://images.metahub.space/background/medium/tt31434090/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31434090/img",
+      "imdbRating": "4.3",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31434090.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21990160",
+      "type": "movie",
+      "name": "Lomu",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "A Tongan/Kiwi warrior who could run 100 metres in under 11 seconds. He was the youngest All Black to put on the jersey and still holds the record for the most tries scored in World Cup history.",
+      "background": "https://live.metahub.space/background/medium/tt21990160/img",
+      "logo": "https://live.metahub.space/logo/medium/tt21990160/img",
+      "imdbRating": "7.6",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21990160.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37752275",
+      "type": "movie",
+      "name": "Clash of the Thundermans",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "When Chloe's dangerous new power emerges, she's ordered to superhero boarding school. The family divides as Phoebe, Barb and Billy hide with her, while Max, Hank and Nora pursue them, leading to a battle over their future.",
+      "background": "https://images.metahub.space/background/medium/tt37752275/img",
+      "logo": "https://images.metahub.space/logo/medium/tt37752275/img",
+      "imdbRating": "4.3",
+      "runtime": "72 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37752275.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40431880",
+      "type": "movie",
+      "name": "Angel in the Rubble: The Genelle Guzman Story",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "TV Movie"
+      ],
+      "description": "A Lifetime original recounting the true story of Genelle Guzman, the last survivor pulled alive from the World Trade Center ruins after 27 hours. The biographical drama chronicles her harrowing experience during the September 11 attacks and premieres on September 12, 2026, to mark the 25th anniversary of 9/11.",
+      "background": "https://live.metahub.space/background/medium/tt40431880/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40431880/img",
+      "imdbRating": "7.1",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40431880.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44322266",
+      "type": "movie",
+      "name": "Turning Point: Generation 9/11",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "History"
+      ],
+      "description": "Twenty-five years after 9/11, children of the attacks, journalists, young Afghans and Marines reveal how a generation came of age in the shadow of that day, and inherited a world shaped by the decisions and wars that followed.",
+      "background": "https://images.metahub.space/background/medium/tt44322266/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44322266/img",
+      "imdbRating": "6.3",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44322266.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41840175",
+      "type": "movie",
+      "name": "Sara Bareilles: Good Grief",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "description": "Seven years after her Grammy Award-winning \u201cAmidst the Chaos\u201d, Sara Bareilles reunites with her closest collaborators to record a new album. What emerges is an intimate, cinematic process that lays bare the musician's deep connections and inspirations in  Josh Alexander's moving music documentary.",
+      "background": "https://live.metahub.space/background/medium/tt41840175/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41840175/img",
+      "imdbRating": "8.4",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41840175.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34379051",
+      "type": "movie",
+      "name": "By Any Means",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Crime",
+        "Thriller"
+      ],
+      "description": "A notorious mafia hitman and a young Black FBI agent team up to investigate the murders of civil rights leaders in 1966 Mississippi.",
+      "background": "https://images.metahub.space/background/medium/tt34379051/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34379051/img",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34379051.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt53685688",
+      "type": "movie",
+      "name": "Phantasmatapes II",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Science Fiction"
+      ],
+      "description": "Welcome to the 1980s TV horrorshow that never was . . . again. Set around Halloween, PHANTASMATAPES II is a psychotronic VHS mixtape that reimagines ATOM AGE VAMPIRE (an Italian mutation of Georges Franju's EYES WITHOUT A FACE) and DON'T LOOK IN THE BASEMENT (the gritty proto-slasher from filmmaker S.F. Brownrigg) as a late-nite, home-taped double feature\u2014complete with local TV commercials and a new synthesizer score from Taken by Savages (JUNGLE TRAP). Inspired by hazy memories of channel-surfing at the witching hour, this is a nostalgic and experimental art project from the minds behind Bleeding Skull.",
+      "background": "https://live.metahub.space/background/medium/tt53685688/img",
+      "logo": "https://live.metahub.space/logo/medium/tt53685688/img",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53685688.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38947241",
+      "type": "movie",
+      "name": "Pus$y Catz",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Pus$y Catz follows Lena, Toya, and Semone-three young women navigating survival, ambition, and temptation in the unforgiving streets of Atlanta. When a plan to secure fast money goes wrong, friendships fracture, secrets surface, and dangerous men close in from every direction. As betrayal brews within their own circle, each woman is forced to choose between loyalty, love, and the desperate fight to protect her future.",
+      "background": "https://live.metahub.space/background/medium/tt38947241/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38947241/img",
+      "imdbRating": "4.9",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38947241.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39444814",
+      "type": "movie",
+      "name": "Deadly Fruit",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "Deadly Fruit is a 2026 thriller movie directed by Shannon Washington that follows a divorced man named Malcolm who falls for a charming woman with a hidden, violent past.",
+      "background": "https://live.metahub.space/background/medium/tt39444814/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39444814/img",
+      "imdbRating": "3.0",
+      "runtime": "79 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39444814.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44949874",
+      "type": "movie",
+      "name": "Stolen Babies",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Told by the mothers and children who were separated from one another, this landmark documentary reveals the full scale of the UK's forced adoption scandal. Over four decades, 250,000 unmarried mothers were forced by the British state to give up their babies. Their first-hand accounts expose the system that tore families apart, its lasting impact, and the fight to uncover the truth that led to a moment of national reckoning.",
+      "background": "https://live.metahub.space/background/medium/tt44949874/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44949874/img",
+      "imdbRating": "7.8",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44949874.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43961446",
+      "type": "movie",
+      "name": "9/11: United We Stand -- 25 Years Later",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Explore how sports, music, Broadway and comedy helped Americans rediscover joy and begin to heal in the wake of the 9/11 attacks.",
+      "background": "https://live.metahub.space/background/medium/tt43961446/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43961446/img",
+      "imdbRating": "7.2",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43961446.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34487797",
+      "type": "movie",
+      "name": "Assassin Within",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Science Fiction",
+        "Mystery",
+        "Action"
+      ],
+      "description": "A notorious assassin captured by an AI-controlled covert Agency, must navigate fractured versions of his identities to reach the system's hidden cores-and destroy it from within before his secrets are extracted.",
+      "background": "https://live.metahub.space/background/medium/tt34487797/img",
+      "logo": "https://live.metahub.space/logo/medium/tt34487797/img",
+      "imdbRating": "4.4",
+      "runtime": "78 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34487797.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43700441",
       "type": "movie",
       "name": "Untold Raygun: Breaking Badly",
@@ -28,7 +298,7 @@
       "description": "A grieving widow is invited to her late husband's family estate, but when she is forced to stay until she gives birth, she must confront whether her child is cursed or if she is losing her mind.",
       "background": "https://images.metahub.space/background/medium/tt38907741/img",
       "logo": "https://images.metahub.space/logo/medium/tt38907741/img",
-      "imdbRating": "4.5",
+      "imdbRating": "4.4",
       "runtime": "92 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907741.jpg?fallback=true",
       "posterShape": "poster"
@@ -409,6 +679,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt30217600",
+      "type": "movie",
+      "name": "The Bay",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "Two best friends, Emma and Lani, attending a destination wedding in Thailand, find themselves trapped on a sinking tour boat in the heart of a tiger shark sanctuary.",
+      "background": "https://images.metahub.space/background/medium/tt30217600/img",
+      "logo": "https://images.metahub.space/logo/medium/tt30217600/img",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30217600.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt30850718",
       "type": "movie",
       "name": "April X",
@@ -471,8 +756,8 @@
       "description": "While working at an elite country club outside Manila, a 17-year-old Ilocana attendant uncovers the violent truths of her workplace, her country, and her own past after attempting to return a lost golf club to the club's president.",
       "background": "https://live.metahub.space/background/medium/tt29512008/img",
       "logo": "https://live.metahub.space/logo/medium/tt29512008/img",
-      "imdbRating": "6.5",
-      "runtime": "101 min",
+      "imdbRating": "6.4",
+      "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29512008.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -900,7 +1185,7 @@
       "description": "A former A-student begins lashing out in school and at home. Her parents reach out to their priest for help. Only to realize that the girl is possessed by the devil. Now the unexperienced priest must fight for the girl\u2019s soul and the souls of the entire town.",
       "background": "https://live.metahub.space/background/medium/tt43504996/img",
       "logo": "https://live.metahub.space/logo/medium/tt43504996/img",
-      "imdbRating": "3.5",
+      "imdbRating": "3.6",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43504996.jpg?fallback=true",
       "posterShape": "poster"
@@ -1148,7 +1433,7 @@
       "description": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
       "background": "https://images.metahub.space/background/medium/tt32268992/img",
       "logo": "https://images.metahub.space/logo/medium/tt32268992/img",
-      "imdbRating": "5.0",
+      "imdbRating": "5.7",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268992.jpg?fallback=true",
       "posterShape": "poster"
@@ -1382,295 +1667,6 @@
       "imdbRating": "3.7",
       "runtime": "79 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43504968.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39499709",
-      "type": "movie",
-      "name": "Awake",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "description": "A corrupt police officer investigates his best friend's murder, getting involved in an underground drug ring in Southern Rhode Island.",
-      "background": "https://live.metahub.space/background/medium/tt39499709/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39499709/img",
-      "runtime": "88 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39499709.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36415530",
-      "type": "movie",
-      "name": "Attack of the Killer Tomatoes: Organic Intelligence",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Horror",
-        "Science Fiction"
-      ],
-      "description": "The tomatoes resurface, and this time the enemy is artificial. When Professor Gangreen\u2019s young corporate prodigy goes rogue, the tomatoes start thinking for themselves. The vine gets smarter. The vine gets faster. The vine, for the first time, gets a plan.",
-      "background": "https://live.metahub.space/background/medium/tt36415530/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36415530/img",
-      "imdbRating": "4.3",
-      "runtime": "96 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36415530.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33095251",
-      "type": "movie",
-      "name": "Tony",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "A 19-year-old Anthony Bourdain travels to Provincetown and stumbles into the chaotic world of a restaurant kitchen, setting off a summer that will shape the course of his life.",
-      "background": "https://images.metahub.space/background/medium/tt33095251/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33095251/img",
-      "imdbRating": "7.6",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33095251.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32298494",
-      "type": "movie",
-      "name": "Late Fame",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Legendary New York poet Ed Saxberger's forgotten works captivate an eccentric group of young creatives, reigniting his artistic passion. Their intrigue intertwines with the bewitching presence of actress Gloria.",
-      "background": "https://images.metahub.space/background/medium/tt32298494/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32298494/img",
-      "imdbRating": "6.9",
-      "runtime": "97 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32298494.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt12317180",
-      "type": "movie",
-      "name": "A Social Contract",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A Fourth of July dinner turns deadly when a nuclear strike is announced. A helicopter is coming for Senator Wilde\u2014but only three others can join him. Guests fight to prove who deserves a seat before time runs out.",
-      "background": "https://live.metahub.space/background/medium/tt12317180/img",
-      "logo": "https://live.metahub.space/logo/medium/tt12317180/img",
-      "imdbRating": "5.4",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12317180.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10378420",
-      "type": "movie",
-      "name": "The Weird Kidz",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Comedy",
-        "Horror"
-      ],
-      "description": "Three 12-year-old boys, including the precocious Dug, excitedly tag along with Dug\u2019s older brother and his new girlfriend for a night of fireside camping. Their good times are rudely interrupted, though, when a local monster legend known as the \u201cNight Child\u201d turns out to be all too real.",
-      "background": "https://live.metahub.space/background/medium/tt10378420/img",
-      "logo": "https://live.metahub.space/logo/medium/tt10378420/img",
-      "imdbRating": "6.8",
-      "runtime": "81 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10378420.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40096986",
-      "type": "movie",
-      "name": "Come Away With Me",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance"
-      ],
-      "description": "A chance encounter. An undeniable connection. Natalie Conner never expected a simple meeting to change the course of her life. But when she crosses paths with Luke Williams, their instant connection quickly turns into something neither of them can ignore. As their relationship deepens, Natalie discovers that Luke is hiding a secret that could change everything. Together, they must navigate the challenges that come with opening their hearts and trusting in a love neither saw coming. Come Away With Me is a heartfelt romance about taking a chance on love, embracing the unexpected, and finding the person who feels like home.",
-      "background": "https://live.metahub.space/background/medium/tt40096986/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40096986/img",
-      "imdbRating": "5.9",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40096986.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34895535",
-      "type": "movie",
-      "name": "Nimrods",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "description": "Three buddies drive cross-country in a van, causing mayhem and mischief while racing to LA for their big break: opening for Green Day on New Year's Eve.",
-      "background": "https://images.metahub.space/background/medium/tt34895535/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34895535/img",
-      "imdbRating": "7.0",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34895535.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt30505578",
-      "type": "movie",
-      "name": "Feed",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
-      "background": "https://images.metahub.space/background/medium/tt30505578/img",
-      "logo": "https://images.metahub.space/logo/medium/tt30505578/img",
-      "imdbRating": "3.7",
-      "runtime": "82 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30505578.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt8820258",
-      "type": "movie",
-      "name": "Super Troopers 3",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime",
-        "Mystery"
-      ],
-      "description": "When Farva's over-the-top Indian engagement to Thorny's sister spirals into chaos, the Super Troopers must navigate Thorny's schemes to break up the relationship, all while trying to bring down a pernicious new drug ring.",
-      "background": "https://images.metahub.space/background/medium/tt8820258/img",
-      "logo": "https://images.metahub.space/logo/medium/tt8820258/img",
-      "imdbRating": "6.1",
-      "runtime": "104 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8820258.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42359281",
-      "type": "movie",
-      "name": "The Wandering Creature (And Other Tales)",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Science Fiction",
-        "Thriller"
-      ],
-      "description": "Writer/director Christopher R. Mihm takes a stab (pun intended) at an anthology movie in the vein of \"Twilight Zone: The Movie,\" \"Trilogy of Terror,\" and \"Creepshow,\" albeit in his signature retro-B-movie style! In a series of linked, short tales-of-horror, an unmanned spacecraft returning from the asteroid Vesta breaks up upon re-entry into the Earth's atmosphere and scatters sample containers across Phantom Lake County! Not-so-unexpectedly, contact with the mysterious, otherworldly contents of these canisters creates a whole host of terrifying creatures\u2014like mushroom monsters, killer garden gnomes, and more!",
-      "background": "https://live.metahub.space/background/medium/tt42359281/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42359281/img",
-      "imdbRating": "3.4",
-      "runtime": "73 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42359281.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43657327",
-      "type": "movie",
-      "name": "Big Chicken: A Fast Food Conspiracy",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Comedian Mo Gilligan embarks on a daring 28-day journey across the UK and US, eating only fried chicken to explore the craving and the industry fueling it.",
-      "background": "https://images.metahub.space/background/medium/tt43657327/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43657327/img",
-      "imdbRating": "5.8",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43657327.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39053703",
-      "type": "movie",
-      "name": "Ice Twister",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "A family in a mountain cabin faces a deadly ice tornado that blocks escape routes. As the storm tears apart their shelter and tensions rise, they must choose between braving the elements or staying put to face the natural disaster from hell.",
-      "background": "https://live.metahub.space/background/medium/tt39053703/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39053703/img",
-      "imdbRating": "4.2",
-      "runtime": "79 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39053703.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt18289368",
-      "type": "movie",
-      "name": "Company of Shadows",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Randy, an openly gay, successful angel investor meets with James, a potential client. Randy suspects James is someone who severely wronged him in the past. When he decides to confront James with his suspicion, James denies. Things get complicated when a severe earthquake traps them in the remote cabin where their meeting takes place.",
-      "background": "https://live.metahub.space/background/medium/tt18289368/img",
-      "logo": "https://live.metahub.space/logo/medium/tt18289368/img",
-      "imdbRating": "5.9",
-      "runtime": "73 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18289368.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39380663",
-      "type": "movie",
-      "name": "Taming the Mouth",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "At the world's most dangerous river entrance, generations of mariners, engineers, and workers battle the raw force of the Columbia River Bar-and the monumental effort to tame it forever changed the American West.",
-      "background": "https://live.metahub.space/background/medium/tt39380663/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39380663/img",
-      "imdbRating": "8.4",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39380663.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43732886",
-      "type": "movie",
-      "name": "WWE SummerSlam 2026: Sunday",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama"
-      ],
-      "description": "The 2026 SummerSlam, also promoted as SummerSlam: Minnesota, is a professional wrestling pay-per-view (PPV) and livestreaming event produced by WWE. It is the 39th annual SummerSlam and took place as a two-night event on August 1st and 2nd at U.S. Bank Stadium in Minneapolis, Minnesota.",
-      "background": "https://live.metahub.space/background/medium/tt43732886/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43732886/img",
-      "imdbRating": "7.9",
-      "runtime": "173 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43732886.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40408160",
-      "type": "movie",
-      "name": "The Little Girl Who Didn't Exist",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "When Mel tries to meet the parents of her daughter's new playmate Sara, she finds that everyone claims the child doesn't exist. But as evidence mounts that Sara is real, Mel becomes convinced that someone is hiding the girl to conceal a dark secret.",
-      "background": "https://live.metahub.space/background/medium/tt40408160/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40408160/img",
-      "imdbRating": "5.9",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40408160.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
