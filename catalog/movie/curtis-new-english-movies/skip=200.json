@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt14129116",
+      "type": "movie",
+      "name": "A Talent for Murder",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Crime",
+        "Drama"
+      ],
+      "description": "A mysterious young man from a New York publisher is sent to Switzerland to persuade the renowned writer Patricia Highsmith to write one final installment of the Ripley anthology.",
+      "background": "https://images.metahub.space/background/medium/tt14129116/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14129116/img",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14129116.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt45077719",
+      "type": "movie",
+      "name": "Christmas to the Rescue",
+      "releaseInfo": "2026",
+      "genres": [
+        "Family"
+      ],
+      "description": "Four foster kids on the run find shelter in a mansion after rescuing a stray dog. When they uncover a robbery plot, they risk everything to stop it\u2014earning a second chance at family and love by Christmas",
+      "background": "https://live.metahub.space/background/medium/tt45077719/img",
+      "logo": "https://live.metahub.space/logo/medium/tt45077719/img",
+      "imdbRating": "7.0",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45077719.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39140891",
       "type": "movie",
       "name": "A Toymaker's Christmas Romance",
@@ -330,6 +363,22 @@
       "imdbRating": "4.0",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38907742.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33605322",
+      "type": "movie",
+      "name": "Conceivable",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "When faced with an unexpected pregnancy, a couple in midlife must navigate their beliefs, relationships, and the support of their community. A compelling story that explores the complexities of family, faith, and the choices that define us.",
+      "background": "https://live.metahub.space/background/medium/tt33605322/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33605322/img",
+      "imdbRating": "5.4",
+      "runtime": "113 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33605322.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -726,7 +775,7 @@
       "description": "It presents a new anthology in which music and sound become a source of terror.",
       "background": "https://images.metahub.space/background/medium/tt43739386/img",
       "logo": "https://images.metahub.space/logo/medium/tt43739386/img",
-      "imdbRating": "4.2",
+      "imdbRating": "6.7",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43739386.jpg?fallback=true",
       "posterShape": "poster"
@@ -967,6 +1016,21 @@
       "imdbRating": "7.7",
       "runtime": "82 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt19860734.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43690692",
+      "type": "movie",
+      "name": "Don't Say Nothing",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "A mute ex-con witnesses a murder from his apartment window, but without a voice, no one believes him. As anonymous threats escalate, he and his wife uncover a deadly conspiracy determined to keep them silent.",
+      "background": "https://live.metahub.space/background/medium/tt43690692/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43690692/img",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43690692.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1438,7 +1502,7 @@
       "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
       "background": "https://images.metahub.space/background/medium/tt35682658/img",
       "logo": "https://images.metahub.space/logo/medium/tt35682658/img",
-      "imdbRating": "4.2",
+      "imdbRating": "6.4",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35682658.jpg?fallback=true",
       "posterShape": "poster"
@@ -1454,7 +1518,6 @@
       "description": "K2's first winter ascent claimed 5 lives, revealing modern alpinism's struggles with commercialization, social media impact, and conflicts between marginalized climbers and traditional elites.",
       "background": "https://images.metahub.space/background/medium/tt39150288/img",
       "logo": "https://images.metahub.space/logo/medium/tt39150288/img",
-      "imdbRating": "7.3",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150288.jpg?fallback=true",
       "posterShape": "poster"
@@ -1590,76 +1653,6 @@
       "imdbRating": "6.4",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49020795.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44751019",
-      "type": "movie",
-      "name": "Honey's Christmas Wish",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance"
-      ],
-      "description": "After a variety of mysterious gifts and good deeds pop up around Honey's Guesthouse, Brittany tries to uncover who amongst the visitors is behind it in this charming Christmas whodunnit.",
-      "background": "https://live.metahub.space/background/medium/tt44751019/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44751019/img",
-      "imdbRating": "6.8",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44751019.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32131697",
-      "type": "movie",
-      "name": "Creature Fear",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "A starving felon\u2019s descent into madness turns violent after eating diseased venison, unraveling the lives of two musicians in a small Wisconsin town.",
-      "background": "https://live.metahub.space/background/medium/tt32131697/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32131697/img",
-      "imdbRating": "5.4",
-      "runtime": "82 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32131697.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt26746487",
-      "type": "movie",
-      "name": "Men of Law",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "A retired detective and his cousin launch a rescue operation when the detective's daughter is kidnapped by a trafficking ring, and law enforcement isn't doing their job.",
-      "background": "https://live.metahub.space/background/medium/tt26746487/img",
-      "logo": "https://live.metahub.space/logo/medium/tt26746487/img",
-      "imdbRating": "6.7",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26746487.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44568097",
-      "type": "movie",
-      "name": "The Widower: 'Til Death Do Us Part",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "description": "A journalist and a detective uncover the truth about a killer whose charm masked a trail of failed marriages and suspicious deaths.",
-      "background": "https://images.metahub.space/background/medium/tt44568097/img",
-      "logo": "https://images.metahub.space/logo/medium/tt44568097/img",
-      "imdbRating": "6.6",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44568097.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
