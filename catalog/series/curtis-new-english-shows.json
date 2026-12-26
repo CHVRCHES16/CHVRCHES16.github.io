@@ -16,6 +16,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt37196475",
+      "type": "series",
+      "name": "Frisco King",
+      "releaseInfo": "2027\u2013",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
+      "background": "https://images.metahub.space/background/medium/tt37196475/img",
+      "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
+      "runtime": "41 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt36881756",
       "type": "series",
       "name": "Ted: The Animated Series",
@@ -219,21 +235,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt48343927/img",
       "imdbRating": "6.4",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48343927.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt50366235",
-      "type": "series",
-      "name": "Salish's 12 Games of Christmas",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Salish Matter and seven of her closest friends compete in 12 epic holiday challenges for a mountain of Christmas presents, hosted by her dad, Jordan. But there's a twist: a Christmas imposter is hiding among them, out to sabotage the games and swipe the gifts. Can they unwrap the culprit before it\u2019s too late?",
-      "background": "https://live.metahub.space/background/medium/tt50366235/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50366235/img",
-      "imdbRating": "4.1",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50366235.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -703,7 +704,7 @@
       "description": "Jack Dee, Daisy May Cooper, Phil Wang, Lou Sanders, Reece Shearsmith, Harriet Dyer and Tom Allen face off in a tense mind game, aiming to crack rivals without losing composure. Jimmy Carr returns as host, with Roisin Conaty back a...",
       "background": "https://images.metahub.space/background/medium/tt44385073/img",
       "logo": "https://images.metahub.space/logo/medium/tt44385073/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.7",
       "runtime": "32 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44385073.jpg?fallback=true",
       "posterShape": "poster"
@@ -738,6 +739,21 @@
       "logo": "https://live.metahub.space/logo/medium/tt48356732/img",
       "imdbRating": "6.7",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt48356732.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35926686",
+      "type": "series",
+      "name": "It Gets Worse",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Three best friends from college face eviction in London. As they scatter across the city, they navigate friendship, dating disasters, and adulting - all while the world crumbles around them.",
+      "background": "https://images.metahub.space/background/medium/tt35926686/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35926686/img",
+      "runtime": "25 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35926686.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1567,22 +1583,6 @@
       "imdbRating": "6.1",
       "runtime": "52 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36789137",
-      "type": "series",
-      "name": "The Kevin Langue Show",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Reality"
-      ],
-      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
-      "background": "https://live.metahub.space/background/medium/tt36789137/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
-      "imdbRating": "8.7",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
