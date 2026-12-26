@@ -1,6 +1,76 @@
 {
   "metas": [
     {
+      "id": "tt44751019",
+      "type": "movie",
+      "name": "Honey's Christmas Wish",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance"
+      ],
+      "description": "After a variety of mysterious gifts and good deeds pop up around Honey's Guesthouse, Brittany tries to uncover who amongst the visitors is behind it in this charming Christmas whodunnit.",
+      "background": "https://live.metahub.space/background/medium/tt44751019/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44751019/img",
+      "imdbRating": "6.8",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44751019.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32131697",
+      "type": "movie",
+      "name": "Creature Fear",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A starving felon\u2019s descent into madness turns violent after eating diseased venison, unraveling the lives of two musicians in a small Wisconsin town.",
+      "background": "https://live.metahub.space/background/medium/tt32131697/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32131697/img",
+      "imdbRating": "5.4",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32131697.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt26746487",
+      "type": "movie",
+      "name": "Men of Law",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "A retired detective and his cousin launch a rescue operation when the detective's daughter is kidnapped by a trafficking ring, and law enforcement isn't doing their job.",
+      "background": "https://live.metahub.space/background/medium/tt26746487/img",
+      "logo": "https://live.metahub.space/logo/medium/tt26746487/img",
+      "imdbRating": "6.7",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26746487.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44568097",
+      "type": "movie",
+      "name": "The Widower: 'Til Death Do Us Part",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "description": "A journalist and a detective uncover the truth about a killer whose charm masked a trail of failed marriages and suspicious deaths.",
+      "background": "https://images.metahub.space/background/medium/tt44568097/img",
+      "logo": "https://images.metahub.space/logo/medium/tt44568097/img",
+      "imdbRating": "6.6",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44568097.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38915511",
       "type": "movie",
       "name": "Feel The Burn",
@@ -1586,75 +1656,6 @@
       "imdbRating": "7.1",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43746294.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43640339",
-      "type": "movie",
-      "name": "Resident Dead",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "A father battles hordes of undead with his stricken daughter to reach the cure before she turns. If he reaches the lab with the vaccine in time he believes his daughter will be safe. Unfortunately, the most horrific challenge awai...",
-      "background": "https://images.metahub.space/background/medium/tt43640339/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43640339/img",
-      "imdbRating": "3.7",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43640339.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37593831",
-      "type": "movie",
-      "name": "Dark Hollow",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "When a nightmarish monster emerges from the depths of an Appalachian coal mine, a young mother must hunt down the creature to protect her home and save her family.",
-      "background": "https://images.metahub.space/background/medium/tt37593831/img",
-      "logo": "https://images.metahub.space/logo/medium/tt37593831/img",
-      "imdbRating": "3.5",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37593831.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37547609",
-      "type": "movie",
-      "name": "CHAT",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
-      "background": "https://live.metahub.space/background/medium/tt37547609/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37547609/img",
-      "imdbRating": "2.9",
-      "runtime": "94 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37547609.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39196981",
-      "type": "movie",
-      "name": "Chronovisor",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mystery",
-        "Science Fiction"
-      ],
-      "description": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
-      "background": "https://live.metahub.space/background/medium/tt39196981/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39196981/img",
-      "imdbRating": "6.9",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39196981.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
