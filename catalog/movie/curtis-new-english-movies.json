@@ -1,6 +1,12 @@
 {
   "metas": [
     {
+      "id": "tt53974306",
+      "type": "movie",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53974306.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt52569868",
       "type": "movie",
       "name": "Gabriel Iglesias: Lone Star Fluffy",
@@ -106,6 +112,7 @@
       "description": "Billie (Anderson) is a workaholic realtor who heads home for Christmas but her journey is derailed after a loveable but chaotic canine named Yappy almost causes her car to crash. After talking to Yappy's owner, the mysterious yet ...",
       "background": "https://images.metahub.space/background/medium/tt46076921/img",
       "logo": "https://images.metahub.space/logo/medium/tt46076921/img",
+      "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076921.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -505,7 +512,7 @@
       "description": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
       "background": "https://images.metahub.space/background/medium/tt29719182/img",
       "logo": "https://images.metahub.space/logo/medium/tt29719182/img",
-      "imdbRating": "4.1",
+      "imdbRating": "5.8",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29719182.jpg?fallback=true",
       "posterShape": "poster"
@@ -809,6 +816,24 @@
       "imdbRating": "7.1",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34230169.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41450536",
+      "type": "movie",
+      "name": "Canine Royale",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Action"
+      ],
+      "description": "This laugh-out-loud animated adventure follows the world's most charming canine spy, 00K9, as he teams up with glamorous poodle superstar Tinky Bigmoore for a high-stakes mystery in the dazzling, multi-species metropolis of Furrywood.",
+      "background": "https://live.metahub.space/background/medium/tt41450536/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41450536/img",
+      "imdbRating": "1.2",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41450536.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1604,40 +1629,6 @@
       "imdbRating": "9.9",
       "runtime": "93 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40887169.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35871285",
-      "type": "movie",
-      "name": "KILL/SAVE",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Action"
-      ],
-      "description": "In a locked-down megacity where reality is optional, a lonely programmer risks his mind to rescue his girlfriend from a virtual prison \u2014 only to face a truth that challenges the very meaning of salvation and free will.",
-      "background": "https://live.metahub.space/background/medium/tt35871285/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35871285/img",
-      "imdbRating": "7.0",
-      "runtime": "94 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35871285.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt51201053",
-      "type": "movie",
-      "name": "Darius Rucker: They Called Me Hootie",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "description": "Darius Rucker gets deeply personal about the cost of stardom, revealing his struggles with drugs and alcohol, the breakdown of his marriage and brushes with death. Through candid interviews with collaborators, friends and family, new footage from the road and in the studio as he records his forthcoming album and never-before-seen tape dating back to the start of Hootie & the Blowfish, this documentary traces the full journey of his extraordinary career, revealing a deeply personal story of ambition, resilience and reinvention.",
-      "background": "https://live.metahub.space/background/medium/tt51201053/img",
-      "logo": "https://live.metahub.space/logo/medium/tt51201053/img",
-      "imdbRating": "7.3",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51201053.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
