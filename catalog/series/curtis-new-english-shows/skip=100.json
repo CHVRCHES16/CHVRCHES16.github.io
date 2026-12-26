@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt36789137",
+      "type": "series",
+      "name": "The Kevin Langue Show",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
+      "background": "https://live.metahub.space/background/medium/tt36789137/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
+      "imdbRating": "8.7",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44842745",
       "type": "series",
       "name": "Welcome to the Family: The Murder of Dan Markel",
