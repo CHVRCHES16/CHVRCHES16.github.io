@@ -1,6 +1,70 @@
 {
   "metas": [
     {
+      "id": "tt41605854",
+      "type": "movie",
+      "name": "The Odyssey",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Drama"
+      ],
+      "description": "After a decade of battle, a Greek king embarks on a perilous voyage home to his wife and kingdom. He must navigate supernatural threats and divine wrath that prove far more dangerous than any war he's fought.",
+      "background": "https://images.metahub.space/background/medium/tt41605854/img",
+      "logo": "https://images.metahub.space/logo/medium/tt41605854/img",
+      "imdbRating": "1.8",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41605854.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33296064",
+      "type": "movie",
+      "name": "Night of the Living Dead",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
+      "background": "https://live.metahub.space/background/medium/tt33296064/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33296064/img",
+      "imdbRating": "3.0",
+      "runtime": "87 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33296064.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39643966",
+      "type": "movie",
+      "name": "Mary Oliver: Saved by the Beauty of the World",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "From a lonely childhood to literary fame, her life was shaped by devotion to nature, paying attention, and the long journey toward learning to love and to be loved.  If poetry had a pop icon, Mary Oliver would be it.",
+      "background": "https://live.metahub.space/background/medium/tt39643966/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39643966/img",
+      "imdbRating": "7.5",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39643966.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt21607284",
+      "type": "movie",
+      "name": "Dragon Lizard Lord vs. Gorilla Monkey King",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction"
+      ],
+      "description": "Typhon invades America. Zeus hits Miami and storms inland to crush Washington DC and clash with the mighty Dragon Lizard Lord in the ultimate battle of the big boys. In a panicked stricken madness, the humans unleash giant Robots.",
+      "background": "https://live.metahub.space/background/medium/tt21607284/img",
+      "logo": "https://live.metahub.space/logo/medium/tt21607284/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21607284.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt27127565",
       "type": "movie",
       "name": "Christmas on the North Pole Express",
@@ -184,54 +248,6 @@
       "imdbRating": "3.8",
       "runtime": "76 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40002751.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43587276",
-      "type": "movie",
-      "name": "NXT The Great American Bash 2026",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "The 2026 NXT The Great American Bash, also promoted as NXT The Great American Bash: Orlando, is a professional wrestling livestreaming event produced by WWE. It is the 14th Great American Bash under the WWE banner, the seventh annual produced specifically for its developmental brand NXT, and the 28th Great American Bash event overall.",
-      "background": "https://live.metahub.space/background/medium/tt43587276/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43587276/img",
-      "imdbRating": "7.1",
-      "runtime": "150 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43587276.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41693774",
-      "type": "movie",
-      "name": "TNA Slammiversary 2026",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "The 2026 Slammiversary is an upcoming professional wrestling pay-per-view (PPV) event produced by Total Nonstop Action Wrestling (TNA). It will take place on June 28, 2026, at the Agganis Arena in Boston, Massachusetts. It will be the 22nd event under the Slammiversary chronology, and will celebrate the promotion's 24th anniversary.",
-      "background": "https://live.metahub.space/background/medium/tt41693774/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41693774/img",
-      "imdbRating": "7.8",
-      "runtime": "170 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41693774.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39053701",
-      "type": "movie",
-      "name": "Raptor Attack",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A genetically engineered raptor escapes a secret lab and stalks a family visiting their grandmother's farmhouse, forcing them to fight for survival.",
-      "background": "https://live.metahub.space/background/medium/tt39053701/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39053701/img",
-      "imdbRating": "2.4",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39053701.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
