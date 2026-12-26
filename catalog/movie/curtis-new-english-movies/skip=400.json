@@ -1,6 +1,75 @@
 {
   "metas": [
     {
+      "id": "tt43640339",
+      "type": "movie",
+      "name": "Resident Dead",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "A father battles hordes of undead with his stricken daughter to reach the cure before she turns. If he reaches the lab with the vaccine in time he believes his daughter will be safe. Unfortunately, the most horrific challenge awai...",
+      "background": "https://images.metahub.space/background/medium/tt43640339/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43640339/img",
+      "imdbRating": "3.7",
+      "runtime": "89 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43640339.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37593831",
+      "type": "movie",
+      "name": "Dark Hollow",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "When a nightmarish monster emerges from the depths of an Appalachian coal mine, a young mother must hunt down the creature to protect her home and save her family.",
+      "background": "https://images.metahub.space/background/medium/tt37593831/img",
+      "logo": "https://images.metahub.space/logo/medium/tt37593831/img",
+      "imdbRating": "3.5",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37593831.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37547609",
+      "type": "movie",
+      "name": "CHAT",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A family's fresh start unravels when their son discovers an AI powered tablet, unleashing a wave of terror tied not only to the supernatural but to dark secrets of greed and corruption that surround them.",
+      "background": "https://live.metahub.space/background/medium/tt37547609/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37547609/img",
+      "imdbRating": "2.9",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37547609.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39196981",
+      "type": "movie",
+      "name": "Chronovisor",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Science Fiction"
+      ],
+      "description": "A French academic is seduced into a world of untold histories in her scholarly quest to uncover the mystery of a history-capturing camera-like machine created by clandestine Benedictine monks.",
+      "background": "https://live.metahub.space/background/medium/tt39196981/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39196981/img",
+      "imdbRating": "6.9",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39196981.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38120423",
       "type": "movie",
       "name": "Super Nature",
@@ -1601,72 +1670,6 @@
       "imdbRating": "5.0",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8885006.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38973780",
-      "type": "movie",
-      "name": "The Mummy: Reckoning",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "In the closing days of the Second World War, the SS attempt to manufacture immortality using stolen Egyptian funerary rites. What they create is not eternal life, but a mummified revenant, a sadistic officer bound into undeath by occult ritual. Buried, forgotten, and sealed beneath a British coastal fort, the relic waits. When it is uncovered decades later, the war resumes, only this time it is personal.",
-      "background": "https://live.metahub.space/background/medium/tt38973780/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38973780/img",
-      "imdbRating": "3.6",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38973780.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37679072",
-      "type": "movie",
-      "name": "Mega Lightning 3",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Horror"
-      ],
-      "description": "As a record-breaking superstorm slams a remote forest cabin, a woman must outwit a storm-haunted killer known as \"the Woodsman\" to rescue a teenager from her group before the lightning takes them all.",
-      "background": "https://live.metahub.space/background/medium/tt37679072/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37679072/img",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37679072.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35048414",
-      "type": "movie",
-      "name": "Lockjaw",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "Six weeks after getting into a drunk driving accident that leaves her jaw wired shut, Rayna tries to have a fun night out with her friends.",
-      "background": "https://live.metahub.space/background/medium/tt35048414/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35048414/img",
-      "imdbRating": "7.0",
-      "runtime": "77 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35048414.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43504968",
-      "type": "movie",
-      "name": "Jurassic Rampage",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller",
-        "Science Fiction"
-      ],
-      "description": "Dinosaurs transported by armored truck escape into a nearby neighborhood. A family trapped there must survive the deadly onslaught.",
-      "background": "https://live.metahub.space/background/medium/tt43504968/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43504968/img",
-      "imdbRating": "3.7",
-      "runtime": "79 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43504968.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
