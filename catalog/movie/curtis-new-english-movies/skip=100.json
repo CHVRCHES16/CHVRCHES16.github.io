@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "tt35871285",
+      "type": "movie",
+      "name": "KILL/SAVE",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Action"
+      ],
+      "description": "In a locked-down megacity where reality is optional, a lonely programmer risks his mind to rescue his girlfriend from a virtual prison \u2014 only to face a truth that challenges the very meaning of salvation and free will.",
+      "background": "https://live.metahub.space/background/medium/tt35871285/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35871285/img",
+      "imdbRating": "7.0",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35871285.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt51201053",
+      "type": "movie",
+      "name": "Darius Rucker: They Called Me Hootie",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "description": "Darius Rucker gets deeply personal about the cost of stardom, revealing his struggles with drugs and alcohol, the breakdown of his marriage and brushes with death. Through candid interviews with collaborators, friends and family, new footage from the road and in the studio as he records his forthcoming album and never-before-seen tape dating back to the start of Hootie & the Blowfish, this documentary traces the full journey of his extraordinary career, revealing a deeply personal story of ambition, resilience and reinvention.",
+      "background": "https://live.metahub.space/background/medium/tt51201053/img",
+      "logo": "https://live.metahub.space/logo/medium/tt51201053/img",
+      "imdbRating": "7.3",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51201053.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt51317823",
       "type": "movie",
       "name": "In Another Life",
@@ -1630,39 +1664,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
       "runtime": "93 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40311603.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14129116",
-      "type": "movie",
-      "name": "A Talent for Murder",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Crime",
-        "Drama"
-      ],
-      "description": "A mysterious young man from a New York publisher is sent to Switzerland to persuade the renowned writer Patricia Highsmith to write one final installment of the Ripley anthology.",
-      "background": "https://images.metahub.space/background/medium/tt14129116/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14129116/img",
-      "runtime": "106 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14129116.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt45077719",
-      "type": "movie",
-      "name": "Christmas to the Rescue",
-      "releaseInfo": "2026",
-      "genres": [
-        "Family"
-      ],
-      "description": "Four foster kids on the run find shelter in a mansion after rescuing a stray dog. When they uncover a robbery plot, they risk everything to stop it\u2014earning a second chance at family and love by Christmas",
-      "background": "https://live.metahub.space/background/medium/tt45077719/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45077719/img",
-      "imdbRating": "7.0",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45077719.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
