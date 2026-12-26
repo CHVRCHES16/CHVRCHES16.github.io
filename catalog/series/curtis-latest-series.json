@@ -583,20 +583,6 @@
       "runtime": "20 min"
     },
     {
-      "id": "tt32132697",
-      "type": "series",
-      "name": "Route 187",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Citizens combat urban violence until a bus driver and student's murders by thugs spark outrage, leading authorities to hunt the culprits captured on video.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32132697.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/Agx8RmlBBDJrlH9MyUOd5JYYZPS.jpg"
-    },
-    {
       "id": "tt38218082",
       "type": "series",
       "name": "Crew Girl",
@@ -1087,6 +1073,19 @@
       "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
     },
     {
+      "id": "tt41508977",
+      "type": "series",
+      "name": "Hulk Hogan: Real American",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Before he was Hulk Hogan, he was Terry Bollea. Uncover the man behind the legend in this unfiltered documentary featuring his very last interview.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41508977.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/v5DsZ3fnWSGfcIzt8twiFWz2JbL.jpg"
+    },
+    {
       "id": "tt10970762",
       "type": "series",
       "name": "The Testaments",
@@ -1113,6 +1112,22 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36594331.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg"
+    },
+    {
+      "id": "tt33086804",
+      "type": "series",
+      "name": "Rooster Fighter",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy",
+        "Comedy"
+      ],
+      "description": "Keiji is more than just an ordinary rooster\u2014he's humanity's greatest defender! His opponents may be ten stories tall, but nothing is bigger than his stout heart and his fearsome battle cry\u2014Kokekokko!",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33086804.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg"
     },
     {
       "id": "tt37022512",
@@ -1287,19 +1302,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268630.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
-    },
-    {
-      "id": "tt36998986",
-      "type": "series",
-      "name": "Mr. Scorsese",
-      "releaseInfo": "2025",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36998986.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/yvToMgv3CHs7T4yQe9EPsMgEXG3.jpg"
     },
     {
       "id": "tt33550053",
