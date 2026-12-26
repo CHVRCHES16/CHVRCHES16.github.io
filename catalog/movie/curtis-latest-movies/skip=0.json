@@ -31,6 +31,20 @@
       "runtime": "76 min"
     },
     {
+      "id": "tt51000136",
+      "type": "movie",
+      "name": "The Chosen: The Three Kings",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "An impossible bright light over the tiny town of Bethlehem astonishes even distant lands. But for three kings, it fulfills a prophecy signaling the birth of a new ruler. Terrified of regime change or even death, they set out on a high-stakes journey to pay tribute to the newborn king. But when they arrive, their shocking discovery changes their lives, and the entire world, forever.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51000136.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/g1usV1NkXUuq6gasZkxn0RzAFTx.jpg",
+      "runtime": "57 min"
+    },
+    {
       "id": "tt42694116",
       "type": "movie",
       "name": "the eternal sunshine tour",
@@ -155,21 +169,6 @@
       "runtime": "115 min"
     },
     {
-      "id": "tt38213251",
-      "type": "movie",
-      "name": "Heartland",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38213251.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
-      "runtime": "114 min"
-    },
-    {
       "id": "tt47791876",
       "type": "movie",
       "name": "Snoopy Presents: 12 Days of Snoopy",
@@ -183,6 +182,22 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/3gIGgmK27lt3YK9EUnZ6iXMHg7Q.jpg",
       "runtime": "33 min"
+    },
+    {
+      "id": "tt38420997",
+      "type": "movie",
+      "name": "The Gospel of Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Family",
+        "Drama"
+      ],
+      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38420997.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
+      "runtime": "103 min"
     },
     {
       "id": "tt35866986",
@@ -243,7 +258,7 @@
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38058097.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/4gOsPyhL50VaSpmHXffquJsbYQB.jpg",
+      "background": "https://image.tmdb.org/t/p/original/4qs6r9Qg1OuwUcoapD1hsEx7MPz.jpg",
       "runtime": "122 min"
     },
     {
@@ -468,21 +483,6 @@
       "runtime": "77 min"
     },
     {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him \u2013 and the beliefs threatening to unravel within.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
-      "runtime": "112 min"
-    },
-    {
       "id": "tt6933238",
       "type": "movie",
       "name": "UNABOMBER",
@@ -497,6 +497,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/fADahnU1BPuErlIcALx65eJdtQo.jpg",
       "runtime": "101 min"
+    },
+    {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him \u2013 and the beliefs threatening to unravel within.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/45Mbs6dmn2W0hvuyxXPDkKREHpP.jpg",
+      "runtime": "112 min"
     },
     {
       "id": "tt13609648",
@@ -574,21 +589,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
       "runtime": "142 min"
-    },
-    {
-      "id": "tt29714073",
-      "type": "movie",
-      "name": "Bad Apples",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
-      "runtime": "100 min"
     },
     {
       "id": "tt31349844",
