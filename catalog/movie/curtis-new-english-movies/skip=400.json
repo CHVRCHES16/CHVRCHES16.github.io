@@ -1,6 +1,41 @@
 {
   "metas": [
     {
+      "id": "tt31349844",
+      "type": "movie",
+      "name": "Runner",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl.",
+      "background": "https://images.metahub.space/background/medium/tt31349844/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
+      "imdbRating": "6.2",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31349844.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43746294",
+      "type": "movie",
+      "name": "Haunted Harmony Mysteries: Prelude to a Wedding",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "TV Movie"
+      ],
+      "description": "When Gethsemane is invited to play at a wedding, she and Eamon find themselves involved in the death of a member of the bridal party.",
+      "background": "https://live.metahub.space/background/medium/tt43746294/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43746294/img",
+      "imdbRating": "7.1",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43746294.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43640339",
       "type": "movie",
       "name": "Resident Dead",
@@ -133,7 +168,7 @@
       "description": "An ordinary bloke embarks on a 19-hour drive home, unaware of being pursued by two unhinged criminals. Once he discovers their motive, his journey turns into a brutal fight for survival.",
       "background": "https://images.metahub.space/background/medium/tt31434090/img",
       "logo": "https://images.metahub.space/logo/medium/tt31434090/img",
-      "imdbRating": "4.3",
+      "imdbRating": "6.4",
       "runtime": "97 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31434090.jpg?fallback=true",
       "posterShape": "poster"
@@ -1635,41 +1670,6 @@
       "imdbRating": "3.1",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38072958.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38353630",
-      "type": "movie",
-      "name": "Three Housewives and a Body",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie"
-      ],
-      "description": "Lorelai loves living in her neighborhood, right next to best friends Jackie and Ella. During girl's night at Jackie's house a home invasion goes terribly wrong when the three women accidentally kill a man.",
-      "background": "https://live.metahub.space/background/medium/tt38353630/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38353630/img",
-      "imdbRating": "4.6",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38353630.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt8885006",
-      "type": "movie",
-      "name": "She Stole My Son's Heart",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Mystery",
-        "TV Movie"
-      ],
-      "description": "After her last heart transplant fails, Maria is in desperate need of a new heart. Fearing it could give out at any moment, she turns down her boyfriend\u2019s proposal and heads out for a walk \u2014 only to mysteriously disappear. As the search intensifies, homicide and missing persons detective Vicky and her rookie partner are assigned to the case. With Maria's time running out, it becomes a race to uncover the truth behind Maria's disappearance before her failing heart gives out.",
-      "background": "https://live.metahub.space/background/medium/tt8885006/img",
-      "logo": "https://live.metahub.space/logo/medium/tt8885006/img",
-      "imdbRating": "5.0",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8885006.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
