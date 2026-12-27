@@ -1,6 +1,36 @@
 {
   "metas": [
     {
+      "id": "tt28656505",
+      "type": "movie",
+      "name": "The Nation",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A First Nation Chief develops radical ideas about sovereignty.",
+      "background": "https://live.metahub.space/background/medium/tt28656505/img",
+      "logo": "https://live.metahub.space/logo/medium/tt28656505/img",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28656505.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34584846",
+      "type": "movie",
+      "name": "Man of War",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "When an aid worker vanishes in the first hours of war in Ukraine, a former Navy SEAL and CIA operative crosses into the shattered country to bring her home-facing mercenaries, shifting battle lines, and ghosts he thought he left b...",
+      "background": "https://images.metahub.space/background/medium/tt34584846/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34584846/img",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34584846.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt41605854",
       "type": "movie",
       "name": "The Odyssey",
@@ -232,22 +262,6 @@
       "imdbRating": "4.3",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32515069.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40002751",
-      "type": "movie",
-      "name": "The Odyssey: The Real Story",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "After the fall of Troy, warrior-king Odysseus begins a perilous voyage home, only to be thrown into a decade of wandering across a world ruled by gods and monsters. He outwits cyclopes, resists enchantresses, and descends into the realm of the dead, while his family fights to survive in his absence.",
-      "background": "https://live.metahub.space/background/medium/tt40002751/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40002751/img",
-      "imdbRating": "3.8",
-      "runtime": "76 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40002751.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
