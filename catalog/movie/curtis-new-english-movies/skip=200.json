@@ -1,6 +1,37 @@
 {
   "metas": [
     {
+      "id": "tt43656794",
+      "type": "movie",
+      "name": "Making Marie Antoinette",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia\u2019s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
+      "background": "https://live.metahub.space/background/medium/tt43656794/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43656794/img",
+      "imdbRating": "7.1",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43656794.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40311603",
+      "type": "movie",
+      "name": "Ghosts: The Possession of Button House",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Fantasy"
+      ],
+      "background": "https://images.metahub.space/background/medium/tt40311603/img",
+      "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40311603.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt14129116",
       "type": "movie",
       "name": "A Talent for Murder",
@@ -998,7 +1029,7 @@
       "description": "A thorough and unvarnished analysis of Elon Musk, a technology billionaire who serves as the CEO of Tesla, SpaceX, and Twitter.",
       "background": "https://images.metahub.space/background/medium/tt27041231/img",
       "logo": "https://images.metahub.space/logo/medium/tt27041231/img",
-      "runtime": "238 min",
+      "runtime": "235 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27041231.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1617,42 +1648,6 @@
       "imdbRating": "7.7",
       "runtime": "81 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50465079.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt30692905",
-      "type": "movie",
-      "name": "Christmas at the Interlaken",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Romance",
-        "Drama"
-      ],
-      "description": "Seven strangers attend an exclusive holiday party at a historic inn during a heavy winter storm, only to find themselves mysteriously trapped inside. They soon discover they cannot leave until each person confronts their past and finds what they have been truly searching for.",
-      "background": "https://live.metahub.space/background/medium/tt30692905/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30692905/img",
-      "imdbRating": "5.7",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30692905.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt49020795",
-      "type": "movie",
-      "name": "BRICS, the Worlds New Masterminds?",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "History",
-        "War"
-      ],
-      "description": "The BRICS countries now represent half of the world's population and 40% of GDP. Seen by some as an anti-Western coalition and by others as an economic counterweight, the BRICS are gaining momentum in their desire to impose a new world order. For now, they are maneuvering to \"de-dollarize\" the global economy and rally as many countries in the \"global South\" as possible to their model. Tomorrow, will they succeed in supplanting Western institutions and values with their parallel organizations, or will Europe manage to rebalance the playing field?",
-      "background": "https://live.metahub.space/background/medium/tt49020795/img",
-      "logo": "https://live.metahub.space/logo/medium/tt49020795/img",
-      "imdbRating": "6.4",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49020795.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
