@@ -169,6 +169,21 @@
       "runtime": "115 min"
     },
     {
+      "id": "tt38213251",
+      "type": "movie",
+      "name": "Heartland",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Mystery"
+      ],
+      "description": "Former country music legend Misty Jones returns to Nashville to unravel the truth behind her rising-star niece's disappearance.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38213251.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/psTMZj8gvsfYVfvd7FZCHH4xL6P.jpg",
+      "runtime": "114 min"
+    },
+    {
       "id": "tt47791876",
       "type": "movie",
       "name": "Snoopy Presents: 12 Days of Snoopy",
@@ -310,21 +325,6 @@
       "runtime": "129 min"
     },
     {
-      "id": "tt40657922",
-      "type": "movie",
-      "name": "Omega",
-      "releaseInfo": "2026",
-      "genres": [
-        "Adventure",
-        "Action"
-      ],
-      "description": "After surviving a catastrophic tsunami, Raven is exiled to a remote prison island inhabited by colossal creatures known as Omegas. But when a new terror emerges, she must stop history from repeating itself - even if it costs her freedom.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40657922.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/cVXhhqmeZ9xIQTJ2PGsz8XB0BwT.jpg",
-      "runtime": "85 min"
-    },
-    {
       "id": "tt40311603",
       "type": "movie",
       "name": "Ghosts: The Possession of Button House",
@@ -434,23 +434,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/5yzM78Tp8nYwSCQtyRcmnHmCn5C.jpg",
       "runtime": "106 min"
-    },
-    {
-      "id": "tt39850240",
-      "type": "movie",
-      "name": "Angel and the Badman",
-      "releaseInfo": "2026",
-      "genres": [
-        "Western",
-        "Action",
-        "Adventure",
-        "Romance"
-      ],
-      "description": "A wounded outlaw finds unexpected mercy in the care of a rancher's daughter. The hope of love pulls him toward a different life until the law, and his violent past, close in on his new home. Now he must choose the kind of man he'll become.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39850240.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/hULWeQoEJUhiZ6NlANxsLoMJJ5p.jpg",
-      "runtime": "105 min"
     },
     {
       "id": "tt31450459",
@@ -769,6 +752,23 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/qO55CD8tgVL1T4WKn6zYFFiD6lL.jpg",
       "runtime": "51 min"
+    },
+    {
+      "id": "tt1341338",
+      "type": "movie",
+      "name": "Good Luck, Have Fun, Don't Die",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "A 'Man from the Future' arrives at an LA diner where he must recruit the precise combination of disgruntled patrons to join him on a one-night quest to save the world from the terminal threat of a rogue artificial intelligence.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt1341338.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/drRxbu2OHG0DEENptZ8wI5f0uEU.jpg",
+      "runtime": "134 min"
     },
     {
       "id": "tt15940132",
