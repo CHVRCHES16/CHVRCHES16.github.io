@@ -804,54 +804,6 @@
       "imdbRating": "7.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42605728.jpg?fallback=true",
       "posterShape": "poster"
-    },
-    {
-      "id": "tt38448408",
-      "type": "series",
-      "name": "The Killings at Parrish Station",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "A cosmic mystery intertwines with horror as a gruesome massacre at a remote research station plunges a detective into an inexplicable, decades-long mystery.",
-      "background": "https://live.metahub.space/background/medium/tt38448408/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38448408/img",
-      "imdbRating": "6.4",
-      "runtime": "48 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38448408.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43612025",
-      "type": "series",
-      "name": "Faultless: The Riders, Their Horses and the Pursuit of Excellence",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Top athletes from around the world arrive at Spruce Meadows for the 50th Anniversary Masters Tournament. Lillie Keenan and Kyle King are among the riders vying for the 34 remaining spots in Sunday's record-shattering five-million-dollar Grand Prix.",
-      "background": "https://live.metahub.space/background/medium/tt43612025/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43612025/img",
-      "imdbRating": "9.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43612025.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43719799",
-      "type": "series",
-      "name": "Aces: The ATP No.1 Club",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Four-part docuseries chronicling the obsession, sacrifice, and drive of the only 29 men who have reached world No. 1 in tennis.",
-      "background": "https://live.metahub.space/background/medium/tt43719799/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43719799/img",
-      "imdbRating": "8.1",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43719799.jpg?fallback=true",
-      "posterShape": "poster"
     }
   ]
 }
