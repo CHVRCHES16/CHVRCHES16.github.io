@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt50930548",
+      "type": "series",
+      "name": "Animal Oddballs",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Ryan Reynolds shines a spotlight on nature\u2019s quirkiest creatures and their oddball behavior, proving there\u2019s more than one way to thrive in the wild. From rock-sliding penguins to vegetarian spiders, these guys take a different path in life. Filled with humor, heart and surprising discoveries, these remarkable animals prove that in the wild, doing things differently can be a superpower.",
+      "background": "https://live.metahub.space/background/medium/tt50930548/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50930548/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50930548.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38935871",
       "type": "series",
       "name": "Living the Dream",
@@ -52,11 +66,14 @@
       "name": "Unaccustomed Earth",
       "releaseInfo": "2026\u2013",
       "genres": [
-        "Drama"
+        "Drama",
+        "Family",
+        "Romance"
       ],
-      "description": "When a health crisis forces a devoted mother and her family to return to the US, she confronts buried desires that upend her Indian American community.",
-      "background": "https://live.metahub.space/background/medium/tt36634761/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36634761/img",
+      "description": "In an affluent Indian-American enclave of Cambridge, a hidden romance resurfaces, sending shockwaves through the close community and testing cultural bonds, loyalties, and long-held traditions.",
+      "background": "https://images.metahub.space/background/medium/tt36634761/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36634761/img",
+      "runtime": "46 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36634761.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -107,21 +124,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt52829160/img",
       "imdbRating": "5.8",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52829160.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt51383874",
-      "type": "series",
-      "name": "Love Is Blind: South Africa",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Is love blind in Mzansi? Dineo and Solo Langa host this love experiment where South African singles date and connect sight unseen, hoping to find forever.",
-      "background": "https://live.metahub.space/background/medium/tt51383874/img",
-      "logo": "https://live.metahub.space/logo/medium/tt51383874/img",
-      "imdbRating": "5.6",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51383874.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
