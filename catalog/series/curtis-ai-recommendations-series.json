@@ -134,21 +134,6 @@
       "background": "https://image.tmdb.org/t/p/original/uYOYLFQ4q7asuhdiKXCqGaeAQUH.jpg"
     },
     {
-      "id": "tt36064406",
-      "type": "series",
-      "name": "Coven Academy",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Mystery",
-        "Drama",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "A coven protects their magic school from a dark fate.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36064406.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg"
-    },
-    {
       "id": "tt47021035",
       "type": "series",
       "name": "Cunk on Cinema",
@@ -161,6 +146,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt47021035.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/3NA7FxkqAaG1buZC1WtdPDpMlZg.jpg"
+    },
+    {
+      "id": "tt27497393",
+      "type": "series",
+      "name": "Stuart Fails to Save the Universe",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After accidentally creating a new multiverse, comic book store owner Stuart Bloom must locate a quantum-interference device to restore reality.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27497393.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/nW7oUFiJrIWwll4mZ8tYays7XRm.jpg",
+      "runtime": "24 min"
     },
     {
       "id": "tt35515227",
@@ -176,6 +176,36 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/faxI8ewOUkQRy4z4vwP6kci8Ilk.jpg",
       "runtime": "43 min"
+    },
+    {
+      "id": "tt36594331",
+      "type": "series",
+      "name": "Star Wars: Maul - Shadow Lord",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Action & Adventure",
+        "Animation",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "After the Clone Wars, Maul plots to rebuild his criminal syndicate on a planet untouched by the Empire.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36594331.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg"
+    },
+    {
+      "id": "tt36064406",
+      "type": "series",
+      "name": "Coven Academy",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Mystery",
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "A coven of teenage witches-in-training must protect New Orleans from a dark, looming threat, while navigating the perils of their magical high school, and forbidden first love.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36064406.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg"
     },
     {
       "id": "tt28230655",
@@ -194,21 +224,6 @@
       "background": "https://image.tmdb.org/t/p/original/zoa11EvyuasC3j7PmH1QGftrSvf.jpg"
     },
     {
-      "id": "tt32603995",
-      "type": "series",
-      "name": "Adventure Time: Side Quests",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Young hero Finn and his magical dog best friend Jake embark on adventures across the fantastical land of Ooo \u2014 partying with cloud people and punching evil in the butt along the way.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32603995.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg"
-    },
-    {
       "id": "tt33086804",
       "type": "series",
       "name": "Rooster Fighter",
@@ -225,19 +240,19 @@
       "background": "https://image.tmdb.org/t/p/original/nTDL4UmMLDBCeMtYh8F1LZtgmLV.jpg"
     },
     {
-      "id": "tt36594331",
+      "id": "tt32603995",
       "type": "series",
-      "name": "Star Wars: Maul - Shadow Lord",
+      "name": "Adventure Time: Side Quests",
       "releaseInfo": "2026\u2013",
       "genres": [
-        "Action & Adventure",
         "Animation",
+        "Action & Adventure",
         "Sci-Fi & Fantasy"
       ],
-      "description": "After the Clone Wars, Maul plots to rebuild his criminal syndicate on a planet untouched by the Empire.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36594331.jpg?fallback=true",
+      "description": "Young hero Finn and his magical dog best friend Jake embark on adventures across the fantastical land of Ooo \u2014 partying with cloud people and punching evil in the butt along the way.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32603995.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/cvvj1RXGmmAZ1FZr6CrUu8LgQm5.jpg"
+      "background": "https://image.tmdb.org/t/p/original/l75H7ymGd96jPWdIjvOXW0qvEM4.jpg"
     },
     {
       "id": "tt32375763",
@@ -269,20 +284,6 @@
       "background": "https://image.tmdb.org/t/p/original/8mmDLb108DoFZlE8sfc64TRqLvm.jpg"
     },
     {
-      "id": "tt33253070",
-      "type": "series",
-      "name": "M.I.A.",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Crime"
-      ],
-      "description": "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, sub-tropical kingdom. When her family's drug-running business shatters in tragedy, however, Etta embarks on a dangerous journey through Miami's neon-lit underbelly that will define who she is and what she's ultimately capable of.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33253070.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
-    },
-    {
       "id": "tt10970762",
       "type": "series",
       "name": "The Testaments",
@@ -307,6 +308,20 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40197357.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/qkxgja3V0eSjQYX8oLKidRVJ2Md.jpg"
+    },
+    {
+      "id": "tt33253070",
+      "type": "series",
+      "name": "M.I.A.",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Crime"
+      ],
+      "description": "Restless in the Florida Keys, Etta Tiger Jonze dreams of a life in Miami's glittering, sub-tropical kingdom. When her family's drug-running business shatters in tragedy, however, Etta embarks on a dangerous journey through Miami's neon-lit underbelly that will define who she is and what she's ultimately capable of.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33253070.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/wqjhAWmqHrIIn4PdchGCuEgPksw.jpg"
     },
     {
       "id": "tt29921437",
@@ -338,6 +353,22 @@
       "background": "https://image.tmdb.org/t/p/original/rhJAGhOvkR8270bdXSSCzQSPY1a.jpg"
     },
     {
+      "id": "tt27486290",
+      "type": "series",
+      "name": "Stranger Things: Tales from '85",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Mystery",
+        "Action & Adventure"
+      ],
+      "description": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27486290.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
+    },
+    {
       "id": "tt36985473",
       "type": "series",
       "name": "The Wonderfully Weird World of Gumball",
@@ -353,22 +384,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
       "runtime": "12 min"
-    },
-    {
-      "id": "tt27486290",
-      "type": "series",
-      "name": "Stranger Things: Tales from '85",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Mystery",
-        "Action & Adventure"
-      ],
-      "description": "Winter. Hawkins. 1985. Welcome back to a town crawling with secrets, where beloved heroes are facing fresh mysteries... and an all-new breed of strange.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27486290.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ulBGaxq9GmJexyEOi4Xci74g6Vt.jpg"
     },
     {
       "id": "tt32499579",
@@ -387,21 +402,6 @@
       "background": "https://image.tmdb.org/t/p/original/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg"
     },
     {
-      "id": "tt37433759",
-      "type": "series",
-      "name": "Trinity",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "War & Politics",
-        "Drama",
-        "Crime"
-      ],
-      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
-    },
-    {
       "id": "tt6151526",
       "type": "series",
       "name": "The Rainmaker",
@@ -417,6 +417,20 @@
       "runtime": "43 min"
     },
     {
+      "id": "tt33550053",
+      "type": "series",
+      "name": "9-1-1: Nashville",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Drama",
+        "Action & Adventure"
+      ],
+      "description": "Follow heroic first responders, as well as their family saga of power and glamour, in one of America's most diverse and dynamic cities: Nashville, Tennessee.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33550053.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ubqZEVCDp86myrZwJpyNwocLrce.jpg"
+    },
+    {
       "id": "tt18332852",
       "type": "series",
       "name": "Outlander: Blood of My Blood",
@@ -428,66 +442,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18332852.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/lCnOoI8eYo6sTbnoSI2qwt2ZzVb.jpg"
-    },
-    {
-      "id": "tt15716776",
-      "type": "series",
-      "name": "Devil May Cry",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15716776.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg"
-    },
-    {
-      "id": "tt23734948",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23734948.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg"
-    },
-    {
-      "id": "tt37022512",
-      "type": "series",
-      "name": "The Other Bennet Sister",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life\u2026 until Mary takes matters into her own hands.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37022512.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
-      "runtime": "30 min"
-    },
-    {
-      "id": "tt16027014",
-      "type": "series",
-      "name": "Marvel Zombies",
-      "releaseInfo": "2025",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Animation",
-        "Action & Adventure"
-      ],
-      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg"
     },
     {
       "id": "tt16026746",
@@ -505,48 +459,64 @@
       "background": "https://image.tmdb.org/t/p/original/jIyEmnBrZtl6SEWyBoMO2hZnzMa.jpg"
     },
     {
-      "id": "tt33550053",
+      "id": "tt37433759",
       "type": "series",
-      "name": "9-1-1: Nashville",
-      "releaseInfo": "2025\u2013",
+      "name": "Trinity",
+      "releaseInfo": "2026\u2013",
       "genres": [
-        "Drama",
-        "Action & Adventure"
-      ],
-      "description": "Follow heroic first responders, as well as their family saga of power and glamour, in one of America's most diverse and dynamic cities: Nashville, Tennessee.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33550053.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ubqZEVCDp86myrZwJpyNwocLrce.jpg"
-    },
-    {
-      "id": "tt31614143",
-      "type": "series",
-      "name": "The Murder of JonBen\u00e9t Ramsey",
-      "releaseInfo": "2026",
-      "genres": [
+        "War & Politics",
         "Drama",
         "Crime"
       ],
-      "description": "Patsy and John Ramsey navigate grief and scrutiny after their daughter's murder \u2014 while a flawed investigation unravels amid conflict and media frenzy.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31614143.jpg?fallback=true",
+      "description": "A heroic naval officer's newfound connection to the secretary of defense leads her to uncover a trail of secrets that may tie him to a global threat.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37433759.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/pcgNWjdkyTouK1Fm7RVS0O5rw11.jpg",
-      "runtime": "55 min"
+      "background": "https://image.tmdb.org/t/p/original/mlOTB1YfrXxDBxlZLwJWF5CG1GM.jpg"
     },
     {
-      "id": "tt32499731",
+      "id": "tt16027014",
       "type": "series",
-      "name": "Steal",
-      "releaseInfo": "2026",
+      "name": "Marvel Zombies",
+      "releaseInfo": "2025",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "After the Avengers are overtaken by a zombie plague, a desperate group of survivors discover the key to bringing an end to the super-powered undead, racing across a dystopian landscape and risking life and limb to save their world.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg"
+    },
+    {
+      "id": "tt37022512",
+      "type": "series",
+      "name": "The Other Bennet Sister",
+      "releaseInfo": "2026\u2013",
       "genres": [
         "Drama",
-        "Crime",
-        "Mystery"
+        "Comedy"
       ],
-      "description": "A typical day at Lochmill Capital is upended when armed thieves burst in and force Zara and her best friend Luke to execute their demands. In the aftermath, conflicted detective Rhys races against time to find out who stole \u00a34 billion pounds of people's pensions and why.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499731.jpg?fallback=true",
+      "description": "Mary isn't your typical period drama heroine. She is awkward, anxious, preachy, full of facts, a terrible singer, overlooked by her mother and seemingly destined to an empty dance card for the rest of her life\u2026 until Mary takes matters into her own hands.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37022512.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/tSFndbpoEctuYviiSRJHjyC31V9.jpg"
+      "background": "https://image.tmdb.org/t/p/original/ff6y85mMOnsLPcgUS0q3zX1N7WO.jpg",
+      "runtime": "30 min"
+    },
+    {
+      "id": "tt15716776",
+      "type": "series",
+      "name": "Devil May Cry",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15716776.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg"
     },
     {
       "id": "tt28093628",
@@ -566,18 +536,19 @@
       "runtime": "23 min"
     },
     {
-      "id": "tt31710249",
+      "id": "tt32499731",
       "type": "series",
-      "name": "Stick",
-      "releaseInfo": "2025\u2013",
+      "name": "Steal",
+      "releaseInfo": "2026",
       "genres": [
-        "Comedy",
-        "Drama"
+        "Drama",
+        "Crime",
+        "Mystery"
       ],
-      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi\u2014a teenage phenom with immense potential\u2014and maybe save himself.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg?fallback=true",
+      "description": "A typical day at Lochmill Capital is upended when armed thieves burst in and force Zara and her best friend Luke to execute their demands. In the aftermath, conflicted detective Rhys races against time to find out who stole \u00a34 billion pounds of people's pensions and why.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499731.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg"
+      "background": "https://image.tmdb.org/t/p/original/tSFndbpoEctuYviiSRJHjyC31V9.jpg"
     },
     {
       "id": "tt31867798",
@@ -609,17 +580,18 @@
       "background": "https://image.tmdb.org/t/p/original/uahJs4jteV8pfVXPlBgBzjmoqFa.jpg"
     },
     {
-      "id": "tt30955673",
+      "id": "tt31710249",
       "type": "series",
-      "name": "House of David",
+      "name": "Stick",
       "releaseInfo": "2025\u2013",
       "genres": [
+        "Comedy",
         "Drama"
       ],
-      "description": "Tells the story of the ascent of the biblical figure, David, who becomes the most celebrated king of Israel. The series follows the once-mighty King Saul as he falls victim to his own pride. At the direction of God, the prophet Samuel anoints an unlikely, outcast teenager as the new king.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30955673.jpg?fallback=true",
+      "description": "Pryce Cahill was headed for golf greatness when an on-course meltdown derailed his career. Now struggling to stay afloat, he goes all in to mentor Santi\u2014a teenage phenom with immense potential\u2014and maybe save himself.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/tWLGlPOYgiqkFgm3S1ub2MeXFGJ.jpg"
+      "background": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg"
     },
     {
       "id": "tt26576161",
@@ -636,34 +608,17 @@
       "background": "https://image.tmdb.org/t/p/original/m3m2wPu9Irw397jagBKFJrcobpx.jpg"
     },
     {
-      "id": "tt34385331",
+      "id": "tt30955673",
       "type": "series",
-      "name": "DTF St. Louis",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy",
-        "Mystery"
-      ],
-      "description": "A love triangle among three adults experiencing middle-age malaise leads to one of them ending up dead.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385331.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/7aWCYXHvnc9m71iTDmLF4DW4cr4.jpg"
-    },
-    {
-      "id": "tt16027074",
-      "type": "series",
-      "name": "Your Friendly Neighborhood Spider-Man",
+      "name": "House of David",
       "releaseInfo": "2025\u2013",
       "genres": [
-        "Animation",
-        "Action & Adventure",
-        "Sci-Fi & Fantasy"
+        "Drama"
       ],
-      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027074.jpg?fallback=true",
+      "description": "Tells the story of the ascent of the biblical figure, David, who becomes the most celebrated king of Israel. The series follows the once-mighty King Saul as he falls victim to his own pride. At the direction of God, the prophet Samuel anoints an unlikely, outcast teenager as the new king.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30955673.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/kkT2B2gmynoh9kZMo1gromLNeqy.jpg"
+      "background": "https://image.tmdb.org/t/p/original/tWLGlPOYgiqkFgm3S1ub2MeXFGJ.jpg"
     },
     {
       "id": "tt28454008",
@@ -682,19 +637,19 @@
       "runtime": "25 min"
     },
     {
-      "id": "tt26545355",
+      "id": "tt16027074",
       "type": "series",
-      "name": "Creature Commandos",
-      "releaseInfo": "2024\u2013",
+      "name": "Your Friendly Neighborhood Spider-Man",
+      "releaseInfo": "2025\u2013",
       "genres": [
         "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
       ],
-      "description": "Follow the exploits of the Creature Commandos, a secret team of incarcerated monsters recruited for missions deemed too dangerous for humans. When all else fails... they're your last, worst option.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545355.jpg?fallback=true",
+      "description": "Peter Parker is on his way to becoming a hero, but his path to get there is anything but ordinary.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027074.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg"
+      "background": "https://image.tmdb.org/t/p/original/kkT2B2gmynoh9kZMo1gromLNeqy.jpg"
     },
     {
       "id": "tt31260386",
@@ -708,6 +663,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31260386.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/ywJcUIMTCjstPLvvyIiPWP3G3m3.jpg"
+    },
+    {
+      "id": "tt26545355",
+      "type": "series",
+      "name": "Creature Commandos",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Follow the exploits of the Creature Commandos, a secret team of incarcerated monsters recruited for missions deemed too dangerous for humans. When all else fails... they're your last, worst option.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26545355.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/y8T8BhptuHFPR0hCGcUSMyUfUfm.jpg"
     },
     {
       "id": "tt36786185",
@@ -738,6 +708,21 @@
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
     },
     {
+      "id": "tt33204697",
+      "type": "series",
+      "name": "Secret Level",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Animation",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33204697.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ay8uvMrQNQcChIDMyfw60eAziQv.jpg"
+    },
+    {
       "id": "tt14786934",
       "type": "series",
       "name": "Scarpetta",
@@ -753,19 +738,19 @@
       "background": "https://image.tmdb.org/t/p/original/oHnlulBoE3XbI3HIYWY0dZfh5RH.jpg"
     },
     {
-      "id": "tt33204697",
+      "id": "tt13210838",
       "type": "series",
-      "name": "Secret Level",
+      "name": "The Gentlemen",
       "releaseInfo": "2024\u2013",
       "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Action & Adventure"
+        "Comedy",
+        "Drama",
+        "Crime"
       ],
-      "description": "Adult animated series of original short stories which are set within the worlds of beloved video games. Each episode serves as a gateway to a new adventure, unlocking exciting worlds from beloved gaming classics and highly anticipated new titles.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33204697.jpg?fallback=true",
+      "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire \u2014 and its proprietors aren't going anywhere.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13210838.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ay8uvMrQNQcChIDMyfw60eAziQv.jpg"
+      "background": "https://image.tmdb.org/t/p/original/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg"
     },
     {
       "id": "tt26656917",
@@ -782,19 +767,19 @@
       "background": "https://image.tmdb.org/t/p/original/o9gr7EoGPDU1IIv8Buzm2neklUM.jpg"
     },
     {
-      "id": "tt13210838",
+      "id": "tt8740614",
       "type": "series",
-      "name": "The Gentlemen",
-      "releaseInfo": "2024\u2013",
+      "name": "The Residence",
+      "releaseInfo": "2025",
       "genres": [
         "Comedy",
-        "Drama",
-        "Crime"
+        "Crime",
+        "Mystery"
       ],
-      "description": "When aristocratic Eddie inherits the family estate, he discovers that it's home to an enormous weed empire \u2014 and its proprietors aren't going anywhere.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13210838.jpg?fallback=true",
+      "description": "A brilliant, eccentric detective must solve a murder in the White House residence \u2014 where the staff and guests at a state dinner are all suspects.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt8740614.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/yG1wltFmkX5c5ocACKfpX0tp3SY.jpg"
+      "background": "https://image.tmdb.org/t/p/original/ycwQXWQry40VV12RDa3B4fF1yWB.jpg"
     },
     {
       "id": "tt11794812",
@@ -827,20 +812,6 @@
       "background": "https://image.tmdb.org/t/p/original/xz9YhlTE5gdr1mrQkY01vDvQF59.jpg"
     },
     {
-      "id": "tt35826715",
-      "type": "series",
-      "name": "Boston Blue",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35826715.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg"
-    },
-    {
       "id": "tt27846061",
       "type": "series",
       "name": "Ludwig",
@@ -855,6 +826,20 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27846061.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/9HQnJdzu92M81huqyT9jQQyaU6P.jpg"
+    },
+    {
+      "id": "tt35826715",
+      "type": "series",
+      "name": "Boston Blue",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "NYPD Detective Danny Reagan takes a job with the Boston PD and is paired with Detective Lena Silver, part of a law enforcement family comprised of District Attorney Mae Silver, Police Superintendent Sarah Silver, rookie cop Jonah Silver and Rev. Edwin Peters. Reagan hopes to reconnect with his son, Sean, in Boston.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35826715.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lU3esiXkPlIccL8FUcrSE7LzOzy.jpg"
     },
     {
       "id": "tt14681596",
@@ -915,19 +900,6 @@
       "background": "https://image.tmdb.org/t/p/original/vRAM2el4bAygzUWfwXdt34E71Ee.jpg"
     },
     {
-      "id": "tt21906238",
-      "type": "series",
-      "name": "Rivals",
-      "releaseInfo": "2024\u2013",
-      "genres": [
-        "Drama"
-      ],
-      "description": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21906238.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg"
-    },
-    {
       "id": "tt27427326",
       "type": "series",
       "name": "Wayward",
@@ -943,20 +915,17 @@
       "runtime": "44 min"
     },
     {
-      "id": "tt21056886",
+      "id": "tt21906238",
       "type": "series",
-      "name": "Scavengers Reign",
-      "releaseInfo": "2023",
+      "name": "Rivals",
+      "releaseInfo": "2024\u2013",
       "genres": [
-        "Sci-Fi & Fantasy",
-        "Drama",
-        "Animation",
-        "Action & Adventure"
+        "Drama"
       ],
-      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21056886.jpg?fallback=true",
+      "description": "It is 1986 and Britain is booming. \"Rivals\" dives headfirst into the cutthroat world of TV where hair-dos are big and ambitions are even bigger. Deals are brokered in boardrooms, as well as bedrooms. Nobody can be sure who will come out on top. With every man and woman out only for themselves, can true love really blossom?",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21906238.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/rTViEeltl4rO974PmkUAdhQqW2R.jpg"
+      "background": "https://image.tmdb.org/t/p/original/vPw5Gpg0YEEk1VsE8QlmyTxIJuU.jpg"
     },
     {
       "id": "tt27610198",
@@ -975,6 +944,50 @@
       "background": "https://image.tmdb.org/t/p/original/3fQPswQc7mT3Q3tSNqnZtyUpEgN.jpg"
     },
     {
+      "id": "tt13309742",
+      "type": "series",
+      "name": "BLUE EYE SAMURAI",
+      "releaseInfo": "2023\u2013",
+      "genres": [
+        "Action & Adventure",
+        "Animation"
+      ],
+      "description": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13309742.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/mGFRWVfH0HTTVighIXjtO2Vkz4z.jpg"
+    },
+    {
+      "id": "tt16294384",
+      "type": "series",
+      "name": "Disclaimer",
+      "releaseInfo": "2024",
+      "genres": [
+        "Drama",
+        "Mystery"
+      ],
+      "description": "When an intriguing novel appears at the bedside of a journalist whose career has been built on revealing transgressions, she is horrified to realize she's a key character in a long-buried story\u2014one that exposes her darkest secret.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16294384.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/j7HEQlQoWA2weOR7jS1h5YbsEvM.jpg"
+    },
+    {
+      "id": "tt21056886",
+      "type": "series",
+      "name": "Scavengers Reign",
+      "releaseInfo": "2023",
+      "genres": [
+        "Sci-Fi & Fantasy",
+        "Drama",
+        "Animation",
+        "Action & Adventure"
+      ],
+      "description": "When a deep space freighter is damaged by a solar flare its surviving crew are stranded on a beautiful and unforgiving planet. They begin to learn the true nature of this planet as they try to survive long enough to escape or be rescued.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21056886.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/rTViEeltl4rO974PmkUAdhQqW2R.jpg"
+    },
+    {
       "id": "tt13623126",
       "type": "series",
       "name": "Ironheart",
@@ -988,20 +1001,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13623126.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/vno2LrEQr3lTOk3U1G1ihZsy64b.jpg"
-    },
-    {
-      "id": "tt13309742",
-      "type": "series",
-      "name": "BLUE EYE SAMURAI",
-      "releaseInfo": "2023\u2013",
-      "genres": [
-        "Action & Adventure",
-        "Animation"
-      ],
-      "description": "Driven by a dream of revenge against those who made her an outcast in Edo-period Japan, a young warrior cuts a bloody path toward her destiny.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13309742.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/mGFRWVfH0HTTVighIXjtO2Vkz4z.jpg"
     },
     {
       "id": "tt26591147",
@@ -1049,6 +1048,20 @@
       "runtime": "52 min"
     },
     {
+      "id": "tt30796986",
+      "type": "series",
+      "name": "NCIS: Origins",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30796986.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg"
+    },
+    {
       "id": "tt33049767",
       "type": "series",
       "name": "Adults",
@@ -1062,32 +1075,18 @@
       "background": "https://image.tmdb.org/t/p/original/plx2cifejzcbGPYDtpsYS2mpajB.jpg"
     },
     {
-      "id": "tt31322085",
+      "id": "tt14490706",
       "type": "series",
-      "name": "Sherlock & Daughter",
-      "releaseInfo": "2025\u2013",
+      "name": "XO, Kitty",
+      "releaseInfo": "2023\u2013",
       "genres": [
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Sherlock Holmes faces a sinister case risking friends' lives. American Amelia joins, seeking her father after her mother's murder. Despite differences, they solve a conspiracy and her mother's case.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31322085.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/uZf1hJBTwcOVX0GSAm7BRuWEuEm.jpg"
-    },
-    {
-      "id": "tt30796986",
-      "type": "series",
-      "name": "NCIS: Origins",
-      "releaseInfo": "2024\u2013",
-      "genres": [
-        "Crime",
+        "Comedy",
         "Drama"
       ],
-      "description": "In 1991, years prior to the events of NCIS, Leroy Jethro Gibbs starts his career as a newly minted special agent at the fledgling NCIS Camp Pendleton office, where he forges his place on a gritty, ragtag team led by NCIS legend Mike Franks.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30796986.jpg?fallback=true",
+      "description": "Teen matchmaker Kitty Song Covey thinks she knows everything there is to know about love. But when she moves halfway across the world to reunite with her long-distance boyfriend, she'll soon realise that relationships are a lot more complicated when it's your heart on the line.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14490706.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/mxq7PO5QCIqBEeU09xfthxx7wGY.jpg"
+      "background": "https://image.tmdb.org/t/p/original/h0CQ36rm9cSLznve5ocCDtYlnwN.jpg"
     },
     {
       "id": "tt26591110",
@@ -1103,35 +1102,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt26591110.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/5PqkJBZdzkZnfg0LCuKcrHlspco.jpg"
-    },
-    {
-      "id": "tt14076044",
-      "type": "series",
-      "name": "WondLa",
-      "releaseInfo": "2024",
-      "genres": [
-        "Animation",
-        "Sci-Fi & Fantasy",
-        "Family"
-      ],
-      "description": "Forced to flee her underground sanctuary for Earth\u2019s surface, Eva discovers a world unlike anything she expected. As she journeys across perilous terrain and unknown civilizations, Eva searches to answer the ultimate question: Is she the last human?",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14076044.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/6F3Ze4oSes4SD5XfqsXirRLLUsO.jpg"
-    },
-    {
-      "id": "tt14490706",
-      "type": "series",
-      "name": "XO, Kitty",
-      "releaseInfo": "2023\u2013",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Teen matchmaker Kitty Song Covey thinks she knows everything there is to know about love. But when she moves halfway across the world to reunite with her long-distance boyfriend, she'll soon realise that relationships are a lot more complicated when it's your heart on the line.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14490706.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/h0CQ36rm9cSLznve5ocCDtYlnwN.jpg"
     },
     {
       "id": "tt14681924",
@@ -1221,20 +1191,18 @@
       "background": "https://image.tmdb.org/t/p/original/zQUMl21oCbFQ9FxodA5JbOndMXQ.jpg"
     },
     {
-      "id": "tt18347622",
+      "id": "tt12408718",
       "type": "series",
-      "name": "Bodies",
-      "releaseInfo": "2023",
+      "name": "Murder in a Small Town",
+      "releaseInfo": "2024\u2013",
       "genres": [
-        "Crime",
-        "Mystery",
-        "Sci-Fi & Fantasy",
-        "Drama"
+        "Drama",
+        "Crime"
       ],
-      "description": "One victim, found dead on a London street. Four detectives, in four different time periods, must solve the mystery to protect Britain's future.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18347622.jpg?fallback=true",
+      "description": "Karl Alberg moves to a quiet coastal town to soothe a psyche that has been battered by big-city police work but finds himself needing to call upon all his skills to solve the murders that continue to wash up on his shore.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12408718.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zdE0HzIFadTkGliGyh8DbMuZ3IH.jpg"
+      "background": "https://image.tmdb.org/t/p/original/5puZfo53LmwAkqOGObg59X3qmC7.jpg"
     },
     {
       "id": "tt17543592",
@@ -1252,21 +1220,6 @@
       "background": "https://image.tmdb.org/t/p/original/9pGzG5CYx2XM8JFFQvMk9Z3z9ze.jpg"
     },
     {
-      "id": "tt27954448",
-      "type": "series",
-      "name": "Law & Order Toronto: Criminal Intent",
-      "releaseInfo": "2024\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "An elite squad of detectives investigate high-profile crime and corruption in metro Toronto.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27954448.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/zR5heBBqrKcx4TO2LwLD5Pg2H4c.jpg",
-      "runtime": "43 min"
-    },
-    {
       "id": "tt14417718",
       "type": "series",
       "name": "The Crowded Room",
@@ -1280,6 +1233,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14417718.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/kv9KH67hsVJ8RLplUBoc1kZlAtY.jpg"
+    },
+    {
+      "id": "tt27954448",
+      "type": "series",
+      "name": "Law & Order Toronto: Criminal Intent",
+      "releaseInfo": "2024\u2013",
+      "genres": [
+        "Crime",
+        "Drama"
+      ],
+      "description": "An elite squad of detectives investigate high-profile crime and corruption in metro Toronto.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27954448.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/zR5heBBqrKcx4TO2LwLD5Pg2H4c.jpg",
+      "runtime": "43 min"
     },
     {
       "id": "tt29780951",
@@ -1388,20 +1356,6 @@
       "runtime": "52 min"
     },
     {
-      "id": "tt14466018",
-      "type": "series",
-      "name": "Blue Lights",
-      "releaseInfo": "2023\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Follows rookie police officers working in Belfast, a city in which being a frontline response cop comes with unique pressures and dangers.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14466018.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/rq8QIg9YJxQoEgKAde3PTspHtnQ.jpg"
-    },
-    {
       "id": "tt8888540",
       "type": "series",
       "name": "Palm Royale",
@@ -1458,6 +1412,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt22099034.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/6qDujYplO8CFrjtgUdqDesidxV.jpg"
+    },
+    {
+      "id": "tt15475278",
+      "type": "series",
+      "name": "Plan B",
+      "releaseInfo": "2023",
+      "genres": [
+        "Drama",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "Plan B offers clients the chance to travel back in time to change the past, but each alteration has unintended consequences, revealing the complexity and limitations of personal agency.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15475278.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/oRGruVX88vqX8AGR87Q6x7JXSsS.jpg",
+      "runtime": "44 min"
     },
     {
       "id": "tt21376524",
