@@ -139,7 +139,7 @@
       "description": "East Berlin, 1982. Marta, 24, is a deep cover agent for MI6. Surrounded by enemies and constantly under threat of her cover being blown, she tries her hardest to avoid detection by Friedrich Bauman, the new Head of Counter Espionage for the Stasi. Finding herself caught between Friedrich and the reckless, arrogant (and incredibly attractive\u2026) CIA operative Aaron Neeland, she is blind-sided by desire in this Cold War menage-a-trois.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36329495.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/aNCRT8I1LTnw8vQSqPoSPWUtLEL.jpg"
+      "background": "https://image.tmdb.org/t/p/original/antJHFOF2jZ2FzO4bBSZAabx830.jpg"
     },
     {
       "id": "tt47021035",
@@ -222,7 +222,7 @@
       "description": "Co-founder of the Sinaloa Cartel, longtime partner of \"El Chapo\", and a ghost to authorities for over three decades. The documentary that tells the story of his downfall.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49250618.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/yiElAOM1OD09YCuCUbim4QMyvtJ.jpg",
+      "background": "https://image.tmdb.org/t/p/original/mW0bM0ig1ji84XO9fGFQHQz0pcn.jpg",
       "runtime": "60 min"
     },
     {
@@ -431,7 +431,7 @@
         "Drama",
         "Sci-Fi & Fantasy"
       ],
-      "description": "A coven protects their magic school from a dark fate.",
+      "description": "A coven of teenage witches-in-training must protect New Orleans from a dark, looming threat, while navigating the perils of their magical high school, and forbidden first love.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36064406.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/mGFtH5pUXDd4hSXUfl8HnHlRWJV.jpg"
@@ -880,7 +880,7 @@
       "description": "RAFA retraces Nadal's remarkable journey with cinematic scope, combining testimonies from those who know him best\u2014on and off the court\u2014with unseen moments that reveal what lies behind the legend.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35052852.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/gHPr19knxIUckVn2r11Jjb4WvjM.jpg"
+      "background": "https://image.tmdb.org/t/p/original/vPWh0IYIMv7PEuxLsNNEoW2F34F.jpg"
     },
     {
       "id": "tt32140872",
@@ -1231,21 +1231,6 @@
       "runtime": "43 min"
     },
     {
-      "id": "tt23734948",
-      "type": "series",
-      "name": "The Pendragon Cycle: Rise of the Merlin",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Sci-Fi & Fantasy",
-        "Action & Adventure",
-        "Drama"
-      ],
-      "description": "Merlin, the immortal son of the bard Taliesin and Atlantean Princess Charis, is followed through his tragic upbringing, descent into madness, and shocking disappearance, leading to the legend that surrounds him. Set before King Arthur's birth, Merlin, assumed dead or a myth, reemerges in sub-Roman Britain to unite the fractured kingdoms under threat from Saxon invaders.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt23734948.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/eebiQ5JEaZeVyyxZK1kS9wCoBpb.jpg"
-    },
-    {
       "id": "tt32499731",
       "type": "series",
       "name": "Steal",
@@ -1302,6 +1287,19 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268630.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/mhTIUNa9BI019NuXrUBYYCkZ199.jpg"
+    },
+    {
+      "id": "tt36998986",
+      "type": "series",
+      "name": "Mr. Scorsese",
+      "releaseInfo": "2025",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Explore the many lives of Martin Scorsese through intimate interviews with the man himself, access to his private archives, plus conversations with Robert De Niro, Leonardo DiCaprio, Margot Robbie, Daniel Day-Lewis, Steven Spielberg, and more.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36998986.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/yvToMgv3CHs7T4yQe9EPsMgEXG3.jpg"
     },
     {
       "id": "tt33550053",
