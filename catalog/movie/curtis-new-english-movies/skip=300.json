@@ -1,6 +1,42 @@
 {
   "metas": [
     {
+      "id": "tt30692905",
+      "type": "movie",
+      "name": "Christmas at the Interlaken",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Romance",
+        "Drama"
+      ],
+      "description": "Seven strangers attend an exclusive holiday party at a historic inn during a heavy winter storm, only to find themselves mysteriously trapped inside. They soon discover they cannot leave until each person confronts their past and finds what they have been truly searching for.",
+      "background": "https://live.metahub.space/background/medium/tt30692905/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30692905/img",
+      "imdbRating": "5.7",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30692905.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt49020795",
+      "type": "movie",
+      "name": "BRICS, the Worlds New Masterminds?",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "History",
+        "War"
+      ],
+      "description": "The BRICS countries now represent half of the world's population and 40% of GDP. Seen by some as an anti-Western coalition and by others as an economic counterweight, the BRICS are gaining momentum in their desire to impose a new world order. For now, they are maneuvering to \"de-dollarize\" the global economy and rally as many countries in the \"global South\" as possible to their model. Tomorrow, will they succeed in supplanting Western institutions and values with their parallel organizations, or will Europe manage to rebalance the playing field?",
+      "background": "https://live.metahub.space/background/medium/tt49020795/img",
+      "logo": "https://live.metahub.space/logo/medium/tt49020795/img",
+      "imdbRating": "6.4",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49020795.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt44751019",
       "type": "movie",
       "name": "Honey's Christmas Wish",
@@ -1621,41 +1657,6 @@
       "imdbRating": "2.8",
       "runtime": "75 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38455958.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31349844",
-      "type": "movie",
-      "name": "Runner",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A former soldier and his unlikely partner become the targets of a ruthless cartel while racing to complete a critical medical delivery and save the life of a little girl.",
-      "background": "https://images.metahub.space/background/medium/tt31349844/img",
-      "logo": "https://images.metahub.space/logo/medium/tt31349844/img",
-      "imdbRating": "6.2",
-      "runtime": "98 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31349844.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43746294",
-      "type": "movie",
-      "name": "Haunted Harmony Mysteries: Prelude to a Wedding",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mystery",
-        "TV Movie"
-      ],
-      "description": "When Gethsemane is invited to play at a wedding, she and Eamon find themselves involved in the death of a member of the bridal party.",
-      "background": "https://live.metahub.space/background/medium/tt43746294/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43746294/img",
-      "imdbRating": "7.1",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43746294.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
