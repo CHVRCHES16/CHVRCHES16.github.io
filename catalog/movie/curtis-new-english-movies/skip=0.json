@@ -1,6 +1,21 @@
 {
   "metas": [
     {
+      "id": "tt43633789",
+      "type": "movie",
+      "name": "3rd FLOOR",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A routine elevator ride becomes a battlefield when Maya Uche, a Black activist, and Brett Kiminski, a white conservative, are trapped together between floors. With nowhere to run, their assumptions, anger, and buried grief rise to the surface, forcing both strangers to face the truth behind their politics \u2014 and the pain that made them who they are.",
+      "background": "https://live.metahub.space/background/medium/tt43633789/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43633789/img",
+      "runtime": "130 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43633789.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt53974306",
       "type": "movie",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53974306.jpg?fallback=true",
@@ -658,6 +673,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt35675151",
+      "type": "movie",
+      "name": "Maverick: The Epic Adventures of David Lean",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Profiles the double Oscar winner, who helmed some of the most well-respected movies of all time, via never-before-seen archive and contributions from leading film directors. Haunted by the shadow of his dismissive father and his puritan upbringing, Lean was married six times, and he created layered and complex narratives in his work while struggling to find connection and meaning in his personal life.",
+      "background": "https://live.metahub.space/background/medium/tt35675151/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35675151/img",
+      "imdbRating": "7.3",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35675151.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt27808561",
       "type": "movie",
       "name": "The Designer",
@@ -1243,7 +1274,7 @@
       "background": "https://images.metahub.space/background/medium/tt36408401/img",
       "logo": "https://images.metahub.space/logo/medium/tt36408401/img",
       "imdbRating": "7.7",
-      "runtime": "141 min",
+      "runtime": "143 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36408401.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1595,40 +1626,6 @@
       "imdbRating": "4.6",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36303063.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt24818230",
-      "type": "movie",
-      "name": "Madden",
-      "releaseInfo": "2026",
-      "genres": [
-        "Biography",
-        "Comedy",
-        "Drama"
-      ],
-      "description": "John Madden's remarkable journey-from a Super Bowl-winning partnership with Al Davis and the Raiders, to creating Madden NFL, and becoming one of the most iconic voices in football history.",
-      "background": "https://images.metahub.space/background/medium/tt24818230/img",
-      "logo": "https://images.metahub.space/logo/medium/tt24818230/img",
-      "runtime": "110 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40887169",
-      "type": "movie",
-      "name": "Jupiter: A Dreamy Summers Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "When her carefully ordered holiday routine is disrupted by her free-spirited sister's sudden return and wedding plans, a guarded woman must navigate tangled emotions, family chaos, and unexpected connection in the lead-up to Christmas Eve.",
-      "background": "https://live.metahub.space/background/medium/tt40887169/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40887169/img",
-      "imdbRating": "9.9",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40887169.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
