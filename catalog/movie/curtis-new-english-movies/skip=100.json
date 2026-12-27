@@ -1,6 +1,40 @@
 {
   "metas": [
     {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "releaseInfo": "2026",
+      "genres": [
+        "Biography",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "John Madden's remarkable journey-from a Super Bowl-winning partnership with Al Davis and the Raiders, to creating Madden NFL, and becoming one of the most iconic voices in football history.",
+      "background": "https://images.metahub.space/background/medium/tt24818230/img",
+      "logo": "https://images.metahub.space/logo/medium/tt24818230/img",
+      "runtime": "110 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40887169",
+      "type": "movie",
+      "name": "Jupiter: A Dreamy Summers Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "When her carefully ordered holiday routine is disrupted by her free-spirited sister's sudden return and wedding plans, a guarded woman must navigate tangled emotions, family chaos, and unexpected connection in the lead-up to Christmas Eve.",
+      "background": "https://live.metahub.space/background/medium/tt40887169/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40887169/img",
+      "imdbRating": "9.9",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40887169.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt35871285",
       "type": "movie",
       "name": "KILL/SAVE",
@@ -263,7 +297,7 @@
       "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
       "background": "https://images.metahub.space/background/medium/tt34385689/img",
       "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "imdbRating": "6.9",
+      "imdbRating": "7.0",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
       "posterShape": "poster"
@@ -1633,37 +1667,6 @@
       "imdbRating": "5.6",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46071555.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43656794",
-      "type": "movie",
-      "name": "Making Marie Antoinette",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Eleanor Coppola turns her camera on her daughter, Sofia, as she shoots Marie Antoinette. Catching every detail of the behind-the-scenes and on-set action, Eleanor captures the feat of Sofia\u2019s directing a landmark film aged 34, and muses on what it means for a mother to watch her daughter at work.",
-      "background": "https://live.metahub.space/background/medium/tt43656794/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43656794/img",
-      "imdbRating": "7.1",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43656794.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40311603",
-      "type": "movie",
-      "name": "Ghosts: The Possession of Button House",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Fantasy"
-      ],
-      "background": "https://images.metahub.space/background/medium/tt40311603/img",
-      "logo": "https://images.metahub.space/logo/medium/tt40311603/img",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40311603.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
