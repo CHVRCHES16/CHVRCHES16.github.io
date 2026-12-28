@@ -1,6 +1,86 @@
 {
   "metas": [
     {
+      "id": "tt42739331",
+      "type": "movie",
+      "name": "Jurassic Shark 4: Metal Machine Mako",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A monstrous Megalodon surfaces off the coast after being resurrected by an alien space amoeba. As attacks devastate the community, government agents attempt to eliminate the prehistoric killer using a mechanical predator: The Metal Mako.",
+      "background": "https://live.metahub.space/background/medium/tt42739331/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42739331/img",
+      "imdbRating": "6.0",
+      "runtime": "71 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42739331.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39161495",
+      "type": "movie",
+      "name": "Beware! The Devil's Wrath",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "The good people of Blackwood Falls believe in faith, family, and community. But all will be tested when hell is unleashed.",
+      "background": "https://live.metahub.space/background/medium/tt39161495/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39161495/img",
+      "runtime": "92 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39161495.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32515521",
+      "type": "movie",
+      "name": "Carnival Tales",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Action"
+      ],
+      "description": "A seductive fortune teller presents three terrifying stories about a team of detectives that encounter an S&M serial killer that creates snuff tapes of his victims, a secret hunting club that kills humans for sport, and a possessed totem.",
+      "background": "https://live.metahub.space/background/medium/tt32515521/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32515521/img",
+      "imdbRating": "3.4",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32515521.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39141216",
+      "type": "movie",
+      "name": "The Bigfoot Experiment",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A group of vloggers investigate an abandoned research facility, where long-buried secrets transform their search into a desperate fight for survival.",
+      "background": "https://live.metahub.space/background/medium/tt39141216/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39141216/img",
+      "imdbRating": "4.6",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39141216.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38072958",
+      "type": "movie",
+      "name": "Savage Prey",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "In the remote Scottish Highlands, a desperate mother searches for her missing son, finding herself trapped in a twisted struggle for survival.",
+      "background": "https://live.metahub.space/background/medium/tt38072958/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38072958/img",
+      "imdbRating": "3.1",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38072958.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38353630",
       "type": "movie",
       "name": "Three Housewives and a Body",
@@ -1433,7 +1513,7 @@
       "description": "As a series of perverse scam calls unsettles an idyllic retirement community, a starry-eyed nurse becomes entangled with her mysterious patient.",
       "background": "https://images.metahub.space/background/medium/tt38906892/img",
       "logo": "https://images.metahub.space/logo/medium/tt38906892/img",
-      "imdbRating": "5.8",
+      "imdbRating": "4.2",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38906892.jpg?fallback=true",
       "posterShape": "poster"
@@ -1601,89 +1681,6 @@
       "imdbRating": "6.1",
       "runtime": "88 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669039.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt15332990",
-      "type": "movie",
-      "name": "Demon Hunter: Time 2 Kill",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror",
-        "Fantasy"
-      ],
-      "description": "On the hunt to find the pieces of a medallion that can end the demonic control over Earth, Taryn is forced to go through time to save the future.",
-      "background": "https://live.metahub.space/background/medium/tt15332990/img",
-      "logo": "https://live.metahub.space/logo/medium/tt15332990/img",
-      "imdbRating": "7.1",
-      "runtime": "97 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15332990.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39053696",
-      "type": "movie",
-      "name": "Fire Tornado",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "A dysfunctional rehab group is stranded at a rundown cabin as a roaring firenado melts everything in its path. With roads gone and heat rising, the misfits must combine their strange skills to fortify the house and survive the firestorm\u2019s return.",
-      "background": "https://live.metahub.space/background/medium/tt39053696/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39053696/img",
-      "imdbRating": "4.2",
-      "runtime": "83 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39053696.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38535599",
-      "type": "movie",
-      "name": "Popeye 4 : Resurrection",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A fanatical cult resurrects Popeye, convinced they can bend his legendary strength to their will. Instead, he rises furious and uncontrollable, cutting a violent path through anyone who summoned him. As chaos spreads and the cult\u2019s plan collapses, one determined survivor must confront the unstoppable sailor and end his rampage once and for all in this explosive finale.",
-      "background": "https://live.metahub.space/background/medium/tt38535599/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38535599/img",
-      "imdbRating": "3.1",
-      "runtime": "75 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38535599.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36241753",
-      "type": "movie",
-      "name": "Satan's Peak",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Convinced that a small independent film crew is actually a Satanic cult committing real-life atrocities, Officer John Dardin takes justice into his own hands-leading to a blood-soaked massacre where fiction and reality collide.",
-      "background": "https://live.metahub.space/background/medium/tt36241753/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36241753/img",
-      "imdbRating": "4.2",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36241753.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38535594",
-      "type": "movie",
-      "name": "Popeye III: Requiem",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "When a covert research team imprisons Popeye to harness his superhuman strength as a military weapon, their experiment spirals violently out of control. Transformed into an unstoppable force driven by rage, Popeye tears through the facility, leaving destruction in his wake. With time running out and casualties mounting, one scientist risks everything to stop the monster they created - before he reaches the outside world.",
-      "background": "https://live.metahub.space/background/medium/tt38535594/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38535594/img",
-      "imdbRating": "2.7",
-      "runtime": "71 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38535594.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
