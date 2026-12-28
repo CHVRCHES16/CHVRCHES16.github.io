@@ -67,7 +67,7 @@
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Vampires & Werewolves",
+      "name": "Gore & Body Horror",
       "extra": [
         {
           "name": "skip"
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Trapped in Space",
+      "name": "Witches & Dark Magic",
       "extra": [
         {
           "name": "skip"
@@ -87,7 +87,7 @@
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Pure Romance",
+      "name": "Parallel Worlds",
       "extra": [
         {
           "name": "skip"
