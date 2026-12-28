@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt32507786",
+      "type": "movie",
+      "name": "Nickels",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "A successful entrepreneur and family man is involved in a bike accident involving his neighbor's son, triggering memories of his older brother's tragic death 30 years earlier.",
+      "background": "https://live.metahub.space/background/medium/tt32507786/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32507786/img",
+      "imdbRating": "4.7",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32507786.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt50465079",
+      "type": "movie",
+      "name": "Family Go to the Bad House",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Mother, Father and Child have just moved into their new home and are about to discover that the house is bad. A supercut of hundreds of horror films.",
+      "background": "https://live.metahub.space/background/medium/tt50465079/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50465079/img",
+      "imdbRating": "7.7",
+      "runtime": "81 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50465079.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt30692905",
       "type": "movie",
       "name": "Christmas at the Interlaken",
@@ -137,7 +169,7 @@
       "description": "In the upcoming dark horror-comedy film Livestream From Hell, an ambitious, high-stakes internet broadcast hosted by the chaotic trio of Kevin Hart, Kai Cenat, and Druski spirals into absolute madness. What begins as a massive, in...",
       "background": "https://images.metahub.space/background/medium/tt43750202/img",
       "logo": "https://images.metahub.space/logo/medium/tt43750202/img",
-      "imdbRating": "3.9",
+      "imdbRating": "2.8",
       "runtime": "78 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43750202.jpg?fallback=true",
       "posterShape": "poster"
@@ -169,7 +201,7 @@
       "description": "Two decades after \"The Swan\" shocked audiences, the women who underwent extreme makeovers and the show's creators reunite to examine the reality series that transformed their lives and sparked debate about beauty standards in Amer...",
       "background": "https://images.metahub.space/background/medium/tt46060457/img",
       "logo": "https://images.metahub.space/logo/medium/tt46060457/img",
-      "imdbRating": "6.2",
+      "imdbRating": "6.3",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46060457.jpg?fallback=true",
       "posterShape": "poster"
@@ -276,6 +308,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt52718868",
+      "type": "movie",
+      "name": "Dolphins: My Close Encounters",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Swiss marine biologist Angela Ziltener has been diving with wild dolphins in the Red Sea for over 15 years. What began as a scientific study evolved into a deeply personal journey. As she found herself becoming increasingly immersed in the world of dolphins, Angela was confronted with a more profound question: Who was actually observing whom here?",
+      "background": "https://live.metahub.space/background/medium/tt52718868/img",
+      "logo": "https://live.metahub.space/logo/medium/tt52718868/img",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52718868.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39246143",
       "type": "movie",
       "name": "Chimp Outbreak",
@@ -292,6 +339,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt31450459",
+      "type": "movie",
+      "name": "Digger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
+      "background": "https://images.metahub.space/background/medium/tt31450459/img",
+      "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31450459.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt46076019",
       "type": "movie",
       "name": "Kill. Bury. Print.",
@@ -303,7 +366,7 @@
       "description": "Spotlights the complex story behind local corruption and press intimidation in Southeast Oklahoma.",
       "background": "https://images.metahub.space/background/medium/tt46076019/img",
       "logo": "https://images.metahub.space/logo/medium/tt46076019/img",
-      "imdbRating": "7.3",
+      "imdbRating": "7.1",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076019.jpg?fallback=true",
       "posterShape": "poster"
@@ -917,7 +980,7 @@
       "description": "A filmmaker applies lessons from a Hallmark movie writing workshop to pitch a documentary about concrete.",
       "background": "https://images.metahub.space/background/medium/tt39150234/img",
       "logo": "https://images.metahub.space/logo/medium/tt39150234/img",
-      "imdbRating": "7.5",
+      "imdbRating": "7.2",
       "runtime": "101 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150234.jpg?fallback=true",
       "posterShape": "poster"
@@ -1143,7 +1206,7 @@
       "description": "Renowned pianist relocates with her family to the countryside, where she uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
       "background": "https://images.metahub.space/background/medium/tt37020296/img",
       "logo": "https://images.metahub.space/logo/medium/tt37020296/img",
-      "imdbRating": "5.5",
+      "imdbRating": "6.5",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37020296.jpg?fallback=true",
       "posterShape": "poster"
@@ -1424,7 +1487,7 @@
       "description": "An addict war veteran turned ride share driver tries to help a terrified passenger escape a human trafficking ring serving wealthy clients.",
       "background": "https://images.metahub.space/background/medium/tt33512134/img",
       "logo": "https://images.metahub.space/logo/medium/tt33512134/img",
-      "imdbRating": "5.2",
+      "imdbRating": "4.2",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33512134.jpg?fallback=true",
       "posterShape": "poster"
@@ -1591,72 +1654,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt43384345/img",
       "runtime": "74 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43384345.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38061210",
-      "type": "movie",
-      "name": "Why Did I Get Married Again?",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama"
-      ],
-      "description": "Jasmine loves Wesley, and their wedding is near - but her stern father and others disapprove, prompting couples around them to question their own \"perfect\" marriages.",
-      "background": "https://images.metahub.space/background/medium/tt38061210/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38061210/img",
-      "runtime": "111 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38061210.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31972828",
-      "type": "movie",
-      "name": "Christmas in Chicago",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "Felicity's ornament scavenger hunt could save her family's toy store, but first, she must get the heartbroken city alderman on board with her plan.",
-      "background": "https://live.metahub.space/background/medium/tt31972828/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31972828/img",
-      "imdbRating": "5.9",
-      "runtime": "103 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31972828.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40470142",
-      "type": "movie",
-      "name": "Ed Gein: The House of Horrors",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "After his domineering mother dies, reclusive farmer Ed Gein descends into madness, hearing her voice urging him to punish sinful women and turning his home into a house of horrors.",
-      "background": "https://live.metahub.space/background/medium/tt40470142/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40470142/img",
-      "imdbRating": "2.8",
-      "runtime": "109 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40470142.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38455958",
-      "type": "movie",
-      "name": "Deep Dive",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "After her family is murdered, a champion swimmer infiltrates the killer's home-ready to drown his world in vengeance.",
-      "background": "https://live.metahub.space/background/medium/tt38455958/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38455958/img",
-      "imdbRating": "2.8",
-      "runtime": "75 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38455958.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
