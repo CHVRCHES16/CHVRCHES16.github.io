@@ -1,6 +1,72 @@
 {
   "metas": [
     {
+      "id": "tt38061210",
+      "type": "movie",
+      "name": "Why Did I Get Married Again?",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Jasmine loves Wesley, and their wedding is near - but her stern father and others disapprove, prompting couples around them to question their own \"perfect\" marriages.",
+      "background": "https://images.metahub.space/background/medium/tt38061210/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38061210/img",
+      "runtime": "111 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38061210.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31972828",
+      "type": "movie",
+      "name": "Christmas in Chicago",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Romance"
+      ],
+      "description": "Felicity's ornament scavenger hunt could save her family's toy store, but first, she must get the heartbroken city alderman on board with her plan.",
+      "background": "https://live.metahub.space/background/medium/tt31972828/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31972828/img",
+      "imdbRating": "5.9",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31972828.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt40470142",
+      "type": "movie",
+      "name": "Ed Gein: The House of Horrors",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "After his domineering mother dies, reclusive farmer Ed Gein descends into madness, hearing her voice urging him to punish sinful women and turning his home into a house of horrors.",
+      "background": "https://live.metahub.space/background/medium/tt40470142/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40470142/img",
+      "imdbRating": "2.8",
+      "runtime": "109 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40470142.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38455958",
+      "type": "movie",
+      "name": "Deep Dive",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "After her family is murdered, a champion swimmer infiltrates the killer's home-ready to drown his world in vengeance.",
+      "background": "https://live.metahub.space/background/medium/tt38455958/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38455958/img",
+      "imdbRating": "2.8",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38455958.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt31349844",
       "type": "movie",
       "name": "Runner",
@@ -48,7 +114,7 @@
       "description": "A father battles hordes of undead with his stricken daughter to reach the cure before she turns. If he reaches the lab with the vaccine in time he believes his daughter will be safe. Unfortunately, the most horrific challenge awai...",
       "background": "https://images.metahub.space/background/medium/tt43640339/img",
       "logo": "https://images.metahub.space/logo/medium/tt43640339/img",
-      "imdbRating": "3.7",
+      "imdbRating": "2.7",
       "runtime": "89 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43640339.jpg?fallback=true",
       "posterShape": "poster"
@@ -168,9 +234,27 @@
       "description": "An ordinary bloke embarks on a 19-hour drive home, unaware of being pursued by two unhinged criminals. Once he discovers their motive, his journey turns into a brutal fight for survival.",
       "background": "https://images.metahub.space/background/medium/tt31434090/img",
       "logo": "https://images.metahub.space/logo/medium/tt31434090/img",
-      "imdbRating": "6.4",
+      "imdbRating": "4.4",
       "runtime": "97 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31434090.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38807889",
+      "type": "movie",
+      "name": "Monster Mia",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Fantasy",
+        "Family"
+      ],
+      "description": "12-year-old Mia and her scruffy pet rat Quentin are sent to the mysterious Rotwood Academy after one too many problems at school. The new school gives her the creeps, and Mia needs to figure a way out before the students realize she isn't a monster like them! But the vice principal Van Vlad hosts a particular dislike for humans, and Mia is scared he has seen through her act...",
+      "background": "https://live.metahub.space/background/medium/tt38807889/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38807889/img",
+      "imdbRating": "6.3",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38807889.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -762,7 +846,7 @@
       "description": "In the Aftermath, the city was left decimated. A past reminder of the great battle and fall of heroes. The heroes were blamed, stripped of their titles and hunted.",
       "background": "https://images.metahub.space/background/medium/tt12446086/img",
       "logo": "https://images.metahub.space/logo/medium/tt12446086/img",
-      "imdbRating": "5.6",
+      "imdbRating": "4.1",
       "runtime": "97 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12446086.jpg?fallback=true",
       "posterShape": "poster"
@@ -1537,7 +1621,7 @@
       "description": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
       "background": "https://images.metahub.space/background/medium/tt32268992/img",
       "logo": "https://images.metahub.space/logo/medium/tt32268992/img",
-      "imdbRating": "5.7",
+      "imdbRating": "5.0",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268992.jpg?fallback=true",
       "posterShape": "poster"
@@ -1590,86 +1674,6 @@
       "imdbRating": "4.6",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33039609.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42739331",
-      "type": "movie",
-      "name": "Jurassic Shark 4: Metal Machine Mako",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A monstrous Megalodon surfaces off the coast after being resurrected by an alien space amoeba. As attacks devastate the community, government agents attempt to eliminate the prehistoric killer using a mechanical predator: The Metal Mako.",
-      "background": "https://live.metahub.space/background/medium/tt42739331/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42739331/img",
-      "imdbRating": "6.0",
-      "runtime": "71 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42739331.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39161495",
-      "type": "movie",
-      "name": "Beware! The Devil's Wrath",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "The good people of Blackwood Falls believe in faith, family, and community. But all will be tested when hell is unleashed.",
-      "background": "https://live.metahub.space/background/medium/tt39161495/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39161495/img",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39161495.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32515521",
-      "type": "movie",
-      "name": "Carnival Tales",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Action"
-      ],
-      "description": "A seductive fortune teller presents three terrifying stories about a team of detectives that encounter an S&M serial killer that creates snuff tapes of his victims, a secret hunting club that kills humans for sport, and a possessed totem.",
-      "background": "https://live.metahub.space/background/medium/tt32515521/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32515521/img",
-      "imdbRating": "3.4",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32515521.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39141216",
-      "type": "movie",
-      "name": "The Bigfoot Experiment",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A group of vloggers investigate an abandoned research facility, where long-buried secrets transform their search into a desperate fight for survival.",
-      "background": "https://live.metahub.space/background/medium/tt39141216/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39141216/img",
-      "imdbRating": "4.6",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39141216.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38072958",
-      "type": "movie",
-      "name": "Savage Prey",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "In the remote Scottish Highlands, a desperate mother searches for her missing son, finding herself trapped in a twisted struggle for survival.",
-      "background": "https://live.metahub.space/background/medium/tt38072958/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38072958/img",
-      "imdbRating": "3.1",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38072958.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
