@@ -16,6 +16,21 @@
       "background": "https://image.tmdb.org/t/p/original/4rBugdmBu7ZgrWnh5Gp5qgwvdQ.jpg"
     },
     {
+      "id": "tt36881756",
+      "type": "series",
+      "name": "ted: the animated series",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Animation",
+        "Comedy"
+      ],
+      "description": "Now with families of their own, lovable stoners John and Ted continue enabling each other's bad ideas about marriage, parenting and adulthood.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36881756.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/gs9wen73Ct7IIEADgYmEa5viOVt.jpg",
+      "runtime": "25 min"
+    },
+    {
       "id": "tt31614143",
       "type": "series",
       "name": "The Murder of JonBen\u00e9t Ramsey",
@@ -169,19 +184,6 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32375763.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/z4yapsAbr8wV7BnMyhB8CzYOevJ.jpg"
-    },
-    {
-      "id": "tt43681696",
-      "type": "series",
-      "name": "Taken: Natalee Holloway",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Beth Holloway, Natalee's mother, tells the full, definitive story of the case that's haunted her for the past 20 years - from the day of Natalee's disappearance to the dramatic confession two decades later.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43681696.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ryBFDxselVFSGGNCNIXrc8F6XgY.jpg"
     },
     {
       "id": "tt15715850",
@@ -610,20 +612,6 @@
       "background": "https://image.tmdb.org/t/p/original/ycLQYTgWfBq53fIkws0qIQOp62g.jpg"
     },
     {
-      "id": "tt35617054",
-      "type": "series",
-      "name": "Marble Hall Murders",
-      "releaseInfo": "2026",
-      "genres": [
-        "Mystery",
-        "Crime"
-      ],
-      "description": "Returning to England, Susan Ryeland is reluctantly drawn into a new Atticus P\u00fcnd mystery, this time written by a new, young writer. 'P\u00fcnd\u2019s Last Case\" is a story set in 1955, in an exotic villa in Corfu \u2013 but the identity of a real killer is hidden in the text, and once again Susan is going to find herself in grave danger.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35617054.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/woa9xtYfw1dib4JLnvQdLSZK0D2.jpg"
-    },
-    {
       "id": "tt38128417",
       "type": "series",
       "name": "A Tale of Two Cities",
@@ -636,6 +624,20 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg"
+    },
+    {
+      "id": "tt35617054",
+      "type": "series",
+      "name": "Marble Hall Murders",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Crime"
+      ],
+      "description": "Returning to England, Susan Ryeland is reluctantly drawn into a new Atticus P\u00fcnd mystery, this time written by a new, young writer. 'P\u00fcnd\u2019s Last Case\" is a story set in 1955, in an exotic villa in Corfu \u2013 but the identity of a real killer is hidden in the text, and once again Susan is going to find herself in grave danger.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35617054.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/woa9xtYfw1dib4JLnvQdLSZK0D2.jpg"
     },
     {
       "id": "tt44113382",
@@ -1316,23 +1318,6 @@
       "background": "https://image.tmdb.org/t/p/original/ubqZEVCDp86myrZwJpyNwocLrce.jpg"
     },
     {
-      "id": "tt36985473",
-      "type": "series",
-      "name": "The Wonderfully Weird World of Gumball",
-      "releaseInfo": "2025\u2013",
-      "genres": [
-        "Animation",
-        "Family",
-        "Comedy",
-        "Sci-Fi & Fantasy"
-      ],
-      "description": "Welcome back to Elmore, where the laws of reality are a joke, and family life is anything but ordinary. Whether he's battling an evil fast-food empire, facing off against a sentient AI in love with his mom, or trying to stop Banana Joe from wearing pants \u2014 Gumball Watterson drags his brother Darwin, sister Anais, and the rest of the town of Elmore along for the ride. With even wilder stories, bigger twists, and surreal humor, the show is so amazing that they had to rename it!",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36985473.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/xkhniKa1PGj78h3T9xDuV9jG8ZB.jpg",
-      "runtime": "12 min"
-    },
-    {
       "id": "tt16027014",
       "type": "series",
       "name": "Marvel Zombies",
@@ -1418,6 +1403,21 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31710249.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/2Bt2uXrIOQASBAsni2AGGqCCF14.jpg"
+    },
+    {
+      "id": "tt15716776",
+      "type": "series",
+      "name": "Devil May Cry",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Action & Adventure",
+        "Sci-Fi & Fantasy"
+      ],
+      "description": "In this epic battle of good vs. evil, the lines are blurry as hell. But a devilishly handsome demon hunter could be the world's best hope for salvation.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt15716776.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/zPO7RC0T1kA79cH3zBXPVNUL1Ge.jpg"
     },
     {
       "id": "tt31510819",
