@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Fantasy"
+      ],
+      "description": "Revisit the world of Panem 24 years before the events of The Hunger Games, starting on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "background": "https://images.metahub.space/background/medium/tt32558705/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32558705/img",
+      "imdbRating": "7.6",
+      "runtime": "159 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32558705.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt24818230",
       "type": "movie",
       "name": "Madden",
@@ -297,7 +315,7 @@
       "description": "Two brothers pursue the American Dream but get entangled in a dangerous Russian mafia scheme that terrorizes their family, testing their bond as betrayal becomes possible.",
       "background": "https://images.metahub.space/background/medium/tt34385689/img",
       "logo": "https://images.metahub.space/logo/medium/tt34385689/img",
-      "imdbRating": "7.0",
+      "imdbRating": "6.7",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
       "posterShape": "poster"
@@ -864,7 +882,7 @@
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "background": "https://images.metahub.space/background/medium/tt38058097/img",
       "logo": "https://images.metahub.space/logo/medium/tt38058097/img",
-      "imdbRating": "8.1",
+      "imdbRating": "8.0",
       "runtime": "122 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38058097.jpg?fallback=true",
       "posterShape": "poster"
@@ -1649,24 +1667,6 @@
       "imdbRating": "6.0",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37018920.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46071555",
-      "type": "movie",
-      "name": "Winter Wonderlanes",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Restaurateur Audrey returns home for Thanksgiving to news that her grandfather\u2019s bowling alley is for sale. To drum up publicity for one last tournament, Audrey teams up with a local news reporter Jason, her high school boyfriend. Working side by side the embers of their past start flickering, rekindling feelings they thought they left behind.",
-      "background": "https://live.metahub.space/background/medium/tt46071555/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46071555/img",
-      "imdbRating": "5.6",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46071555.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
