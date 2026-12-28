@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt46071555",
+      "type": "movie",
+      "name": "Winter Wonderlanes",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Restaurateur Audrey returns home for Thanksgiving to news that her grandfather\u2019s bowling alley is for sale. To drum up publicity for one last tournament, Audrey teams up with a local news reporter Jason, her high school boyfriend. Working side by side the embers of their past start flickering, rekindling feelings they thought they left behind.",
+      "background": "https://live.metahub.space/background/medium/tt46071555/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46071555/img",
+      "imdbRating": "5.6",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46071555.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43656794",
       "type": "movie",
       "name": "Making Marie Antoinette",
@@ -806,7 +824,7 @@
       "description": "It presents a new anthology in which music and sound become a source of terror.",
       "background": "https://images.metahub.space/background/medium/tt43739386/img",
       "logo": "https://images.metahub.space/logo/medium/tt43739386/img",
-      "imdbRating": "6.7",
+      "imdbRating": "4.2",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43739386.jpg?fallback=true",
       "posterShape": "poster"
@@ -1178,6 +1196,24 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt35596521",
+      "type": "movie",
+      "name": "Oh Season",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Music"
+      ],
+      "description": "Felix McCoy is a young boy grappling with the loss of his mother, the beloved creator of the town\u2019s annual holiday pageant. When the production is hijacked and rebranded into a shallow spectacle by cocksure director Hamilton Lydell, Felix secretly sabotages the event, only to realize that saving the show might be the only way to keep his late mother\u2019s spirit alive.",
+      "background": "https://live.metahub.space/background/medium/tt35596521/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35596521/img",
+      "imdbRating": "7.0",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35596521.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt29256561",
       "type": "movie",
       "name": "The Beast",
@@ -1288,7 +1324,7 @@
       "description": "Hurdis Matheson, a traveling pharmaceutical salesman is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
       "background": "https://images.metahub.space/background/medium/tt14538056/img",
       "logo": "https://images.metahub.space/logo/medium/tt14538056/img",
-      "imdbRating": "5.1",
+      "imdbRating": "4.8",
       "runtime": "83 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14538056.jpg?fallback=true",
       "posterShape": "poster"
@@ -1533,7 +1569,7 @@
       "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
       "background": "https://images.metahub.space/background/medium/tt35682658/img",
       "logo": "https://images.metahub.space/logo/medium/tt35682658/img",
-      "imdbRating": "6.4",
+      "imdbRating": "4.2",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35682658.jpg?fallback=true",
       "posterShape": "poster"
@@ -1616,38 +1652,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt33184695/img",
       "runtime": "99 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33184695.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32507786",
-      "type": "movie",
-      "name": "Nickels",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "A successful entrepreneur and family man is involved in a bike accident involving his neighbor's son, triggering memories of his older brother's tragic death 30 years earlier.",
-      "background": "https://live.metahub.space/background/medium/tt32507786/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32507786/img",
-      "imdbRating": "4.7",
-      "runtime": "102 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32507786.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt50465079",
-      "type": "movie",
-      "name": "Family Go to the Bad House",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Mother, Father and Child have just moved into their new home and are about to discover that the house is bad. A supercut of hundreds of horror films.",
-      "background": "https://live.metahub.space/background/medium/tt50465079/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50465079/img",
-      "imdbRating": "7.7",
-      "runtime": "81 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50465079.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
