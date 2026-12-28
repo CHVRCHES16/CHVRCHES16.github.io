@@ -153,6 +153,22 @@
       "runtime": "107 min"
     },
     {
+      "id": "tt32558705",
+      "type": "movie",
+      "name": "The Hunger Games: Sunrise on the Reaping",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Adventure"
+      ],
+      "description": "Return to the world of Panem 24 years before Katniss Everdeen volunteers in her sister's place, commencing on the morning of the reaping of the 50th Hunger Games, also known as the Second Quarter Quell.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32558705.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/aqFZcr2dxSZ2UwWSo1WC6C0rwDf.jpg",
+      "runtime": "159 min"
+    },
+    {
       "id": "tt34385689",
       "type": "movie",
       "name": "Paper Tiger",
@@ -199,22 +215,6 @@
       "runtime": "33 min"
     },
     {
-      "id": "tt38420997",
-      "type": "movie",
-      "name": "The Gospel of Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Family",
-        "Drama"
-      ],
-      "description": "A struggling pastor moves his family to a troubled New York neighborhood, where they must save a neglected church from foreclosure before Christmas.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38420997.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/p1Ag7etCR5yUvElhwZmWsMo5IFu.jpg",
-      "runtime": "103 min"
-    },
-    {
       "id": "tt35866986",
       "type": "movie",
       "name": "How to Rob a Bank",
@@ -244,6 +244,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/2q3oieEIadF90wOtm9WGX5vrqUR.jpg",
       "runtime": "120 min"
+    },
+    {
+      "id": "tt13652154",
+      "type": "movie",
+      "name": "Mouse",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "When an introverted high-schooler's life is suddenly upended at the start of the summer, she forms unexpected bonds while navigating the fraught, fragile, and often funny stages of grief.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13652154.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/uzDm9yII1ex9ChMh5bydUKkqIa0.jpg",
+      "runtime": "121 min"
     },
     {
       "id": "tt10098420",
@@ -448,7 +463,7 @@
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31450459.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/rrII8v7ExyX9KzyHopW6B9mfrOD.jpg",
+      "background": "https://image.tmdb.org/t/p/original/pZAcSPLxpYN42kCHUD8rpyyotRC.jpg",
       "runtime": "129 min"
     },
     {
@@ -523,25 +538,8 @@
       "description": "Navy Seal Jake Harris must stop a team of mercenaries, led by his disillusioned former comrade, from disabling the US missile defense network.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37971717.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/7AArZYRp6zGtbvSbbqoHn9xFp0L.jpg",
+      "background": "https://image.tmdb.org/t/p/original/gEDxMlhuZL8ue54o4NFZvPS2dp9.jpg",
       "runtime": "98 min"
-    },
-    {
-      "id": "tt36841161",
-      "type": "movie",
-      "name": "Shaun the Sheep: The Beast of Mossy Bottom",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Science Fiction",
-        "Comedy",
-        "Family"
-      ],
-      "description": "On Halloween Eve at Mossy Bottom Farm, excitement turns to dismay when the clumsy Farmer ruins the pumpkin patch. Shaun tries fixing it with science experiments, but things go awry when a wild beast appears in the woods.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36841161.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/v5iz2XlNDAy6Skhe4xRZcapuA1X.jpg",
-      "runtime": "81 min"
     },
     {
       "id": "tt10794054",
@@ -557,6 +555,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/4klejBUCWsq2F9GHB5EH5mQdFOg.jpg",
       "runtime": "114 min"
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Bad Apples",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
+      "runtime": "100 min"
     },
     {
       "id": "tt9601292",
@@ -704,22 +717,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "runtime": "82 min"
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Pressure",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "History",
-        "War"
-      ],
-      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice\u2014launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32547691.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "runtime": "101 min"
     },
     {
       "id": "tt33296751",
