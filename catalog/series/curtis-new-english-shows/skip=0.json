@@ -187,7 +187,7 @@
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "background": "https://images.metahub.space/background/medium/tt50986405/img",
       "logo": "https://images.metahub.space/logo/medium/tt50986405/img",
-      "imdbRating": "7.5",
+      "imdbRating": "7.6",
       "runtime": "44 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50986405.jpg?fallback=true",
       "posterShape": "poster"
@@ -721,7 +721,7 @@
       "description": "Jack Dee, Daisy May Cooper, Phil Wang, Lou Sanders, Reece Shearsmith, Harriet Dyer and Tom Allen face off in a tense mind game, aiming to crack rivals without losing composure. Jimmy Carr returns as host, with Roisin Conaty back a...",
       "background": "https://images.metahub.space/background/medium/tt44385073/img",
       "logo": "https://images.metahub.space/logo/medium/tt44385073/img",
-      "imdbRating": "7.7",
+      "imdbRating": "7.2",
       "runtime": "32 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44385073.jpg?fallback=true",
       "posterShape": "poster"
@@ -1237,23 +1237,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt36258621",
-      "type": "series",
-      "name": "The Golden Ticket",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Adventure",
-        "Game-Show",
-        "Reality-TV"
-      ],
-      "description": "Follows contestants who will compete to gain entry into a \"retro-futuristic\" chocolate factory by obtaining golden tickets. Once inside, they will face various challenges.",
-      "background": "https://images.metahub.space/background/medium/tt36258621/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36258621/img",
-      "runtime": "52 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36258621.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt6773088",
       "type": "series",
       "name": "Brothers",
@@ -1582,6 +1565,24 @@
       "logo": "https://live.metahub.space/logo/medium/tt44870166/img",
       "imdbRating": "7.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44870166.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38128417",
+      "type": "series",
+      "name": "A Tale of Two Cities",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Drama",
+        "History"
+      ],
+      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
+      "background": "https://images.metahub.space/background/medium/tt38128417/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38128417/img",
+      "imdbRating": "6.3",
+      "runtime": "52 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
