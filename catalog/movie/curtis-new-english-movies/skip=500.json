@@ -1,6 +1,74 @@
 {
   "metas": [
     {
+      "id": "tt32268992",
+      "type": "movie",
+      "name": "Sacrifice",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
+      "background": "https://images.metahub.space/background/medium/tt32268992/img",
+      "logo": "https://images.metahub.space/logo/medium/tt32268992/img",
+      "imdbRating": "5.0",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268992.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32212403",
+      "type": "movie",
+      "name": "Sunny Dancer",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
+      "background": "https://live.metahub.space/background/medium/tt32212403/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32212403/img",
+      "imdbRating": "7.0",
+      "runtime": "106 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32212403.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39365766",
+      "type": "movie",
+      "name": "Peter",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Peter North became the most famous male adult film star in history, but before the fame he was Alden Brown, a young man from Halifax, Nova Scotia chasing Hollywood dreams. When mounting debts to organized crime pulled him into the adult film business, his life took an unexpected turn. For the first time ever, North shares his extraordinary story in his own words, alongside interviews with Jenna Jameson, Ginger Lynn, Christy Canyon and more who help reveal the man behind the legend.",
+      "background": "https://live.metahub.space/background/medium/tt39365766/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39365766/img",
+      "imdbRating": "6.2",
+      "runtime": "98 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39365766.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33039609",
+      "type": "movie",
+      "name": "Sawtooth Mountain",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Three college students get entangled in a horrifying ordeal after booking a Bigfoot-themed cabin run by two paranormal-obsessed brothers.",
+      "background": "https://live.metahub.space/background/medium/tt33039609/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33039609/img",
+      "imdbRating": "4.6",
+      "runtime": "84 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33039609.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt42739331",
       "type": "movie",
       "name": "Jurassic Shark 4: Metal Machine Mako",
@@ -302,24 +370,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt34895535",
-      "type": "movie",
-      "name": "Nimrods",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Music"
-      ],
-      "description": "Three buddies drive cross-country in a van, causing mayhem and mischief while racing to LA for their big break: opening for Green Day on New Year's Eve.",
-      "background": "https://images.metahub.space/background/medium/tt34895535/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34895535/img",
-      "imdbRating": "7.0",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34895535.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt30505578",
       "type": "movie",
       "name": "Feed",
@@ -330,7 +380,7 @@
       "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
       "background": "https://images.metahub.space/background/medium/tt30505578/img",
       "logo": "https://images.metahub.space/logo/medium/tt30505578/img",
-      "imdbRating": "3.6",
+      "imdbRating": "3.7",
       "runtime": "82 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30505578.jpg?fallback=true",
       "posterShape": "poster"
@@ -1631,56 +1681,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt43621908/img",
       "runtime": "163 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43621908.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt30876486",
-      "type": "movie",
-      "name": "Where the Horses Heal the Soul",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Follows children, adults, and veterans living with physical, cognitive, and emotional challenges who find a lifeline forward at ROCK Ride On Center for Kids. Through the motion of riding and the calming presence of horses, walls begin to come down and healing takes hold, as participants discover connection, courage, and purpose.",
-      "background": "https://live.metahub.space/background/medium/tt30876486/img",
-      "logo": "https://live.metahub.space/logo/medium/tt30876486/img",
-      "imdbRating": "9.7",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30876486.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43614079",
-      "type": "movie",
-      "name": "National Theatre at Home: Summerfolk",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "It's a hot, beautiful summer in 1905, and Russia's elite retreat to the countryside to swim, sip champagne and start affairs. When they're having this much fun, why care about anything else? But Varvara just can't shake the feeling that their holiday idyll is built on borrowed time. As the party continues, how long can they ignore the storm on the horizon? Deputy Artistic Director Robert Hastie (Standing at the Sky's Edge) directs Maxim Gorky's razor-sharp portrait of class, privilege and denial, revived for 2026 in a new adaptation from Nina Raine (Consent) and Moses Raine (Donkey Heart).",
-      "background": "https://live.metahub.space/background/medium/tt43614079/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43614079/img",
-      "imdbRating": "7.3",
-      "runtime": "149 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43614079.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42669039",
-      "type": "movie",
-      "name": "Summer Sparks",
-      "releaseInfo": "2026",
-      "genres": [
-        "Family",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "Follows a single father and a single mom at Camp Evergreen during a summer cook-off, where cooking mishaps and heartfelt moments lead to an unexpected romantic connection.",
-      "background": "https://live.metahub.space/background/medium/tt42669039/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42669039/img",
-      "imdbRating": "6.1",
-      "runtime": "88 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669039.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
