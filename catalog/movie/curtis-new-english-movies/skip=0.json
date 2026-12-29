@@ -217,6 +217,20 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt51547873",
+      "type": "movie",
+      "name": "A Deadly Affair: The Pamela Smart Story",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Crime"
+      ],
+      "background": "https://images.metahub.space/background/medium/tt51547873/img",
+      "logo": "https://images.metahub.space/logo/medium/tt51547873/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51547873.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38884617",
       "type": "movie",
       "name": "'Tis So Sweet",
@@ -1397,6 +1411,21 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt34966140",
+      "type": "movie",
+      "name": "Focker-In-Law",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A young man named Henry, son of Greg and Pam Focker, faces family chaos when he decides to marry a strong-willed woman who appears to be his complete mismatch.",
+      "background": "https://images.metahub.space/background/medium/tt34966140/img",
+      "logo": "https://images.metahub.space/logo/medium/tt34966140/img",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34966140.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt51097740",
       "type": "movie",
       "name": "Little Lying Sluts",
@@ -1593,39 +1622,6 @@
       "imdbRating": "7.0",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46666760.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt7919734",
-      "type": "movie",
-      "name": "The First Five Minutes: The Title Design Legacy of Dan Perri",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "An in-depth exploration into the life of Dan Perri, the man who created titles for some of the most iconic movies of all time.",
-      "background": "https://live.metahub.space/background/medium/tt7919734/img",
-      "logo": "https://live.metahub.space/logo/medium/tt7919734/img",
-      "imdbRating": "8.1",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7919734.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36303063",
-      "type": "movie",
-      "name": "Unbearable Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Family"
-      ],
-      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
-      "background": "https://live.metahub.space/background/medium/tt36303063/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36303063/img",
-      "imdbRating": "4.6",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36303063.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
