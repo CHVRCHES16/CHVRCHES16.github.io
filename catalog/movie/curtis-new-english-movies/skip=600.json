@@ -1,6 +1,56 @@
 {
   "metas": [
     {
+      "id": "tt30876486",
+      "type": "movie",
+      "name": "Where the Horses Heal the Soul",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Follows children, adults, and veterans living with physical, cognitive, and emotional challenges who find a lifeline forward at ROCK Ride On Center for Kids. Through the motion of riding and the calming presence of horses, walls begin to come down and healing takes hold, as participants discover connection, courage, and purpose.",
+      "background": "https://live.metahub.space/background/medium/tt30876486/img",
+      "logo": "https://live.metahub.space/logo/medium/tt30876486/img",
+      "imdbRating": "9.7",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30876486.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43614079",
+      "type": "movie",
+      "name": "National Theatre at Home: Summerfolk",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "It's a hot, beautiful summer in 1905, and Russia's elite retreat to the countryside to swim, sip champagne and start affairs. When they're having this much fun, why care about anything else? But Varvara just can't shake the feeling that their holiday idyll is built on borrowed time. As the party continues, how long can they ignore the storm on the horizon? Deputy Artistic Director Robert Hastie (Standing at the Sky's Edge) directs Maxim Gorky's razor-sharp portrait of class, privilege and denial, revived for 2026 in a new adaptation from Nina Raine (Consent) and Moses Raine (Donkey Heart).",
+      "background": "https://live.metahub.space/background/medium/tt43614079/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43614079/img",
+      "imdbRating": "7.3",
+      "runtime": "149 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43614079.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42669039",
+      "type": "movie",
+      "name": "Summer Sparks",
+      "releaseInfo": "2026",
+      "genres": [
+        "Family",
+        "Comedy",
+        "Romance"
+      ],
+      "description": "Follows a single father and a single mom at Camp Evergreen during a summer cook-off, where cooking mishaps and heartfelt moments lead to an unexpected romantic connection.",
+      "background": "https://live.metahub.space/background/medium/tt42669039/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42669039/img",
+      "imdbRating": "6.1",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42669039.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt15332990",
       "type": "movie",
       "name": "Demon Hunter: Time 2 Kill",
@@ -242,57 +292,6 @@
       "imdbRating": "6.9",
       "runtime": "121 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32104007.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32022863",
-      "type": "movie",
-      "name": "Jinx",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Crime"
-      ],
-      "description": "Three years ago she stole a secret worth killing for. And now that she's back, this thief for hire has his own reasons for revenge. But just how far can he trust her?",
-      "background": "https://live.metahub.space/background/medium/tt32022863/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32022863/img",
-      "imdbRating": "5.2",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32022863.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36809541",
-      "type": "movie",
-      "name": "Playground",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "A lonely teenage girl joins a school for promising killers and trains hard to become an professional assassin as she uncovers the mysteries of her parents' death.",
-      "background": "https://live.metahub.space/background/medium/tt36809541/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36809541/img",
-      "imdbRating": "5.7",
-      "runtime": "88 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36809541.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34383465",
-      "type": "movie",
-      "name": "Nightborn",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "In Finnish forest, Saga and her husband Jon embark on a new chapter as parents. But Saga's joy is overshadowed by a chilling suspicion about their newborn, unbeknownst to Jon, causing a rift as she alone grapples with the disturbi...",
-      "background": "https://images.metahub.space/background/medium/tt34383465/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34383465/img",
-      "imdbRating": "5.6",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34383465.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
