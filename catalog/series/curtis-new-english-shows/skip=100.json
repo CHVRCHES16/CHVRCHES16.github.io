@@ -1,24 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt38128417",
-      "type": "series",
-      "name": "A Tale of Two Cities",
-      "releaseInfo": "2026",
-      "genres": [
-        "Adventure",
-        "Drama",
-        "History"
-      ],
-      "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
-      "background": "https://images.metahub.space/background/medium/tt38128417/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38128417/img",
-      "imdbRating": "6.1",
-      "runtime": "52 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt36789137",
       "type": "series",
       "name": "The Kevin Langue Show",
@@ -442,21 +424,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt43674625",
-      "type": "series",
-      "name": "Kitchen Undercover",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Kitchen Undercover, a high-stakes, sneak-attack restaurant rescue series, follows chef Antonia Lofaso and sous-chef Nestor Milian as they go undercover to help failing restaurants that are one more bad review away from total collapse. The new series premieres on Tuesday, July 28, 2026 at 9|8c on Food Network.",
-      "background": "https://live.metahub.space/background/medium/tt43674625/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43674625/img",
-      "imdbRating": "7.4",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43674625.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt43707370",
       "type": "series",
       "name": "Game Day Murders",
@@ -571,21 +538,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt27550719/img",
       "runtime": "31 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27550719.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38737396",
-      "type": "series",
-      "name": "Rabbit Hole",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "The first-of-its-kind variety show packed with epic challenges and chaos. High-stakes, high-key hilarious, we're going down the Rabbit Hole with your favorite creators like Topper Guild, Jesser, Dan Rhodes, Papa Jake, Matthew Beem, Mackenzie Turner, ExtraEmily, and so many more!",
-      "background": "https://live.metahub.space/background/medium/tt38737396/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38737396/img",
-      "imdbRating": "4.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38737396.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -806,6 +758,69 @@
       "imdbRating": "5.9",
       "runtime": "40 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39230035.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42605728",
+      "type": "series",
+      "name": "The American Experiment",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Life. Liberty. The pursuit of happiness. This sweeping historical documentary series traces how the ideals of America's founders gave rise to a nation.",
+      "background": "https://live.metahub.space/background/medium/tt42605728/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42605728/img",
+      "imdbRating": "7.1",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42605728.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38448408",
+      "type": "series",
+      "name": "The Killings at Parrish Station",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Mystery"
+      ],
+      "description": "A cosmic mystery intertwines with horror as a gruesome massacre at a remote research station plunges a detective into an inexplicable, decades-long mystery.",
+      "background": "https://live.metahub.space/background/medium/tt38448408/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38448408/img",
+      "imdbRating": "6.4",
+      "runtime": "48 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38448408.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43612025",
+      "type": "series",
+      "name": "Faultless: The Riders, Their Horses and the Pursuit of Excellence",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Top athletes from around the world arrive at Spruce Meadows for the 50th Anniversary Masters Tournament. Lillie Keenan and Kyle King are among the riders vying for the 34 remaining spots in Sunday's record-shattering five-million-dollar Grand Prix.",
+      "background": "https://live.metahub.space/background/medium/tt43612025/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43612025/img",
+      "imdbRating": "9.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43612025.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43719799",
+      "type": "series",
+      "name": "Aces: The ATP No.1 Club",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Four-part docuseries chronicling the obsession, sacrifice, and drive of the only 29 men who have reached world No. 1 in tennis.",
+      "background": "https://live.metahub.space/background/medium/tt43719799/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43719799/img",
+      "imdbRating": "8.1",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43719799.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
