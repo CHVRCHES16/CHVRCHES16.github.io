@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt7919734",
+      "type": "movie",
+      "name": "The First Five Minutes: The Title Design Legacy of Dan Perri",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "An in-depth exploration into the life of Dan Perri, the man who created titles for some of the most iconic movies of all time.",
+      "background": "https://live.metahub.space/background/medium/tt7919734/img",
+      "logo": "https://live.metahub.space/logo/medium/tt7919734/img",
+      "imdbRating": "8.1",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt7919734.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36303063",
+      "type": "movie",
+      "name": "Unbearable Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Family"
+      ],
+      "description": "Out-of-work weatherman Troy Tipton has one Christmas mission: retrieve the beloved teddy bear he pawned for holiday cash. With wife Becca, mother-in-law Dawn, and the kids in tow, Troy hits the road from Ohio to Florida in his old news van. But the family road trip gets even wilder when they discover the cherished bear is actually a priceless Teddy Roosevelt antique worth millions.",
+      "background": "https://live.metahub.space/background/medium/tt36303063/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36303063/img",
+      "imdbRating": "4.6",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36303063.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32558705",
       "type": "movie",
       "name": "The Hunger Games: Sunrise on the Reaping",
@@ -415,6 +448,24 @@
       "imdbRating": "5.3",
       "runtime": "132 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46082332.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38773219",
+      "type": "movie",
+      "name": "Ebenezer",
+      "releaseInfo": "2026",
+      "genres": [
+        "Adventure",
+        "Comedy",
+        "Drama"
+      ],
+      "description": "A thrilling ghost story set in Dickens' London, following one man's supernatural journey to face his past, present and future as he fights for a second chance at redemption.",
+      "background": "https://images.metahub.space/background/medium/tt38773219/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
+      "imdbRating": "7.2",
+      "runtime": "115 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38773219.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -836,6 +887,24 @@
       "imdbRating": "3.8",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37599451.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32221490",
+      "type": "movie",
+      "name": "Blockhead",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Drama",
+        "Horror"
+      ],
+      "description": "A failing and desperate novelist finds his muse in a drunk, psychotic decorator who sends his life into chaos and murder - but, just possibly, genius.",
+      "background": "https://live.metahub.space/background/medium/tt32221490/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32221490/img",
+      "imdbRating": "6.3",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32221490.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1452,6 +1521,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt13611778",
+      "type": "movie",
+      "name": "The Mongoose",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A highly decorated combat vet, Ryan ''Fang'' Flanagan, is fleeing a murder scene at 130 miles an hour in a Mustang Shelby Super Snake GT350",
+      "background": "https://images.metahub.space/background/medium/tt13611778/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13611778/img",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13611778.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt42588704",
       "type": "movie",
       "name": "Christmas at the Kringles",
@@ -1580,93 +1665,6 @@
       "imdbRating": "5.9",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43623754.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46072491",
-      "type": "movie",
-      "name": "What If Christmas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "TV Movie",
-        "Science Fiction"
-      ],
-      "description": "Erin has always supported her husband Adam, a heart surgeon, by organizing the hospitals' Christmas charity galas. However, when he moves to a new hospital, her help is no longer needed. Feeling lost and without a purpose back in New York City, her long-suppressed regrets over giving up her dream of pursuing fashion design start bubbling up. When Erin is given a peculiar heart-shaped Christmas ornament, she wakes up in an alternate reality where she's a world-famous fashion designer. As she \"meets\" and attends Christmas events with alternate-universe Adam, she realizes that while her fashion dreams came true, it's lonely at the top. While working on a way to bring more charity and heart to her fashion empire, she learns that her dream life and love were always right in front of her \u2013 if only she finds the heart and courage to ask.",
-      "background": "https://live.metahub.space/background/medium/tt46072491/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46072491/img",
-      "imdbRating": "6.7",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46072491.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt10118256",
-      "type": "movie",
-      "name": "Sticky",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Crime"
-      ],
-      "description": "Set against the backdrop of the relentless pursuit of stardom in Tinseltown, \u2018Sticky\u2019 delves deep into the lives of three intertwined souls, each grappling with their own demons amidst the whirlwind of love, manipulation, and the chilling realization that in Hollywood, the line between obsession and rejection is dangerously thin.",
-      "background": "https://live.metahub.space/background/medium/tt10118256/img",
-      "logo": "https://live.metahub.space/logo/medium/tt10118256/img",
-      "imdbRating": "7.8",
-      "runtime": "92 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt10118256.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt49235148",
-      "type": "movie",
-      "name": "Secrets of Mercy Hospital",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "TV Movie",
-        "Thriller"
-      ],
-      "description": "Returning to the working-class town she fled as a teenager, Kendra confronts the long-buried secret of the baby daughter she left behind. Facing pain, guilt and unanswered questions, she searches for healing, forgiveness and a second chance.",
-      "background": "https://live.metahub.space/background/medium/tt49235148/img",
-      "logo": "https://live.metahub.space/logo/medium/tt49235148/img",
-      "imdbRating": "6.1",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt49235148.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46071998",
-      "type": "movie",
-      "name": "Forgotten Holiday",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "TV Movie",
-        "Comedy"
-      ],
-      "description": "When Rob surprises Kathryn with a pre-Christmas proposal, her fear of a failed relationship sends her dashing away without giving him an answer. When Rob is in a car accident that leaves him without memories of the past year, Kathryn agrees to help trigger Rob\u2019s memory by retracing their romance and reintroducing him to the holidays.",
-      "background": "https://live.metahub.space/background/medium/tt46071998/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46071998/img",
-      "imdbRating": "6.9",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46071998.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37018920",
-      "type": "movie",
-      "name": "Poster Boy: Becoming Zyzz",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Explores the rise, impact, and enduring mythology of Aziz Shavershian \u2013 \u201cZyzz\u201d \u2013 the unlikely internet icon whose transformation from anonymous teenager to global symbol of fitness culture reshaped how a generation defines influencers, identity, and self-invention.",
-      "background": "https://live.metahub.space/background/medium/tt37018920/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37018920/img",
-      "imdbRating": "6.0",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37018920.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
