@@ -1,6 +1,71 @@
 {
   "metas": [
     {
+      "id": "tt36150957",
+      "type": "movie",
+      "name": "Don't Look Back in Anger",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "description": "Experience the meteoric rise of Oasis through rare footage and untold stories as the band reunites for Oasis Live '25, chronicling their journey from Manchester streets to global rock stardom.",
+      "background": "https://images.metahub.space/background/medium/tt36150957/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36150957/img",
+      "imdbRating": "8.6",
+      "runtime": "123 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36150957.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44193196",
+      "type": "movie",
+      "name": "Teeth 'N' Smiles",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Music"
+      ],
+      "description": "Before the New York Dolls. Before Debbie Harry. Before Kurt Cobain. There was Maggie Frisby. Once the roaring voice of 1960s counterculture, now broke and disillusioned, a band's youthful dreams of anarchic rebellion collapse into bitterness. Amidst the wreckage, lead singer Maggie tears through the night fuelled by booze, fury, and a voice that refuses to die. Over 50 years after David Hare's trailblazing play set the Royal Court Theatre in London alight in 1975, Teeth 'N' Smiles is burning things down all over again. The ship is sinking but the music remains the same. (Filmed live at The Duke of York's Theatre in London from March 13 to June 6, 2026.",
+      "background": "https://live.metahub.space/background/medium/tt44193196/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44193196/img",
+      "imdbRating": "8.3",
+      "runtime": "120 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44193196.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36777181",
+      "type": "movie",
+      "name": "Toy",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "After losing her father, lonely 15-year-old Brody finds comfort in an old dinosaur toy she discovers at a yard sale. But when pets and bullies start disappearing, she realizes her new friend has a hunger for more than just companionship. Now, Brody must make a choice--stop the carnage or embrace the only friend who truly understands her pain.",
+      "background": "https://live.metahub.space/background/medium/tt36777181/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36777181/img",
+      "runtime": "71 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36777181.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43384345",
+      "type": "movie",
+      "name": "Before the Ice Melts",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Family"
+      ],
+      "description": "A talented hockey player awaits her chance to go professional, discovering the power of hard work, support from loved ones, and self-belief as the draft approaches.",
+      "background": "https://live.metahub.space/background/medium/tt43384345/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43384345/img",
+      "runtime": "74 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43384345.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38061210",
       "type": "movie",
       "name": "Why Did I Get Married Again?",
@@ -1606,74 +1671,6 @@
       "imdbRating": "5.7",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43657324.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32268992",
-      "type": "movie",
-      "name": "Sacrifice",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
-      "background": "https://images.metahub.space/background/medium/tt32268992/img",
-      "logo": "https://images.metahub.space/logo/medium/tt32268992/img",
-      "imdbRating": "5.0",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268992.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32212403",
-      "type": "movie",
-      "name": "Sunny Dancer",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Comedy"
-      ],
-      "description": "Reluctantly sent to a summer retreat for young cancer survivors, a teenager in remission unexpectedly finds deep connections and new beginnings among fellow campers.",
-      "background": "https://live.metahub.space/background/medium/tt32212403/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32212403/img",
-      "imdbRating": "7.0",
-      "runtime": "106 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32212403.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39365766",
-      "type": "movie",
-      "name": "Peter",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Peter North became the most famous male adult film star in history, but before the fame he was Alden Brown, a young man from Halifax, Nova Scotia chasing Hollywood dreams. When mounting debts to organized crime pulled him into the adult film business, his life took an unexpected turn. For the first time ever, North shares his extraordinary story in his own words, alongside interviews with Jenna Jameson, Ginger Lynn, Christy Canyon and more who help reveal the man behind the legend.",
-      "background": "https://live.metahub.space/background/medium/tt39365766/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39365766/img",
-      "imdbRating": "6.2",
-      "runtime": "98 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39365766.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33039609",
-      "type": "movie",
-      "name": "Sawtooth Mountain",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Three college students get entangled in a horrifying ordeal after booking a Bigfoot-themed cabin run by two paranormal-obsessed brothers.",
-      "background": "https://live.metahub.space/background/medium/tt33039609/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33039609/img",
-      "imdbRating": "4.6",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33039609.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
