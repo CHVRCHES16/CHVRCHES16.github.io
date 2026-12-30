@@ -59,20 +59,6 @@
       "background": "https://image.tmdb.org/t/p/original/yeoijfjaZkx17Pcw2jsrz7pU0a7.jpg"
     },
     {
-      "id": "tt50986405",
-      "type": "series",
-      "name": "World War II: Behind Enemy Lines",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "War & Politics"
-      ],
-      "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50986405.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/pjDr2YJR1XsfVTeiIKRpPqN9GHG.jpg"
-    },
-    {
       "id": "tt37433759",
       "type": "series",
       "name": "Trinity",
@@ -383,20 +369,6 @@
       "background": "https://image.tmdb.org/t/p/original/xe6wbOPKuSMOze4rl48NFWy8PNe.jpg"
     },
     {
-      "id": "tt37350966",
-      "type": "series",
-      "name": "The Reluctant Vampire",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A young vampire finds out he is not in fact a vampire at all, and has to live a double life.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37350966.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/2QChVbIhtQFJI6VYi8W5FQoHVy4.jpg",
-      "runtime": "29 min"
-    },
-    {
       "id": "tt37972251",
       "type": "series",
       "name": "WAR",
@@ -637,7 +609,7 @@
       "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/1erQOjm3PZP6PNVRIuxdNmesCBu.jpg"
+      "background": "https://image.tmdb.org/t/p/original/4ZQ6zNk3XIhPcLc6iHTLcJm9tnR.jpg"
     },
     {
       "id": "tt35617054",
@@ -1262,6 +1234,21 @@
       "runtime": "58 min"
     },
     {
+      "id": "tt32499731",
+      "type": "series",
+      "name": "Steal",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Crime",
+        "Mystery"
+      ],
+      "description": "A typical day at Lochmill Capital is upended when armed thieves burst in and force Zara and her best friend Luke to execute their demands. In the aftermath, conflicted detective Rhys races against time to find out who stole \u00a34 billion pounds of people's pensions and why.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499731.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/tSFndbpoEctuYviiSRJHjyC31V9.jpg"
+    },
+    {
       "id": "tt36885662",
       "type": "series",
       "name": "Best Medicine",
@@ -1345,6 +1332,22 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt16027014.jpg?fallback=true",
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/lxQMxqao3vs2ehxESrkQU6acU86.jpg"
+    },
+    {
+      "id": "tt32499579",
+      "type": "series",
+      "name": "Haunted Hotel",
+      "releaseInfo": "2025\u2013",
+      "genres": [
+        "Animation",
+        "Comedy",
+        "Sci-Fi & Fantasy",
+        "Action & Adventure"
+      ],
+      "description": "After inheriting a hotel from her late brother, a single mom moves in with his good-natured ghost \u2014 and high-maintenance guests who will never check out.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32499579.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lqsufP0yMhQ04SZx3ZlXTay4whw.jpg"
     },
     {
       "id": "tt26576161",
