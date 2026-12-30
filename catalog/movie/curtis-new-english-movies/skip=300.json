@@ -431,6 +431,7 @@
       "description": "The most powerful man in the world embarks on a frantic mission to prove he is humanity's savior before the disaster he's unleashed destroys everything.",
       "background": "https://images.metahub.space/background/medium/tt31450459/img",
       "logo": "https://images.metahub.space/logo/medium/tt31450459/img",
+      "imdbRating": "7.4",
       "runtime": "129 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31450459.jpg?fallback=true",
       "posterShape": "poster"
@@ -701,18 +702,19 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt38795524",
+      "id": "tt30260723",
       "type": "movie",
       "name": "Go Deep: The DeSean Jackson Story",
       "releaseInfo": "2026",
       "genres": [
-        "Documentary"
+        "Documentary",
+        "Biography",
+        "Sport"
       ],
-      "description": "Built from an extraordinary archive - thousands of hours of raw home video footage shot across 35 years by DeSean's older brother Byron - this is an intimate, unfiltered portrait of a father and his two sons - their bond, their sacrifices, their conflicts, and their shared pursuit of a better life.",
-      "background": "https://live.metahub.space/background/medium/tt38795524/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38795524/img",
+      "description": "Based on footage that Byron Jackson, the brother of DeSean Jackson, started recording thirty years ago. \"After DeSean's unexpected ascent from a nine-year-old Pop Warner prodigy to one of the greatest wide receivers in NFL history\".",
+      "imdbRating": "6.3",
       "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38795524.jpg?fallback=true",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30260723.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1270,7 +1272,7 @@
       "description": "Renowned pianist relocates with her family to the countryside, where she uncovers a life-shattering truth that forces her to confront the complexities of love, trust, and deception.",
       "background": "https://images.metahub.space/background/medium/tt37020296/img",
       "logo": "https://images.metahub.space/logo/medium/tt37020296/img",
-      "imdbRating": "6.5",
+      "imdbRating": "5.5",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37020296.jpg?fallback=true",
       "posterShape": "poster"
