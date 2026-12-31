@@ -1,6 +1,24 @@
 {
   "metas": [
     {
+      "id": "tt46666760",
+      "type": "movie",
+      "name": "Three Generations, One Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "description": "Set in a close-knit American town, The Starlight is a beloved local supper club and longtime community gathering place where generations have gathered to celebrate music, family, and Christmas traditions. Frank\u2014a legendary song-and-dance man\u2014prepares to sell the family\u2019s beloved restaurant lounge after 40 years. With the future of The Starlight in question, three generations of family are drawn into an emotional journey that reminds them what is worth preserving \u2014 and how faith, family, and home can quietly lead us back to where we belong.",
+      "background": "https://live.metahub.space/background/medium/tt46666760/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46666760/img",
+      "imdbRating": "7.0",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46666760.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt7919734",
       "type": "movie",
       "name": "The First Five Minutes: The Title Design Legacy of Dan Perri",
@@ -940,6 +958,23 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt40564737",
+      "type": "movie",
+      "name": "George Michael: The Faith Tour",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "description": "A stunning delve into George Michael's 1988 Faith Tour, as shot live at the famous Palais Omnisports de Paris-Bercy. This exclusive footage, assembled from a 14-camera shoot captured on 35mm over two nights (30\u201331 May 1988), features the 24-year-old pop star at the height of his powers.",
+      "background": "https://live.metahub.space/background/medium/tt40564737/img",
+      "logo": "https://live.metahub.space/logo/medium/tt40564737/img",
+      "imdbRating": "8.5",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40564737.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt38058097",
       "type": "movie",
       "name": "Club Kid",
@@ -1632,39 +1667,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt45102379/img",
       "runtime": "103 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45102379.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt50200648",
-      "type": "movie",
-      "name": "Make Way for Noddy - The Toy Town Parade",
-      "releaseInfo": "2006",
-      "genres": [
-        "Animation"
-      ],
-      "description": "Things are very exciting in the land of toys, today is the day for the big parade. Everybody is getting prepared to participate in the big event - but who is going to lead it all?",
-      "background": "https://live.metahub.space/background/medium/tt50200648/img",
-      "logo": "https://live.metahub.space/logo/medium/tt50200648/img",
-      "imdbRating": "8.2",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50200648.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43623754",
-      "type": "movie",
-      "name": "Secrets in a Small Georgia Town",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "TV Movie",
-        "Drama"
-      ],
-      "description": "A corrupt sheriff arrests a woman for killing the man who was sexually assaulting her young daughter. Determined to stand up to the town's power structure, she decides to run against the sheriff in a local election while awaiting her day in court.",
-      "background": "https://live.metahub.space/background/medium/tt43623754/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43623754/img",
-      "imdbRating": "5.9",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43623754.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
