@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt43700107",
+      "type": "movie",
+      "name": "Mary Magnum: Jiu-Jitsu Nun",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "A former military sharpshooter turned nun breaks her vows when the woman she once loved falls into the hands of a ruthless crime boss. Armed with faith, a Magnum revolver, and jiu-jitsu, she wages a one-woman war for justice.",
+      "background": "https://live.metahub.space/background/medium/tt43700107/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43700107/img",
+      "imdbRating": "7.6",
+      "runtime": "83 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43700107.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43655690",
+      "type": "movie",
+      "name": "Mystery Science Theater 3000: The RiffTrax Experiments \u2014 Sting of Death",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Comedy"
+      ],
+      "description": "The storied history of Mystery Science Theater includes many, MANY cheap rubber monster suits... and somehow, some way, Sting of Death may have the worst so far. MSTies might recognize director William Gref\u00e9 as the director behind the MST3K Season 2 experiment Wild Rebels. You'll be happy to know he made Sting of Death first, so Wild Rebels was a movie he made as an even more experienced filmmaker. As an added bonus, this movie also features the aptly titled \"Do The Jellyfish\" by Songwriting Hall of Fame inductee Neil Sedaka. Does this tune warrant TWO extended dance sequences? Probably not, but it is an earworm that will still be drilled into your head long after the credits roll.",
+      "background": "https://live.metahub.space/background/medium/tt43655690/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43655690/img",
+      "imdbRating": "8.6",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655690.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt36150957",
       "type": "movie",
       "name": "Don't Look Back in Anger",
@@ -79,24 +112,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt38061210/img",
       "runtime": "111 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38061210.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31972828",
-      "type": "movie",
-      "name": "Christmas in Chicago",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Romance"
-      ],
-      "description": "Felicity's ornament scavenger hunt could save her family's toy store, but first, she must get the heartbroken city alderman on board with her plan.",
-      "background": "https://live.metahub.space/background/medium/tt31972828/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31972828/img",
-      "imdbRating": "5.9",
-      "runtime": "103 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31972828.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1654,23 +1669,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt44636968/img",
       "runtime": "175 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44636968.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43657324",
-      "type": "movie",
-      "name": "KATSEYE: Wild Hearts",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Music"
-      ],
-      "description": "A celebration to the group's new era and the fans who made it possible. Features exclusive behind-the-scenes footage, Eyekons fan videos, and intimate interviews with the members.",
-      "background": "https://live.metahub.space/background/medium/tt43657324/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43657324/img",
-      "imdbRating": "5.7",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43657324.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
