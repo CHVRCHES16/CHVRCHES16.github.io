@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt50200648",
+      "type": "movie",
+      "name": "Make Way for Noddy - The Toy Town Parade",
+      "releaseInfo": "2006",
+      "genres": [
+        "Animation"
+      ],
+      "description": "Things are very exciting in the land of toys, today is the day for the big parade. Everybody is getting prepared to participate in the big event - but who is going to lead it all?",
+      "background": "https://live.metahub.space/background/medium/tt50200648/img",
+      "logo": "https://live.metahub.space/logo/medium/tt50200648/img",
+      "imdbRating": "8.2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50200648.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43623754",
+      "type": "movie",
+      "name": "Secrets in a Small Georgia Town",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "TV Movie",
+        "Drama"
+      ],
+      "description": "A corrupt sheriff arrests a woman for killing the man who was sexually assaulting her young daughter. Determined to stand up to the town's power structure, she decides to run against the sheriff in a local election while awaiting her day in court.",
+      "background": "https://live.metahub.space/background/medium/tt43623754/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43623754/img",
+      "imdbRating": "5.9",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43623754.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt46072491",
       "type": "movie",
       "name": "What If Christmas",
@@ -149,6 +182,7 @@
       "description": "A mysterious young man from a New York publisher is sent to Switzerland to persuade the renowned writer Patricia Highsmith to write one final installment of the Ripley anthology.",
       "background": "https://images.metahub.space/background/medium/tt14129116/img",
       "logo": "https://images.metahub.space/logo/medium/tt14129116/img",
+      "imdbRating": "6.2",
       "runtime": "106 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14129116.jpg?fallback=true",
       "posterShape": "poster"
@@ -1411,7 +1445,7 @@
       "description": "Hurdis Matheson, a traveling pharmaceutical salesman is desperate to return home to his wife Cheryl and family after surviving a run-in with a psychotic killer, only to be stalked relentlessly by him across the country.",
       "background": "https://images.metahub.space/background/medium/tt14538056/img",
       "logo": "https://images.metahub.space/logo/medium/tt14538056/img",
-      "imdbRating": "4.8",
+      "imdbRating": "5.1",
       "runtime": "83 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14538056.jpg?fallback=true",
       "posterShape": "poster"
@@ -1627,38 +1661,6 @@
       "imdbRating": "9.1",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37091196.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35661304",
-      "type": "movie",
-      "name": "Burned Edges",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "Burned Edges is a culinary drama about ambition pushed too far.  Inside the relentless heat of a pizza kitchen, a driven chef sacrifices sleep, love, and loyalty in pursuit of greatness slowly burning the very relationships that once grounded him.  It\u2019s a story about overwork, obsession, and the cost of chasing a dream without knowing when to stop.",
-      "background": "https://live.metahub.space/background/medium/tt35661304/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35661304/img",
-      "imdbRating": "8.2",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35661304.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35682658",
-      "type": "movie",
-      "name": "Infirmary",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
-      "background": "https://images.metahub.space/background/medium/tt35682658/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35682658/img",
-      "imdbRating": "4.2",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35682658.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
