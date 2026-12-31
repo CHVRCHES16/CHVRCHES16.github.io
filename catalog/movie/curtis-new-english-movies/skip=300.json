@@ -1,6 +1,38 @@
 {
   "metas": [
     {
+      "id": "tt35661304",
+      "type": "movie",
+      "name": "Burned Edges",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Burned Edges is a culinary drama about ambition pushed too far.  Inside the relentless heat of a pizza kitchen, a driven chef sacrifices sleep, love, and loyalty in pursuit of greatness slowly burning the very relationships that once grounded him.  It\u2019s a story about overwork, obsession, and the cost of chasing a dream without knowing when to stop.",
+      "background": "https://live.metahub.space/background/medium/tt35661304/img",
+      "logo": "https://live.metahub.space/logo/medium/tt35661304/img",
+      "imdbRating": "8.2",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35661304.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35682658",
+      "type": "movie",
+      "name": "Infirmary",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
+      "background": "https://images.metahub.space/background/medium/tt35682658/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35682658/img",
+      "imdbRating": "4.2",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35682658.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39150288",
       "type": "movie",
       "name": "The Last First: Winter K2",
@@ -282,7 +314,7 @@
       "description": "Two decades after \"The Swan\" shocked audiences, the women who underwent extreme makeovers and the show's creators reunite to examine the reality series that transformed their lives and sparked debate about beauty standards in Amer...",
       "background": "https://images.metahub.space/background/medium/tt46060457/img",
       "logo": "https://images.metahub.space/logo/medium/tt46060457/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.2",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46060457.jpg?fallback=true",
       "posterShape": "poster"
@@ -448,7 +480,7 @@
       "description": "Spotlights the complex story behind local corruption and press intimidation in Southeast Oklahoma.",
       "background": "https://images.metahub.space/background/medium/tt46076019/img",
       "logo": "https://images.metahub.space/logo/medium/tt46076019/img",
-      "imdbRating": "7.1",
+      "imdbRating": "7.3",
       "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46076019.jpg?fallback=true",
       "posterShape": "poster"
@@ -1046,7 +1078,7 @@
       "description": "A filmmaker applies lessons from a Hallmark movie writing workshop to pitch a documentary about concrete.",
       "background": "https://images.metahub.space/background/medium/tt39150234/img",
       "logo": "https://images.metahub.space/logo/medium/tt39150234/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.5",
       "runtime": "101 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150234.jpg?fallback=true",
       "posterShape": "poster"
@@ -1553,7 +1585,7 @@
       "description": "An addict war veteran turned ride share driver tries to help a terrified passenger escape a human trafficking ring serving wealthy clients.",
       "background": "https://images.metahub.space/background/medium/tt33512134/img",
       "logo": "https://images.metahub.space/logo/medium/tt33512134/img",
-      "imdbRating": "4.2",
+      "imdbRating": "5.2",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33512134.jpg?fallback=true",
       "posterShape": "poster"
@@ -1622,39 +1654,6 @@
       "imdbRating": "7.2",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43700107",
-      "type": "movie",
-      "name": "Mary Magnum: Jiu-Jitsu Nun",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "A former military sharpshooter turned nun breaks her vows when the woman she once loved falls into the hands of a ruthless crime boss. Armed with faith, a Magnum revolver, and jiu-jitsu, she wages a one-woman war for justice.",
-      "background": "https://live.metahub.space/background/medium/tt43700107/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43700107/img",
-      "imdbRating": "7.6",
-      "runtime": "83 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43700107.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43655690",
-      "type": "movie",
-      "name": "Mystery Science Theater 3000: The RiffTrax Experiments \u2014 Sting of Death",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Comedy"
-      ],
-      "description": "The storied history of Mystery Science Theater includes many, MANY cheap rubber monster suits... and somehow, some way, Sting of Death may have the worst so far. MSTies might recognize director William Gref\u00e9 as the director behind the MST3K Season 2 experiment Wild Rebels. You'll be happy to know he made Sting of Death first, so Wild Rebels was a movie he made as an even more experienced filmmaker. As an added bonus, this movie also features the aptly titled \"Do The Jellyfish\" by Songwriting Hall of Fame inductee Neil Sedaka. Does this tune warrant TWO extended dance sequences? Probably not, but it is an earworm that will still be drilled into your head long after the credits roll.",
-      "background": "https://live.metahub.space/background/medium/tt43655690/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43655690/img",
-      "imdbRating": "8.6",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43655690.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
