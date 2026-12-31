@@ -1,6 +1,20 @@
 {
   "metas": [
     {
+      "id": "tt43701605",
+      "type": "series",
+      "name": "Top Trumps: The Comedy Pack",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Team captains Joel Dommett and Jon Richardson go head-to-head in a comedic version of the popular card game.",
+      "background": "https://live.metahub.space/background/medium/tt43701605/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43701605/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43701605.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt50930548",
       "type": "series",
       "name": "Animal Oddballs",
@@ -284,23 +298,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt52845870/img",
       "imdbRating": "7.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt52845870.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt18224594",
-      "type": "series",
-      "name": "Blade Runner 2099",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama",
-        "Mystery"
-      ],
-      "description": "Takes place fifty years after the events of \"Blade Runner 2049\".",
-      "background": "https://images.metahub.space/background/medium/tt18224594/img",
-      "logo": "https://images.metahub.space/logo/medium/tt18224594/img",
-      "runtime": "57 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18224594.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1580,7 +1577,7 @@
       "description": "A pair of lookalikes, one a former French aristocrat and the other an alcoholic English lawyer, fall in love with the same woman amidst the turmoil of the French Revolution.",
       "background": "https://images.metahub.space/background/medium/tt38128417/img",
       "logo": "https://images.metahub.space/logo/medium/tt38128417/img",
-      "imdbRating": "6.3",
+      "imdbRating": "6.1",
       "runtime": "52 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
       "posterShape": "poster"
