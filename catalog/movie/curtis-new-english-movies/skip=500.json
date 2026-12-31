@@ -1,6 +1,23 @@
 {
   "metas": [
     {
+      "id": "tt43657324",
+      "type": "movie",
+      "name": "KATSEYE: Wild Hearts",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary",
+        "Music"
+      ],
+      "description": "A celebration to the group's new era and the fans who made it possible. Features exclusive behind-the-scenes footage, Eyekons fan videos, and intimate interviews with the members.",
+      "background": "https://live.metahub.space/background/medium/tt43657324/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43657324/img",
+      "imdbRating": "5.7",
+      "runtime": "80 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43657324.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32268992",
       "type": "movie",
       "name": "Sacrifice",
@@ -13,7 +30,7 @@
       "description": "At an elite fundraising gala, celebrities and socialites find themselves in danger when armed activists storm the venue in pursuit of a legendary relic that could unlock supernatural powers.",
       "background": "https://images.metahub.space/background/medium/tt32268992/img",
       "logo": "https://images.metahub.space/logo/medium/tt32268992/img",
-      "imdbRating": "5.0",
+      "imdbRating": "5.7",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32268992.jpg?fallback=true",
       "posterShape": "poster"
@@ -380,7 +397,7 @@
       "description": "Five social media influencers spend a weekend at a forest retreat but inadvertently awaken and confront the world's first vampire.",
       "background": "https://images.metahub.space/background/medium/tt30505578/img",
       "logo": "https://images.metahub.space/logo/medium/tt30505578/img",
-      "imdbRating": "3.7",
+      "imdbRating": "3.6",
       "runtime": "82 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30505578.jpg?fallback=true",
       "posterShape": "poster"
@@ -1563,7 +1580,7 @@
       "description": "As a series of perverse scam calls unsettles an idyllic retirement community, a starry-eyed nurse becomes entangled with her mysterious patient.",
       "background": "https://images.metahub.space/background/medium/tt38906892/img",
       "logo": "https://images.metahub.space/logo/medium/tt38906892/img",
-      "imdbRating": "4.2",
+      "imdbRating": "5.8",
       "runtime": "95 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38906892.jpg?fallback=true",
       "posterShape": "poster"
@@ -1666,21 +1683,6 @@
       "imdbRating": "3.3",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33363428.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43621908",
-      "type": "movie",
-      "name": "Tres V\u00edas",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance"
-      ],
-      "description": "Vixi Rafi & Melanie Marie are more than just friends: they've been hooking up when no one is looking. Nobody suspects anything but Vixi's mom's new boyfriend, and they have a plan to keep him quiet. Rikako Katayama & Eve Sweet, Azul Hermosa & Blake Blossom, and Madi Collins & Sky Wonderland are all teaming up to fulfill men's fantasies. Engrossing stories, secluded settings, and sense-shattering threesomes.",
-      "background": "https://live.metahub.space/background/medium/tt43621908/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43621908/img",
-      "runtime": "163 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43621908.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
