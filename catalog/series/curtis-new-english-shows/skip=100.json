@@ -264,39 +264,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt35781996",
-      "type": "series",
-      "name": "The Chosen in the Wild with Bear Grylls",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality",
-        "Action & Adventure"
-      ],
-      "description": "Follows Grylls as he takes the cast of The Chosen, as well as series creator Dallas Jenkins, on adventures in the wilderness.",
-      "background": "https://live.metahub.space/background/medium/tt35781996/img",
-      "logo": "https://live.metahub.space/logo/medium/tt35781996/img",
-      "imdbRating": "7.8",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35781996.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38264832",
-      "type": "series",
-      "name": "Alley Cats",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Animation",
-        "Short",
-        "Comedy"
-      ],
-      "description": "Follows the trials and tribulations of a group of feral British cats from all walks of society, who seek companionship while ruminating on everyday life.",
-      "background": "https://images.metahub.space/background/medium/tt38264832/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38264832/img",
-      "runtime": "16 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38264832.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt36643714",
       "type": "series",
       "name": "Operation Safed Sagar: The Untold Story of the Kargil War",
