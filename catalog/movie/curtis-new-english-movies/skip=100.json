@@ -1,6 +1,54 @@
 {
   "metas": [
     {
+      "id": "tt32400294",
+      "type": "movie",
+      "name": "Trash's Revenge",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Years after the horrific events of \"Return of the Living Dead,\" the infamous punk rocker Trash (portrayed by Linnea Quigley) miraculously returns from the grave, her undead form now fused with an insatiable hunger for both human flesh and the limelight. As Trash re-emerges in a society that has all but forgotten the terror of the living dead, she finds herself drawn to Hollywood, driven by a delusional desire to reignite her once-fleeting fame.",
+      "background": "https://live.metahub.space/background/medium/tt32400294/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32400294/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32400294.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt53564838",
+      "type": "movie",
+      "name": "KISS: End of The Road - The Documentary",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "description": "The final chapter of KISSTORY. Go all-access backstage on the farewell tour, from the triumphs to the disasters, health scares and cancellations.",
+      "background": "https://live.metahub.space/background/medium/tt53564838/img",
+      "logo": "https://live.metahub.space/logo/medium/tt53564838/img",
+      "imdbRating": "7.0",
+      "runtime": "146 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53564838.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32251643",
+      "type": "movie",
+      "name": "Above Ground",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Romance"
+      ],
+      "description": "When once-successful writer Tom retreats from the world after a devastating loss, he\u2019s forced to confront his isolation and the ghosts of his past. Through unexpected connections and painful self-discovery, he begins to uncover what it truly means to come back to life.",
+      "background": "https://live.metahub.space/background/medium/tt32251643/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32251643/img",
+      "imdbRating": "4.8",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32251643.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt46666760",
       "type": "movie",
       "name": "Three Generations, One Christmas",
@@ -482,7 +530,7 @@
       "background": "https://images.metahub.space/background/medium/tt38773219/img",
       "logo": "https://images.metahub.space/logo/medium/tt38773219/img",
       "imdbRating": "7.2",
-      "runtime": "115 min",
+      "runtime": "120 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38773219.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -806,6 +854,23 @@
       "logo": "https://images.metahub.space/logo/medium/tt19499670/img",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt19499670.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt11445200",
+      "type": "movie",
+      "name": "Onwards and Sideways",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "Tony Evans is the deputy head of a local primary school. Emma Dretzin is a pianist, composer and single mother of two daughters. Neither knows the other until a startling encounter changes the course of their lives: on the same morning, they are both confronted with a diagnosis of Parkinson\u2019s.",
+      "background": "https://live.metahub.space/background/medium/tt11445200/img",
+      "logo": "https://live.metahub.space/logo/medium/tt11445200/img",
+      "imdbRating": "7.8",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt11445200.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1603,70 +1668,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt38534775/img",
       "runtime": "79 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38534775.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37815334",
-      "type": "movie",
-      "name": "The Eyes of Ghana",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "93-year-old documentarian Chris Hesse\u2014personal cinematographer to forgotten African icon Kwame Nkrumah\u2014races against blindness and time to rescue and repatriate a secret trove of over 1,300 films that captured the birth of African independence in the fifties and sixties. Yet unseen by the public, these films may not only rewrite Ghanaian and African history\u2014but world history itself.",
-      "background": "https://live.metahub.space/background/medium/tt37815334/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37815334/img",
-      "imdbRating": "6.8",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37815334.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46055956",
-      "type": "movie",
-      "name": "Back to the Beginning: Ozzy's Final Bow",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
-      "background": "https://live.metahub.space/background/medium/tt46055956/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46055956/img",
-      "imdbRating": "8.9",
-      "runtime": "147 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46055956.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14374794",
-      "type": "movie",
-      "name": "The Teenage Vampire",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "When a straightlaced young woman moves into a chic bungalow in the Hollywood Hills she imagines nothing but raging parties and romance in her future. But Sandra's new dream house quickly becomes a den of horrors after she discovers her landlords are ancient vampires and her first party guests are the victims of a bloody massacre. As the night grows more sinister and twisted, Sandra unearths the most terrifying secret of all.",
-      "background": "https://live.metahub.space/background/medium/tt14374794/img",
-      "logo": "https://live.metahub.space/logo/medium/tt14374794/img",
-      "imdbRating": "2.5",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14374794.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt45102379",
-      "type": "movie",
-      "name": "A Small and Quiet Light",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "October 1943. In a small office on the Avenue Foch in Paris, a Gestapo interrogator is questioning a young woman who has been known by many different names: Babuli,  Jeanne-Marie, Nora, Madeleine. As one of the secret agents of Britain's Special Operations Executive \u2013and the first female radio operator to be sent undercover into France\u2013 she has evaded capture far longer than most. But now she has been betrayed. As she faces the fate she has dreaded so long, memories crowd in \u2013 a beloved father, a thwarted lover, a gruelling journey to war, and an endless longing for her childhood piano. What has led her here? A Small and Quiet Light is based on the life of Noor-un-Nisa Inayat Khan (1914-1944), an extraordinarily courageous woman who paid the ultimate price for her heroic fight against fascism. Directed by Elin Scholfield, this filmed stage play was written by  Stephanie Street and performed at the Orange Tree Theatre in Richmond, London. UK.",
-      "background": "https://live.metahub.space/background/medium/tt45102379/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45102379/img",
-      "runtime": "103 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45102379.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
