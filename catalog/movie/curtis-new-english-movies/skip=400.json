@@ -1,6 +1,72 @@
 {
   "metas": [
     {
+      "id": "tt29630464",
+      "type": "movie",
+      "name": "Don't Move",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller"
+      ],
+      "description": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers.",
+      "background": "https://images.metahub.space/background/medium/tt29630464/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29630464/img",
+      "imdbRating": "4.4",
+      "runtime": "94 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29630464.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38953026",
+      "type": "movie",
+      "name": "Lion Fist",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action"
+      ],
+      "description": "Martial Arts Fighter Joe goes to prison for 4 years and takes his wife's blame for a Drug Bust. After his release he finds out that his ex gave birth to his son and started a new life with a Drug Lord.",
+      "background": "https://images.metahub.space/background/medium/tt38953026/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38953026/img",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38953026.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt9601292",
+      "type": "movie",
+      "name": "Hotel Tehran",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war torn ex-CIA operators set out to Tehran to take down a life changing score.",
+      "background": "https://images.metahub.space/background/medium/tt9601292/img",
+      "logo": "https://images.metahub.space/logo/medium/tt9601292/img",
+      "runtime": "142 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9601292.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Bad Apples",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "A struggling primary school teacher begins to make some questionable decisions after one of her students is injured.",
+      "background": "https://images.metahub.space/background/medium/tt29714073/img",
+      "logo": "https://images.metahub.space/logo/medium/tt29714073/img",
+      "imdbRating": "7.2",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43700107",
       "type": "movie",
       "name": "Mary Magnum: Jiu-Jitsu Nun",
@@ -194,7 +260,7 @@
       "description": "A father battles hordes of undead with his stricken daughter to reach the cure before she turns. If he reaches the lab with the vaccine in time he believes his daughter will be safe. Unfortunately, the most horrific challenge awai...",
       "background": "https://images.metahub.space/background/medium/tt43640339/img",
       "logo": "https://images.metahub.space/logo/medium/tt43640339/img",
-      "imdbRating": "2.7",
+      "imdbRating": "3.7",
       "runtime": "89 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43640339.jpg?fallback=true",
       "posterShape": "poster"
@@ -248,6 +314,21 @@
       "imdbRating": "6.9",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39196981.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36980182",
+      "type": "movie",
+      "name": "The Incomer",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "On a remote Scottish isle, siblings Isla and Sandy hunt birds and talk to mythical beings while fighting off outsiders. Their lives change when Daniel, an awkward official, arrives to relocate them.",
+      "background": "https://images.metahub.space/background/medium/tt36980182/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36980182/img",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36980182.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1588,87 +1669,6 @@
       "imdbRating": "6.2",
       "runtime": "117 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33070884.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt6743524",
-      "type": "movie",
-      "name": "Camp Rock 3",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Drama",
-        "Family"
-      ],
-      "description": "At Camp Rock, the Connect 3 are looking for a new opening act for their tour. Among campers like Sage, Desi, Rosie, and others, the competition to win the coveted spot sparks rivalries and romances as everyone fights to stand out.",
-      "background": "https://images.metahub.space/background/medium/tt6743524/img",
-      "logo": "https://images.metahub.space/logo/medium/tt6743524/img",
-      "imdbRating": "5.1",
-      "runtime": "93 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6743524.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt28772290",
-      "type": "movie",
-      "name": "Ever After",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Fantasy"
-      ],
-      "description": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
-      "background": "https://live.metahub.space/background/medium/tt28772290/img",
-      "logo": "https://live.metahub.space/logo/medium/tt28772290/img",
-      "imdbRating": "4.2",
-      "runtime": "125 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28772290.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31214005",
-      "type": "movie",
-      "name": "Good Sport",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A divorced youth basketball coach must lead his son's team through a chaotic game while battling helicopter parents, an unhinged opposing coach, and his own sense of failure.",
-      "background": "https://live.metahub.space/background/medium/tt31214005/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31214005/img",
-      "imdbRating": "8.4",
-      "runtime": "72 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31214005.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27706593",
-      "type": "movie",
-      "name": "The Rivals of Amziah King",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Drama",
-        "Thriller"
-      ],
-      "description": "Amziah King, beekeeper, musician, and anchor of his community, reunites with former foster daughter Kateri after many years apart, and fends off threats to his honey business.",
-      "background": "https://images.metahub.space/background/medium/tt27706593/img",
-      "logo": "https://images.metahub.space/logo/medium/tt27706593/img",
-      "imdbRating": "7.3",
-      "runtime": "131 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27706593.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44636968",
-      "type": "movie",
-      "name": "Heatwave 2",
-      "releaseInfo": "2026",
-      "description": "Meagan Moore loves a collab in the sun, and today this blonde is making hot content with another influencer. Ellie Nova, Ashby Winter, and Lia Lin & Vanessa Alessia are all inside turning up the temperature. Sizzling stories, scorching production values, and performances that burn through the screen.",
-      "background": "https://live.metahub.space/background/medium/tt44636968/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44636968/img",
-      "runtime": "175 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44636968.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
