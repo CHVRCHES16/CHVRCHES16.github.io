@@ -17,6 +17,37 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt12498996",
+      "type": "movie",
+      "name": "The House That Zombies Built",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Comedy",
+        "Mystery"
+      ],
+      "description": "Zombies have overrun the earth, and young Scott's the last to learn about it - so he can't be too picky when it comes to choosing his safe haven.",
+      "background": "https://live.metahub.space/background/medium/tt12498996/img",
+      "logo": "https://live.metahub.space/logo/medium/tt12498996/img",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt12498996.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38351954",
+      "type": "movie",
+      "name": "Small Favors",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Bea needs a visa, and Pat is a citizen, but Bea's relationship with her boyfriend Matthew complicates their plans.",
+      "background": "https://live.metahub.space/background/medium/tt38351954/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38351954/img",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38351954.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt54185616",
       "type": "movie",
       "name": "Mechwar",
@@ -47,6 +78,22 @@
       "logo": "https://live.metahub.space/logo/medium/tt43633789/img",
       "runtime": "130 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43633789.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt54206557",
+      "type": "movie",
+      "name": "Disney Parks Magical Christmas Day Parade",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Family"
+      ],
+      "description": "Disney's annual celebration returns with magical star-studded performances from Walt Disney World Resort in Florida and Disneyland Resort in California.",
+      "background": "https://live.metahub.space/background/medium/tt54206557/img",
+      "logo": "https://live.metahub.space/logo/medium/tt54206557/img",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt54206557.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -243,6 +290,7 @@
       ],
       "background": "https://images.metahub.space/background/medium/tt51547873/img",
       "logo": "https://images.metahub.space/logo/medium/tt51547873/img",
+      "runtime": "86 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt51547873.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -1574,54 +1622,6 @@
       "logo": "https://images.metahub.space/logo/medium/tt14413964/img",
       "runtime": "107 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14413964.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32400294",
-      "type": "movie",
-      "name": "Trash's Revenge",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Years after the horrific events of \"Return of the Living Dead,\" the infamous punk rocker Trash (portrayed by Linnea Quigley) miraculously returns from the grave, her undead form now fused with an insatiable hunger for both human flesh and the limelight. As Trash re-emerges in a society that has all but forgotten the terror of the living dead, she finds herself drawn to Hollywood, driven by a delusional desire to reignite her once-fleeting fame.",
-      "background": "https://live.metahub.space/background/medium/tt32400294/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32400294/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32400294.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt53564838",
-      "type": "movie",
-      "name": "KISS: End of The Road - The Documentary",
-      "releaseInfo": "2026",
-      "genres": [
-        "Music",
-        "Documentary"
-      ],
-      "description": "The final chapter of KISSTORY. Go all-access backstage on the farewell tour, from the triumphs to the disasters, health scares and cancellations.",
-      "background": "https://live.metahub.space/background/medium/tt53564838/img",
-      "logo": "https://live.metahub.space/logo/medium/tt53564838/img",
-      "imdbRating": "7.0",
-      "runtime": "146 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt53564838.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32251643",
-      "type": "movie",
-      "name": "Above Ground",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "Romance"
-      ],
-      "description": "When once-successful writer Tom retreats from the world after a devastating loss, he\u2019s forced to confront his isolation and the ghosts of his past. Through unexpected connections and painful self-discovery, he begins to uncover what it truly means to come back to life.",
-      "background": "https://live.metahub.space/background/medium/tt32251643/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32251643/img",
-      "imdbRating": "4.8",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32251643.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
