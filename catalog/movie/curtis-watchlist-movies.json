@@ -1,6 +1,22 @@
 {
   "metas": [
     {
+      "id": "tt32858127",
+      "type": "movie",
+      "name": "Steal Away",
+      "releaseInfo": "2026",
+      "genres": [
+        "Mystery",
+        "Thriller"
+      ],
+      "description": "Naive teenager Fanny (Angourie Rice) forms an intense, obsessive bond with C\u00e9cile, a mysterious refugee taken in by her charitable family, and discovers their benevolent world is not what it seems. Streaming on Crave Canada from January 1, 2027.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32858127.jpg?fallback=true",
+      "background": "https://live.metahub.space/background/medium/tt32858127/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32858127/img",
+      "imdbRating": "5.8",
+      "runtime": "113 min"
+    },
+    {
       "id": "tt35675558",
       "type": "movie",
       "name": "The Alice Paradox",
