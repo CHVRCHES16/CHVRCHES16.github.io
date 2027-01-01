@@ -1,6 +1,70 @@
 {
   "metas": [
     {
+      "id": "tt37815334",
+      "type": "movie",
+      "name": "The Eyes of Ghana",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "93-year-old documentarian Chris Hesse\u2014personal cinematographer to forgotten African icon Kwame Nkrumah\u2014races against blindness and time to rescue and repatriate a secret trove of over 1,300 films that captured the birth of African independence in the fifties and sixties. Yet unseen by the public, these films may not only rewrite Ghanaian and African history\u2014but world history itself.",
+      "background": "https://live.metahub.space/background/medium/tt37815334/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37815334/img",
+      "imdbRating": "6.8",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37815334.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46055956",
+      "type": "movie",
+      "name": "Back to the Beginning: Ozzy's Final Bow",
+      "releaseInfo": "2026",
+      "genres": [
+        "Music",
+        "Documentary"
+      ],
+      "description": "A powerful return to roots, this concert captures Black Sabbath in peak form - reuniting to deliver classic hits with raw energy and legendary precision.",
+      "background": "https://live.metahub.space/background/medium/tt46055956/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46055956/img",
+      "imdbRating": "8.9",
+      "runtime": "147 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46055956.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14374794",
+      "type": "movie",
+      "name": "The Teenage Vampire",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "When a straightlaced young woman moves into a chic bungalow in the Hollywood Hills she imagines nothing but raging parties and romance in her future. But Sandra's new dream house quickly becomes a den of horrors after she discovers her landlords are ancient vampires and her first party guests are the victims of a bloody massacre. As the night grows more sinister and twisted, Sandra unearths the most terrifying secret of all.",
+      "background": "https://live.metahub.space/background/medium/tt14374794/img",
+      "logo": "https://live.metahub.space/logo/medium/tt14374794/img",
+      "imdbRating": "2.5",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14374794.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt45102379",
+      "type": "movie",
+      "name": "A Small and Quiet Light",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "October 1943. In a small office on the Avenue Foch in Paris, a Gestapo interrogator is questioning a young woman who has been known by many different names: Babuli,  Jeanne-Marie, Nora, Madeleine. As one of the secret agents of Britain's Special Operations Executive \u2013and the first female radio operator to be sent undercover into France\u2013 she has evaded capture far longer than most. But now she has been betrayed. As she faces the fate she has dreaded so long, memories crowd in \u2013 a beloved father, a thwarted lover, a gruelling journey to war, and an endless longing for her childhood piano. What has led her here? A Small and Quiet Light is based on the life of Noor-un-Nisa Inayat Khan (1914-1944), an extraordinarily courageous woman who paid the ultimate price for her heroic fight against fascism. Directed by Elin Scholfield, this filmed stage play was written by  Stephanie Street and performed at the Orange Tree Theatre in Richmond, London. UK.",
+      "background": "https://live.metahub.space/background/medium/tt45102379/img",
+      "logo": "https://live.metahub.space/logo/medium/tt45102379/img",
+      "runtime": "103 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45102379.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt50200648",
       "type": "movie",
       "name": "Make Way for Noddy - The Toy Town Parade",
@@ -1594,73 +1658,6 @@
       "imdbRating": "5.6",
       "runtime": "180 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45083950.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46273099",
-      "type": "movie",
-      "name": "To Catch a Stepfather",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "After the death of her husband, Allison Simon finds love again with charming businessman Roger, but her son Eric quickly senses something sinister beneath his new stepfather's perfect facade.",
-      "background": "https://live.metahub.space/background/medium/tt46273099/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46273099/img",
-      "imdbRating": "6.4",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46273099.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38973778",
-      "type": "movie",
-      "name": "Lizzie Borden: The Hatchet House",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Troubled gothic teenager Ellie feels isolated, angry, and betrayed by her fractured family. Seeking connection and understanding, she turns to the legend of Lizzie Borden, the infamous axe murderer of Fall River.",
-      "background": "https://live.metahub.space/background/medium/tt38973778/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38973778/img",
-      "imdbRating": "3.6",
-      "runtime": "75 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38973778.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42643242",
-      "type": "movie",
-      "name": "The Influencer Project",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "Influencer Chiara King travels to Copenhagen with a documentary crew promising an unfiltered look behind the glamorous business of online fame. But as the cameras and her devoted fans follow her every move, someone else is watching too. When an obsessive stalker begins closing in, the documentary mutates into something far more terrifying, blurring the line between content and evidence, follower and predator, fact and fiction.",
-      "background": "https://live.metahub.space/background/medium/tt42643242/img",
-      "logo": "https://live.metahub.space/logo/medium/tt42643242/img",
-      "imdbRating": "4.5",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42643242.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt37091196",
-      "type": "movie",
-      "name": "Backpay",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Action"
-      ],
-      "description": "Backpay follows Steve, a desperate father fighting to save his marriage, who teams up with Murphy, a cop scarred by life as an informant. Their \u201csimple\u201d extortion plot\u2014kidnap a corrupt politician and crack a safe\u2014quickly spirals into danger.",
-      "background": "https://live.metahub.space/background/medium/tt37091196/img",
-      "logo": "https://live.metahub.space/logo/medium/tt37091196/img",
-      "imdbRating": "9.1",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37091196.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
