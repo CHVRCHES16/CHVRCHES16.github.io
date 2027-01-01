@@ -1,6 +1,87 @@
 {
   "metas": [
     {
+      "id": "tt6743524",
+      "type": "movie",
+      "name": "Camp Rock 3",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama",
+        "Family"
+      ],
+      "description": "At Camp Rock, the Connect 3 are looking for a new opening act for their tour. Among campers like Sage, Desi, Rosie, and others, the competition to win the coveted spot sparks rivalries and romances as everyone fights to stand out.",
+      "background": "https://images.metahub.space/background/medium/tt6743524/img",
+      "logo": "https://images.metahub.space/logo/medium/tt6743524/img",
+      "imdbRating": "5.1",
+      "runtime": "93 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt6743524.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt28772290",
+      "type": "movie",
+      "name": "Ever After",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Fantasy"
+      ],
+      "description": "A group of girlfriends arrive at a forest lodge to celebrate, but things take a horrific turn as they realize that the forest is home to bloodthirsty lunatics who perceive themselves to be characters from classic fairy tales.",
+      "background": "https://live.metahub.space/background/medium/tt28772290/img",
+      "logo": "https://live.metahub.space/logo/medium/tt28772290/img",
+      "imdbRating": "4.2",
+      "runtime": "125 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28772290.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31214005",
+      "type": "movie",
+      "name": "Good Sport",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A divorced youth basketball coach must lead his son's team through a chaotic game while battling helicopter parents, an unhinged opposing coach, and his own sense of failure.",
+      "background": "https://live.metahub.space/background/medium/tt31214005/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31214005/img",
+      "imdbRating": "8.4",
+      "runtime": "72 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31214005.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt27706593",
+      "type": "movie",
+      "name": "The Rivals of Amziah King",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Drama",
+        "Thriller"
+      ],
+      "description": "Amziah King, beekeeper, musician, and anchor of his community, reunites with former foster daughter Kateri after many years apart, and fends off threats to his honey business.",
+      "background": "https://images.metahub.space/background/medium/tt27706593/img",
+      "logo": "https://images.metahub.space/logo/medium/tt27706593/img",
+      "imdbRating": "7.3",
+      "runtime": "131 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27706593.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44636968",
+      "type": "movie",
+      "name": "Heatwave 2",
+      "releaseInfo": "2026",
+      "description": "Meagan Moore loves a collab in the sun, and today this blonde is making hot content with another influencer. Ellie Nova, Ashby Winter, and Lia Lin & Vanessa Alessia are all inside turning up the temperature. Sizzling stories, scorching production values, and performances that burn through the screen.",
+      "background": "https://live.metahub.space/background/medium/tt44636968/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44636968/img",
+      "runtime": "175 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44636968.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43657324",
       "type": "movie",
       "name": "KATSEYE: Wild Hearts",
@@ -1599,90 +1680,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt32361498/img",
       "runtime": "89 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32361498.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32377397",
-      "type": "movie",
-      "name": "Mockbuster",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "A struggling filmmaker\u2019s opportunity collides with chaos and compromise when Sharknado\u2019s notorious studio, The Asylum, invites him to direct a \"mockbuster.\"",
-      "background": "https://live.metahub.space/background/medium/tt32377397/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32377397/img",
-      "imdbRating": "6.4",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32377397.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt35051162",
-      "type": "movie",
-      "name": "The Isolate Thief",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Drama",
-        "Western"
-      ],
-      "description": "A young woman struggles to conceal the gold she stole from violent outlaws who have seized control of her remote outpost, outwitting them amid a deadly winter where survival becomes a game of cunning and betrayal.",
-      "background": "https://images.metahub.space/background/medium/tt35051162/img",
-      "logo": "https://images.metahub.space/logo/medium/tt35051162/img",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35051162.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34923417",
-      "type": "movie",
-      "name": "Baby Doe",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "At 22, Gail gave birth alone and left her newborn in the woods. Decades later, she's arrested for murder, despite claiming the baby was stillborn. This documentary explores the fallout when young women cannot accept the reality of an unplanned pregnancy.",
-      "background": "https://live.metahub.space/background/medium/tt34923417/img",
-      "logo": "https://live.metahub.space/logo/medium/tt34923417/img",
-      "imdbRating": "7.1",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34923417.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt31145438",
-      "type": "movie",
-      "name": "The Floaters",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A struggling musician takes a last-resort job mentoring a group of misfit campers at her childhood summer camp, where she and her friends must overcome their differences to unite the community and save the camp from closure.",
-      "background": "https://live.metahub.space/background/medium/tt31145438/img",
-      "logo": "https://live.metahub.space/logo/medium/tt31145438/img",
-      "imdbRating": "4.6",
-      "runtime": "102 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31145438.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33363428",
-      "type": "movie",
-      "name": "DRAGN",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction",
-        "Action",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "During a team-building retreat in a remote forest, a group of colleagues unwittingly becomes the prey of a rogue AI-driven drone.",
-      "background": "https://live.metahub.space/background/medium/tt33363428/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33363428/img",
-      "imdbRating": "3.3",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33363428.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
