@@ -1,38 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt36789137",
-      "type": "series",
-      "name": "The Kevin Langue Show",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Comedy",
-        "Reality"
-      ],
-      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
-      "background": "https://live.metahub.space/background/medium/tt36789137/img",
-      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
-      "imdbRating": "8.7",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44842745",
-      "type": "series",
-      "name": "Welcome to the Family: The Murder of Dan Markel",
-      "releaseInfo": "2026\u20132026",
-      "genres": [
-        "Crime",
-        "Documentary"
-      ],
-      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
-      "background": "https://live.metahub.space/background/medium/tt44842745/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
-      "imdbRating": "7.0",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt43723095",
       "type": "series",
       "name": "Meet the Owens",
