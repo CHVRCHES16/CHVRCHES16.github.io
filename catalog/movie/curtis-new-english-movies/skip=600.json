@@ -1,6 +1,90 @@
 {
   "metas": [
     {
+      "id": "tt32377397",
+      "type": "movie",
+      "name": "Mockbuster",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "A struggling filmmaker\u2019s opportunity collides with chaos and compromise when Sharknado\u2019s notorious studio, The Asylum, invites him to direct a \"mockbuster.\"",
+      "background": "https://live.metahub.space/background/medium/tt32377397/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32377397/img",
+      "imdbRating": "6.4",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32377397.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt35051162",
+      "type": "movie",
+      "name": "The Isolate Thief",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama",
+        "Western"
+      ],
+      "description": "A young woman struggles to conceal the gold she stole from violent outlaws who have seized control of her remote outpost, outwitting them amid a deadly winter where survival becomes a game of cunning and betrayal.",
+      "background": "https://images.metahub.space/background/medium/tt35051162/img",
+      "logo": "https://images.metahub.space/logo/medium/tt35051162/img",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35051162.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34923417",
+      "type": "movie",
+      "name": "Baby Doe",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "At 22, Gail gave birth alone and left her newborn in the woods. Decades later, she's arrested for murder, despite claiming the baby was stillborn. This documentary explores the fallout when young women cannot accept the reality of an unplanned pregnancy.",
+      "background": "https://live.metahub.space/background/medium/tt34923417/img",
+      "logo": "https://live.metahub.space/logo/medium/tt34923417/img",
+      "imdbRating": "7.1",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34923417.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt31145438",
+      "type": "movie",
+      "name": "The Floaters",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "A struggling musician takes a last-resort job mentoring a group of misfit campers at her childhood summer camp, where she and her friends must overcome their differences to unite the community and save the camp from closure.",
+      "background": "https://live.metahub.space/background/medium/tt31145438/img",
+      "logo": "https://live.metahub.space/logo/medium/tt31145438/img",
+      "imdbRating": "4.6",
+      "runtime": "102 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt31145438.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33363428",
+      "type": "movie",
+      "name": "DRAGN",
+      "releaseInfo": "2026",
+      "genres": [
+        "Science Fiction",
+        "Action",
+        "Horror",
+        "Thriller"
+      ],
+      "description": "During a team-building retreat in a remote forest, a group of colleagues unwittingly becomes the prey of a rogue AI-driven drone.",
+      "background": "https://live.metahub.space/background/medium/tt33363428/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33363428/img",
+      "imdbRating": "3.3",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33363428.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt43621908",
       "type": "movie",
       "name": "Tres V\u00edas",
@@ -146,117 +230,6 @@
       "imdbRating": "2.7",
       "runtime": "71 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38535594.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt28656505",
-      "type": "movie",
-      "name": "The Nation",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy"
-      ],
-      "description": "A First Nation Chief develops radical ideas about sovereignty.",
-      "background": "https://live.metahub.space/background/medium/tt28656505/img",
-      "logo": "https://live.metahub.space/logo/medium/tt28656505/img",
-      "runtime": "88 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt28656505.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt34584846",
-      "type": "movie",
-      "name": "Man of War",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "When an aid worker vanishes in the first hours of war in Ukraine, a former Navy SEAL and CIA operative crosses into the shattered country to bring her home-facing mercenaries, shifting battle lines, and ghosts he thought he left b...",
-      "background": "https://images.metahub.space/background/medium/tt34584846/img",
-      "logo": "https://images.metahub.space/logo/medium/tt34584846/img",
-      "runtime": "111 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34584846.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41605854",
-      "type": "movie",
-      "name": "The Odyssey",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Adventure",
-        "Drama"
-      ],
-      "description": "After a decade of battle, a Greek king embarks on a perilous voyage home to his wife and kingdom. He must navigate supernatural threats and divine wrath that prove far more dangerous than any war he's fought.",
-      "background": "https://images.metahub.space/background/medium/tt41605854/img",
-      "logo": "https://images.metahub.space/logo/medium/tt41605854/img",
-      "imdbRating": "1.8",
-      "runtime": "86 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41605854.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33296064",
-      "type": "movie",
-      "name": "Night of the Living Dead",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror"
-      ],
-      "description": "A ragtag group barricade themselves in an old Pennsylvania farmhouse to remain safe from a horde of flesh-eating ghouls ravaging the Northeast.",
-      "background": "https://live.metahub.space/background/medium/tt33296064/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33296064/img",
-      "imdbRating": "3.0",
-      "runtime": "87 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33296064.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39643966",
-      "type": "movie",
-      "name": "Mary Oliver: Saved by the Beauty of the World",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "From a lonely childhood to literary fame, her life was shaped by devotion to nature, paying attention, and the long journey toward learning to love and to be loved.  If poetry had a pop icon, Mary Oliver would be it.",
-      "background": "https://live.metahub.space/background/medium/tt39643966/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39643966/img",
-      "imdbRating": "7.5",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39643966.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt21607284",
-      "type": "movie",
-      "name": "Dragon Lizard Lord vs. Gorilla Monkey King",
-      "releaseInfo": "2026",
-      "genres": [
-        "Science Fiction"
-      ],
-      "description": "Typhon invades America. Zeus hits Miami and storms inland to crush Washington DC and clash with the mighty Dragon Lizard Lord in the ultimate battle of the big boys. In a panicked stricken madness, the humans unleash giant Robots.",
-      "background": "https://live.metahub.space/background/medium/tt21607284/img",
-      "logo": "https://live.metahub.space/logo/medium/tt21607284/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt21607284.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt27127565",
-      "type": "movie",
-      "name": "Christmas on the North Pole Express",
-      "releaseInfo": "2026",
-      "genres": [
-        "Fantasy",
-        "Romance"
-      ],
-      "description": "A woman named Cassidy rides a train to her small, home town, and explores her past, present, and future in different cars in the train.",
-      "background": "https://live.metahub.space/background/medium/tt27127565/img",
-      "logo": "https://live.metahub.space/logo/medium/tt27127565/img",
-      "imdbRating": "3.1",
-      "runtime": "78 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt27127565.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
