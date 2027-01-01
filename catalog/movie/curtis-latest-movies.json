@@ -154,6 +154,21 @@
       "runtime": "159 min"
     },
     {
+      "id": "tt24818230",
+      "type": "movie",
+      "name": "Madden",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "Comedy"
+      ],
+      "description": "Chronicles John Madden's incredible journey alongside best friend and true original Al Davis\u2014from a Super Bowl-winning partnership with the Raiders, to becoming football's most recognizable voice, to building the worldwide Madden NFL video game.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt24818230.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/lRsapglJZIyMfGl8oQyNASlZqDC.jpg",
+      "runtime": "110 min"
+    },
+    {
       "id": "tt34385689",
       "type": "movie",
       "name": "Paper Tiger",
@@ -273,7 +288,7 @@
       "description": "A hard-partying New York City club promoter sees his whirlwind lifestyle upended by the arrival of the 10-year-old son he never knew he had.",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38058097.jpg?fallback=true",
       "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/1Dpk5rfOwzegr9UvpHYpBEMdXSm.jpg",
+      "background": "https://image.tmdb.org/t/p/original/m5zcXuV4qR9fBgXjPndLIPOcasF.jpg",
       "runtime": "122 min"
     },
     {
@@ -481,6 +496,21 @@
       "runtime": "77 min"
     },
     {
+      "id": "tt35856037",
+      "type": "movie",
+      "name": "Your Mother Your Mother Your Mother",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him \u2013 and the beliefs threatening to unravel within.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/wafEKS0fnfUsStcsbesKqKMw4Eu.jpg",
+      "runtime": "112 min"
+    },
+    {
       "id": "tt6933238",
       "type": "movie",
       "name": "UNABOMBER",
@@ -495,21 +525,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/fADahnU1BPuErlIcALx65eJdtQo.jpg",
       "runtime": "101 min"
-    },
-    {
-      "id": "tt35856037",
-      "type": "movie",
-      "name": "Your Mother Your Mother Your Mother",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Thriller"
-      ],
-      "description": "Latif, a devoutly religious hitman, struggles to balance work, faith and fatherhood. When his wife dies, he embarks on a desperate journey across Houston to protect his children, confronting the forces closing in around him \u2013 and the beliefs threatening to unravel within.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35856037.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/dWo6XH9p0clxGD3n5tjo4Dp1khT.jpg",
-      "runtime": "112 min"
     },
     {
       "id": "tt13609648",
@@ -557,21 +572,6 @@
       "runtime": "114 min"
     },
     {
-      "id": "tt29714073",
-      "type": "movie",
-      "name": "Bad Apples",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Thriller"
-      ],
-      "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
-      "runtime": "100 min"
-    },
-    {
       "id": "tt9601292",
       "type": "movie",
       "name": "The Fix",
@@ -585,6 +585,21 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/dJTWIecL2vxsCRl5G0lRhPsfrhc.jpg",
       "runtime": "142 min"
+    },
+    {
+      "id": "tt29714073",
+      "type": "movie",
+      "name": "Bad Apples",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Thriller"
+      ],
+      "description": "A struggling primary school teacher is forced to take drastic action because of a foul-mouthed, violent student, and uncovers how her community will turn a blind eye to the most outrageous events to preserve harmony and their sense of safety.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
+      "posterShape": "poster",
+      "background": "https://image.tmdb.org/t/p/original/ybw7n7aXtAX7EELvo8McJDyOiFF.jpg",
+      "runtime": "100 min"
     },
     {
       "id": "tt31349844",
@@ -717,22 +732,6 @@
       "posterShape": "poster",
       "background": "https://image.tmdb.org/t/p/original/zKoBjLggS4v22a9ZiCvmLaZrht7.jpg",
       "runtime": "82 min"
-    },
-    {
-      "id": "tt32547691",
-      "type": "movie",
-      "name": "Pressure",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "History",
-        "War"
-      ],
-      "description": "In the tense 72 hours before D-Day, and the fate of the free world hanging in the balance, General Dwight D. Eisenhower and Captain James Stagg face an impossible choice\u2014launch the largest and most dangerous seaborne invasion in history or risk losing the war altogether.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32547691.jpg?fallback=true",
-      "posterShape": "poster",
-      "background": "https://image.tmdb.org/t/p/original/apfyLCPVFttB8oXcsLJ7q0NSFLx.jpg",
-      "runtime": "101 min"
     },
     {
       "id": "tt33296751",
