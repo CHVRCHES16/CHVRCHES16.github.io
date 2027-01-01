@@ -1,6 +1,73 @@
 {
   "metas": [
     {
+      "id": "tt46273099",
+      "type": "movie",
+      "name": "To Catch a Stepfather",
+      "releaseInfo": "2026",
+      "genres": [
+        "TV Movie",
+        "Thriller",
+        "Mystery"
+      ],
+      "description": "After the death of her husband, Allison Simon finds love again with charming businessman Roger, but her son Eric quickly senses something sinister beneath his new stepfather's perfect facade.",
+      "background": "https://live.metahub.space/background/medium/tt46273099/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46273099/img",
+      "imdbRating": "6.4",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46273099.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38973778",
+      "type": "movie",
+      "name": "Lizzie Borden: The Hatchet House",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Troubled gothic teenager Ellie feels isolated, angry, and betrayed by her fractured family. Seeking connection and understanding, she turns to the legend of Lizzie Borden, the infamous axe murderer of Fall River.",
+      "background": "https://live.metahub.space/background/medium/tt38973778/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38973778/img",
+      "imdbRating": "3.6",
+      "runtime": "75 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38973778.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42643242",
+      "type": "movie",
+      "name": "The Influencer Project",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror"
+      ],
+      "description": "Influencer Chiara King travels to Copenhagen with a documentary crew promising an unfiltered look behind the glamorous business of online fame. But as the cameras and her devoted fans follow her every move, someone else is watching too. When an obsessive stalker begins closing in, the documentary mutates into something far more terrifying, blurring the line between content and evidence, follower and predator, fact and fiction.",
+      "background": "https://live.metahub.space/background/medium/tt42643242/img",
+      "logo": "https://live.metahub.space/logo/medium/tt42643242/img",
+      "imdbRating": "4.5",
+      "runtime": "95 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42643242.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt37091196",
+      "type": "movie",
+      "name": "Backpay",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller",
+        "Action"
+      ],
+      "description": "Backpay follows Steve, a desperate father fighting to save his marriage, who teams up with Murphy, a cop scarred by life as an informant. Their \u201csimple\u201d extortion plot\u2014kidnap a corrupt politician and crack a safe\u2014quickly spirals into danger.",
+      "background": "https://live.metahub.space/background/medium/tt37091196/img",
+      "logo": "https://live.metahub.space/logo/medium/tt37091196/img",
+      "imdbRating": "9.1",
+      "runtime": "86 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37091196.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt35661304",
       "type": "movie",
       "name": "Burned Edges",
@@ -282,7 +349,7 @@
       "description": "In the upcoming dark horror-comedy film Livestream From Hell, an ambitious, high-stakes internet broadcast hosted by the chaotic trio of Kevin Hart, Kai Cenat, and Druski spirals into absolute madness. What begins as a massive, in...",
       "background": "https://images.metahub.space/background/medium/tt43750202/img",
       "logo": "https://images.metahub.space/logo/medium/tt43750202/img",
-      "imdbRating": "2.8",
+      "imdbRating": "3.9",
       "runtime": "78 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43750202.jpg?fallback=true",
       "posterShape": "poster"
@@ -1588,72 +1655,6 @@
       "imdbRating": "5.2",
       "runtime": "87 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33512134.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt29630464",
-      "type": "movie",
-      "name": "Don't Move",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "Follows a prehistoric arachnid that terrifies a stranded group of campers who hike into the wrong woods. Based on the spine-tingling horror novel from the actor best known as \"Murr\" on TV's Impractical Jokers.",
-      "background": "https://images.metahub.space/background/medium/tt29630464/img",
-      "logo": "https://images.metahub.space/logo/medium/tt29630464/img",
-      "imdbRating": "4.4",
-      "runtime": "94 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29630464.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38953026",
-      "type": "movie",
-      "name": "Lion Fist",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action"
-      ],
-      "description": "Martial Arts Fighter Joe goes to prison for 4 years and takes his wife's blame for a Drug Bust. After his release he finds out that his ex gave birth to his son and started a new life with a Drug Lord.",
-      "background": "https://images.metahub.space/background/medium/tt38953026/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38953026/img",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38953026.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt9601292",
-      "type": "movie",
-      "name": "Hotel Tehran",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "Disillusioned by the end of the war in Afghanistan, a group of disgraced, war torn ex-CIA operators set out to Tehran to take down a life changing score.",
-      "background": "https://images.metahub.space/background/medium/tt9601292/img",
-      "logo": "https://images.metahub.space/logo/medium/tt9601292/img",
-      "runtime": "142 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt9601292.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt29714073",
-      "type": "movie",
-      "name": "Bad Apples",
-      "releaseInfo": "2026",
-      "genres": [
-        "Comedy",
-        "Mystery",
-        "Thriller"
-      ],
-      "description": "A struggling primary school teacher begins to make some questionable decisions after one of her students is injured.",
-      "background": "https://images.metahub.space/background/medium/tt29714073/img",
-      "logo": "https://images.metahub.space/logo/medium/tt29714073/img",
-      "imdbRating": "7.2",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29714073.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
