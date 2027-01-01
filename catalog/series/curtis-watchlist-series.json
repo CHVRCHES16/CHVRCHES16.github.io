@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43630561",
-      "type": "series",
-      "name": "The Day",
-      "releaseInfo": "2026",
-      "genres": [
-        "Crime",
-        "Thriller",
-        "Drama"
-      ],
-      "description": "When police interrupt a bank robbery, hostage negotiator DI Sylvia 'Vox' Voxley (Minnie Driver) must talk the robbers down over a single day; the siege is then retold from the robbers' and hostages' perspectives, revising what police thought was happening. Eight-episode Paramount+ heist thriller adapted from the Belgian series De Dag: episodes 1-4 premiered December 31, 2026, episodes 5-8 January 7, 2027.",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43630561.jpg?fallback=true",
-      "background": "https://live.metahub.space/background/medium/tt43630561/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43630561/img"
-    },
-    {
       "id": "tt30495117",
       "type": "series",
       "name": "The Twin",
@@ -29,6 +14,22 @@
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt30495117.jpg?fallback=true",
       "background": "https://live.metahub.space/background/medium/tt30495117/img",
       "logo": "https://live.metahub.space/logo/medium/tt30495117/img"
+    },
+    {
+      "id": "tt43630561",
+      "type": "series",
+      "name": "The Day",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller",
+        "Drama"
+      ],
+      "description": "When police interrupt a bank robbery, hostage negotiator DI Sylvia 'Vox' Voxley (Minnie Driver) must talk the robbers down over a single day; the siege is then retold from the robbers' and hostages' perspectives, revising what police thought was happening. Eight-episode Paramount+ heist thriller adapted from the Belgian series De Dag: episodes 1-4 premiered December 31, 2026, episodes 5-8 January 7, 2027.",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43630561.jpg?fallback=true",
+      "background": "https://images.metahub.space/background/medium/tt43630561/img",
+      "logo": "https://images.metahub.space/logo/medium/tt43630561/img",
+      "runtime": "46 min"
     }
   ]
 }
