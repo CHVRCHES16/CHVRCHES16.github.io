@@ -1,20 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43701605",
-      "type": "series",
-      "name": "Top Trumps: The Comedy Pack",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Reality"
-      ],
-      "description": "Team captains Joel Dommett and Jon Richardson go head-to-head in a comedic version of the popular card game.",
-      "background": "https://live.metahub.space/background/medium/tt43701605/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43701605/img",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43701605.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt50930548",
       "type": "series",
       "name": "Animal Oddballs",
@@ -40,6 +26,7 @@
       "description": "Best friends Des and Ray are a couple of guys from London who feel they should have made it big by now. Instead they\u2019re stuck at a we\u2019re-gonna-save-the-planet type company called Ecofood, working on its social media team for hardly any money. Now they must navigate awkward workplace romance, HR blunders, directives from the Los Angeles office and Ray\u2019s dad\u2019s disapproval.",
       "background": "https://live.metahub.space/background/medium/tt38935871/img",
       "logo": "https://live.metahub.space/logo/medium/tt38935871/img",
+      "imdbRating": "7.3",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38935871.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -201,7 +188,7 @@
       "description": "Follows the 101st Airborne's daring missions inside Nazi-occupied Europe, from D-Day to VE-Day, using colorized and previously unseen archival footage.",
       "background": "https://images.metahub.space/background/medium/tt50986405/img",
       "logo": "https://images.metahub.space/logo/medium/tt50986405/img",
-      "imdbRating": "7.6",
+      "imdbRating": "7.5",
       "runtime": "44 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50986405.jpg?fallback=true",
       "posterShape": "poster"
@@ -217,7 +204,7 @@
       "description": "Faith comes second to fortune as a money-hungry pastor and his unpredictable deacon scheme their way through scandal, chaos and controversy.",
       "background": "https://live.metahub.space/background/medium/tt43728785/img",
       "logo": "https://live.metahub.space/logo/medium/tt43728785/img",
-      "imdbRating": "4.9",
+      "imdbRating": "5.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43728785.jpg?fallback=true",
       "posterShape": "poster"
     },
@@ -521,22 +508,6 @@
       "logo": "https://live.metahub.space/logo/medium/tt50135019/img",
       "imdbRating": "5.9",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt50135019.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33398233",
-      "type": "series",
-      "name": "The Well",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Documentary",
-        "Crime"
-      ],
-      "description": "Before an aging serial killer on death row takes his secrets to the grave, a team of detectives in California's rural Central Valley are thrust back into the decades-old \"Speed Freak Killers\" mystery. Guided by one of the killers himself, the female-led team hunts for undiscovered victims and seeks atonement for their department's past mistakes.",
-      "background": "https://live.metahub.space/background/medium/tt33398233/img",
-      "logo": "https://live.metahub.space/logo/medium/tt33398233/img",
-      "imdbRating": "5.9",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33398233.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1580,6 +1551,38 @@
       "imdbRating": "6.1",
       "runtime": "52 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38128417.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36789137",
+      "type": "series",
+      "name": "The Kevin Langue Show",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Comedy",
+        "Reality"
+      ],
+      "description": "Kevin Langue and his friends put their people-reading skills to the test, questioning a lineup of contestants to try and find the secret liar.",
+      "background": "https://live.metahub.space/background/medium/tt36789137/img",
+      "logo": "https://live.metahub.space/logo/medium/tt36789137/img",
+      "imdbRating": "8.7",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36789137.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44842745",
+      "type": "series",
+      "name": "Welcome to the Family: The Murder of Dan Markel",
+      "releaseInfo": "2026\u20132026",
+      "genres": [
+        "Crime",
+        "Documentary"
+      ],
+      "description": "How far would you go for your family? The brutal murder of a prominent law professor in Tallahassee, Florida reveals the dark secrets of a wealthy family. A series of larger-than-life suspects leads to a mind-bending story of a murder-for-hire-plot, a messy custody battle, ex-lovers \u2013 and family dentistry. With exclusive access to those at the center of this extraordinary story, many of whom have never spoken before, this is the definitive telling of a case which took 11 years to solve.",
+      "background": "https://live.metahub.space/background/medium/tt44842745/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
+      "imdbRating": "7.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
