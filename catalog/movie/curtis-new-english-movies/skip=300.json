@@ -1,6 +1,86 @@
 {
   "metas": [
     {
+      "id": "tt44536647",
+      "type": "movie",
+      "name": "A Knight to Remember",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance",
+        "TV Movie",
+        "Fantasy"
+      ],
+      "description": "A statue of an English knight arrives in Chicago for an art exhibit. While cleaning the statue, museum conservator Emily impulsively kisses the statue, bringing him to life.",
+      "background": "https://live.metahub.space/background/medium/tt44536647/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44536647/img",
+      "imdbRating": "6.6",
+      "runtime": "85 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44536647.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt39119317",
+      "type": "movie",
+      "name": "Safe and Sound",
+      "releaseInfo": "2026",
+      "genres": [
+        "Thriller"
+      ],
+      "description": "A glamorous pop star is abducted by an obsessed fan, who is convinced he can force the terrified singer to fall in love with him. Trapped in a remote house, she must fight to survive her murderous stalker's delusions and escape.",
+      "background": "https://live.metahub.space/background/medium/tt39119317/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39119317/img",
+      "imdbRating": "8.0",
+      "runtime": "104 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39119317.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt46662749",
+      "type": "movie",
+      "name": "Vincent Price: What Keeps Us Alive",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "The fully authorized Vincent Price documentary reveals far more than the man behind Hollywood\u2019s master of the macabre. It traces a life of elegant contradictions: a classically trained actor who redefined screen villainy with charm and intelligence, an erudite art lover and seasoned gourmand who found equal joy in low-budget horror and high culture, and\u2014ironically, in his later years\u2014a warm, avuncular patriarch to generations who grew up on his films, television appearances, and iconic voice. Through rare archives and deeply personal interviews, the film explores how Price embraced this unexpected cultural role, transforming from a suave antagonist into a beloved mentor figure whose presence felt both timeless and reassuring.",
+      "background": "https://live.metahub.space/background/medium/tt46662749/img",
+      "logo": "https://live.metahub.space/logo/medium/tt46662749/img",
+      "imdbRating": "8.1",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46662749.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33038782",
+      "type": "movie",
+      "name": "Stranglehold",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Crime"
+      ],
+      "description": "Fed up with their lives, barely eking by in small-town Arkansas, a stripper with dreams and her Army vet husband decide to rob the strip club that employs her.",
+      "background": "https://images.metahub.space/background/medium/tt33038782/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33038782/img",
+      "runtime": "105 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33038782.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt45083950",
+      "type": "movie",
+      "name": "ROH: Michael Bennett's Bachelor Party",
+      "releaseInfo": "2014",
+      "description": "ROH Michael Bennett's Bachelor Party Hosted By Adam Cole was an professional wrestling event produced by Ring of Honor (ROH). It took take place on October 9, 2014 at the 115 Bourbon Street in Chicago, Illinois.",
+      "background": "https://live.metahub.space/background/medium/tt45083950/img",
+      "logo": "https://live.metahub.space/logo/medium/tt45083950/img",
+      "imdbRating": "5.6",
+      "runtime": "180 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45083950.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt46273099",
       "type": "movie",
       "name": "To Catch a Stepfather",
@@ -94,7 +174,7 @@
       "description": "A guard vanished on his first night at an old psych hospital in 2023. His bodycam footage shows unexplainable incidents that continue to baffle investigators.",
       "background": "https://images.metahub.space/background/medium/tt35682658/img",
       "logo": "https://images.metahub.space/logo/medium/tt35682658/img",
-      "imdbRating": "4.2",
+      "imdbRating": "6.4",
       "runtime": "85 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35682658.jpg?fallback=true",
       "posterShape": "poster"
@@ -110,7 +190,6 @@
       "description": "K2's first winter ascent claimed 5 lives, revealing modern alpinism's struggles with commercialization, social media impact, and conflicts between marginalized climbers and traditional elites.",
       "background": "https://images.metahub.space/background/medium/tt39150288/img",
       "logo": "https://images.metahub.space/logo/medium/tt39150288/img",
-      "imdbRating": "7.3",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150288.jpg?fallback=true",
       "posterShape": "poster"
@@ -1575,86 +1654,6 @@
       "imdbRating": "5.5",
       "runtime": "91 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39029640.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40431884",
-      "type": "movie",
-      "name": "102 Minutes: Inside the Towers",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Offers perspectives from survivors of the World Trade Center, timed to the 25th anniversary of the 9/11 attacks.",
-      "background": "https://live.metahub.space/background/medium/tt40431884/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40431884/img",
-      "imdbRating": "8.1",
-      "runtime": "102 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40431884.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38630008",
-      "type": "movie",
-      "name": "Gator Face",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller"
-      ],
-      "description": "A Florida vacation becomes a blood-soaked fight for survival when a group of friends are hunted through the swamps by a savage cult that feeds its victims to ravenous alligators in the name of an ancient reptilian god.",
-      "background": "https://live.metahub.space/background/medium/tt38630008/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38630008/img",
-      "imdbRating": "3.8",
-      "runtime": "80 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38630008.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39368474",
-      "type": "movie",
-      "name": "Black Zombie",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary",
-        "Horror",
-        "Thriller"
-      ],
-      "description": "From the flickering screens of Hollywood horror, to the haunted cane fields of colonial Haiti, Black Zombie unearths the buried origins of the zombie, reclaiming it as a symbol of survival and spiritual resistance.",
-      "background": "https://live.metahub.space/background/medium/tt39368474/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39368474/img",
-      "imdbRating": "6.6",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39368474.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39151344",
-      "type": "movie",
-      "name": "If I Go Will They Miss Me",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama"
-      ],
-      "description": "In Watts, California, a 12-year-old boy attempts to connect with his distant father following his incarceration while sensing mysterious visions, from airplanes and Greek gods, that seem to follow him through his everyday world.",
-      "background": "https://live.metahub.space/background/medium/tt39151344/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39151344/img",
-      "imdbRating": "7.1",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39151344.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33512134",
-      "type": "movie",
-      "name": "Drive Through Fire",
-      "releaseInfo": "2026",
-      "description": "An addict war veteran turned ride share driver tries to help a terrified passenger escape a human trafficking ring serving wealthy clients.",
-      "background": "https://images.metahub.space/background/medium/tt33512134/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33512134/img",
-      "imdbRating": "5.2",
-      "runtime": "87 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33512134.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
