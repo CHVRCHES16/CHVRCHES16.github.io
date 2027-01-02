@@ -1,21 +1,6 @@
 {
   "metas": [
     {
-      "id": "tt43723095",
-      "type": "series",
-      "name": "Meet the Owens",
-      "releaseInfo": "2026\u2013",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Forget everything you think you know about Michael Owen. This is an action-packed and unexpectedly hilarious year in the life of the footballer-turned-Horse-Racing-Stable-owner & his famous family. Michael juggles a business on the edge with a chaotic home life, while daughter Gemma swaps social media for the saddle to become a jockey. Funny, warm\u2026 and far from boring.",
-      "background": "https://live.metahub.space/background/medium/tt43723095/img",
-      "logo": "https://live.metahub.space/logo/medium/tt43723095/img",
-      "imdbRating": "7.2",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43723095.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt44113382",
       "type": "series",
       "name": "Death of the Pastor's Wife",
@@ -756,6 +741,21 @@
       "logo": "https://live.metahub.space/logo/medium/tt43719799/img",
       "imdbRating": "8.1",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43719799.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43492459",
+      "type": "series",
+      "name": "King & Prince: Our Meet-Up in LA",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Reality"
+      ],
+      "description": "Ren Nagase and Kaito Takahashi of King & Prince have always been by each other's side. In Los Angeles, they celebrate their bond with a uniquely themed adventure. The once inseparable pair must now part ways to complete a series of challenges before finding their way back to each other. This is the real Ren and Kaito, off-duty and offstage. Join them on their heartfelt journey across the United States and experience the simple joy of finally meeting up again.",
+      "background": "https://live.metahub.space/background/medium/tt43492459/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43492459/img",
+      "runtime": "25 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43492459.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
