@@ -1,6 +1,89 @@
 {
   "metas": [
     {
+      "id": "tt33305703",
+      "type": "movie",
+      "name": "Angels Near Death",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy",
+        "Drama"
+      ],
+      "description": "In the City of Angels, six eccentric strangers cross paths after near-death experiences, interweaving the journey of love, death, and the human spirit.",
+      "background": "https://live.metahub.space/background/medium/tt33305703/img",
+      "logo": "https://live.metahub.space/logo/medium/tt33305703/img",
+      "imdbRating": "6.7",
+      "runtime": "72 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33305703.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt36981462",
+      "type": "movie",
+      "name": "Union County",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama"
+      ],
+      "description": "Assigned to a county-mandated drug court program, Cody Parsons embarks on the tenuous journey toward recovery amidst the opioid epidemic in rural Ohio.",
+      "background": "https://images.metahub.space/background/medium/tt36981462/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36981462/img",
+      "imdbRating": "6.5",
+      "runtime": "97 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36981462.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt18316986",
+      "type": "movie",
+      "name": "All Night Wrong",
+      "releaseInfo": "2026",
+      "genres": [
+        "Comedy"
+      ],
+      "description": "Gary and Ell meet on a blind date only to wind up stealing a killer's car along with a dead body and $40,000.",
+      "background": "https://images.metahub.space/background/medium/tt18316986/img",
+      "logo": "https://images.metahub.space/logo/medium/tt18316986/img",
+      "runtime": "91 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt18316986.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt44112659",
+      "type": "movie",
+      "name": "Dirty Games",
+      "releaseInfo": "2026",
+      "genres": [
+        "Crime",
+        "Thriller"
+      ],
+      "description": "Four crime stories follow desperate people crossing dangerous lines for money, truth, power and survival, where every choice has consequences and nobody gets out clean.",
+      "background": "https://live.metahub.space/background/medium/tt44112659/img",
+      "logo": "https://live.metahub.space/logo/medium/tt44112659/img",
+      "imdbRating": "4.3",
+      "runtime": "72 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44112659.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt33070884",
+      "type": "movie",
+      "name": "The Brink of War",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "History",
+        "Thriller"
+      ],
+      "description": "President Reagan races to save a nuclear deal with Soviet leader Mikhail Gorbachev as pressure mounts all around him. Every word spoken could move the world closer to peace - or destruction.",
+      "background": "https://images.metahub.space/background/medium/tt33070884/img",
+      "logo": "https://images.metahub.space/logo/medium/tt33070884/img",
+      "imdbRating": "6.2",
+      "runtime": "117 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33070884.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt6743524",
       "type": "movie",
       "name": "Camp Rock 3",
@@ -1598,88 +1681,6 @@
       "imdbRating": "5.9",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt35048304.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt40870393",
-      "type": "movie",
-      "name": "The Trouble with Mistletoe",
-      "releaseInfo": "2026",
-      "genres": [
-        "TV Movie",
-        "Comedy",
-        "Romance"
-      ],
-      "description": "An acquisitions executive who returns home for Christmas and unexpectedly reconnects with the former fianc\u00e9 she left behind. As the traditions of her hometown rekindle old memories, she begins to wonder if the life she walked away from may still be the one meant for her.",
-      "background": "https://live.metahub.space/background/medium/tt40870393/img",
-      "logo": "https://live.metahub.space/logo/medium/tt40870393/img",
-      "imdbRating": "5.4",
-      "runtime": "84 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt40870393.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt41960290",
-      "type": "movie",
-      "name": "The One Next Door",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "When a mysterious stranger moves in next door to Robert and Tabitha, boundaries are tested, loyalty is questioned, and danger comes for all.",
-      "background": "https://live.metahub.space/background/medium/tt41960290/img",
-      "logo": "https://live.metahub.space/logo/medium/tt41960290/img",
-      "imdbRating": "4.9",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41960290.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt43595399",
-      "type": "movie",
-      "name": "Shipwrecked: Nightmare at Sea",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "Exclusive footage and survivor testimonies chronicle the 2012 sinking of a luxury cruise ship and its aftermath.",
-      "background": "https://images.metahub.space/background/medium/tt43595399/img",
-      "logo": "https://images.metahub.space/logo/medium/tt43595399/img",
-      "imdbRating": "6.5",
-      "runtime": "90 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43595399.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38906892",
-      "type": "movie",
-      "name": "Night Nurse",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "As a series of perverse scam calls unsettles an idyllic retirement community, a starry-eyed nurse becomes entangled with her mysterious patient.",
-      "background": "https://images.metahub.space/background/medium/tt38906892/img",
-      "logo": "https://images.metahub.space/logo/medium/tt38906892/img",
-      "imdbRating": "5.8",
-      "runtime": "95 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38906892.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt32361498",
-      "type": "movie",
-      "name": "The Third Degree",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller",
-        "Mystery"
-      ],
-      "description": "Four young actors in London rehearse an upcoming West End play when their secret affairs with one another become revealed. In twist after twist, they try to outwit each other which soon spirals into murderous consequences.",
-      "background": "https://live.metahub.space/background/medium/tt32361498/img",
-      "logo": "https://live.metahub.space/logo/medium/tt32361498/img",
-      "runtime": "89 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32361498.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
