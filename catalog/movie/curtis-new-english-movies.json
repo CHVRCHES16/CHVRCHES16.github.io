@@ -1,6 +1,33 @@
 {
   "metas": [
     {
+      "id": "tt47656916",
+      "type": "movie",
+      "name": "Serpent's Den",
+      "releaseInfo": "2027",
+      "description": "Jake Langmore, a terminally ill man with nothing left to lose, walks into the Serpent's Den, a forgotten underground pool hall, seeking revenge against Silas, the ruthless crime boss who murdered his father decades earlier. Armed with a homemade bomb and a dead man's switch, Jake traps Silas and his crew inside, forcing them into a deadly game of eight-ball where the stakes are life and death. As each shot is played, buried secrets, betrayals, and desperate motives emerge, exposing a botched multi-million-dollar cryptocurrency heist and turning allies against one another. With the clock ticking, tempers exploding, and survival hanging on every shot, the final game becomes a brutal psychological battle where only one person can leave the Serpent's Den alive.",
+      "background": "https://live.metahub.space/background/medium/tt47656916/img",
+      "logo": "https://live.metahub.space/logo/medium/tt47656916/img",
+      "runtime": "88 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt47656916.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt34379182",
+      "type": "movie",
+      "name": "Everything Is Not OK",
+      "releaseInfo": "2027",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Artist Judith Blum Reddy's work, shaped by the Holocaust and displacement across continents, is explored alongside fellow artists who channeled displacement into art, framed by poetry and themes of memory and resistance.",
+      "background": "https://live.metahub.space/background/medium/tt34379182/img",
+      "logo": "https://live.metahub.space/logo/medium/tt34379182/img",
+      "runtime": "82 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34379182.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt39219651",
       "type": "movie",
       "name": "The 12 Dates of Christmas",
@@ -605,7 +632,7 @@
       "description": "When a hospice nurse finds herself trapped with a dementia patient, she begins to suspect something else is wrong with the woman, something otherworldly, and must fight to survive the night.",
       "background": "https://images.metahub.space/background/medium/tt29719182/img",
       "logo": "https://images.metahub.space/logo/medium/tt29719182/img",
-      "imdbRating": "4.1",
+      "imdbRating": "5.8",
       "runtime": "84 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt29719182.jpg?fallback=true",
       "posterShape": "poster"
@@ -1589,39 +1616,6 @@
       "imdbRating": "7.6",
       "runtime": "100 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43338428.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39150093",
-      "type": "movie",
-      "name": "Give Me the Ball!",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "World champion tennis trailblazer Billie Jean King has had a game-changing impact on culture and sports. Rare archive and candid interviews with Billie Jean and those closest to her reveal how one woman put changing the world ahead of saving herself.",
-      "background": "https://live.metahub.space/background/medium/tt39150093/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39150093/img",
-      "imdbRating": "7.8",
-      "runtime": "101 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150093.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt14413964",
-      "type": "movie",
-      "name": "Steps",
-      "releaseInfo": "2026",
-      "genres": [
-        "Animation",
-        "Adventure",
-        "Comedy"
-      ],
-      "description": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too.",
-      "background": "https://images.metahub.space/background/medium/tt14413964/img",
-      "logo": "https://images.metahub.space/logo/medium/tt14413964/img",
-      "runtime": "107 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14413964.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
