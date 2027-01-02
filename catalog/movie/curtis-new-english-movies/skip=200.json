@@ -1,6 +1,73 @@
 {
   "metas": [
     {
+      "id": "tt36413910",
+      "type": "movie",
+      "name": "The Mosquito Bowl",
+      "releaseInfo": "2026",
+      "genres": [
+        "Drama",
+        "History",
+        "War"
+      ],
+      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
+      "background": "https://images.metahub.space/background/medium/tt36413910/img",
+      "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
+      "runtime": "129 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36413910.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt13611778",
+      "type": "movie",
+      "name": "The Mongoose",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Thriller"
+      ],
+      "description": "A highly decorated combat vet, Ryan ''Fang'' Flanagan, is fleeing a murder scene at 130 miles an hour in a Mustang Shelby Super Snake GT350",
+      "background": "https://images.metahub.space/background/medium/tt13611778/img",
+      "logo": "https://images.metahub.space/logo/medium/tt13611778/img",
+      "runtime": "99 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13611778.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt42588704",
+      "type": "movie",
+      "name": "Christmas at the Kringles",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Comedy",
+        "Horror"
+      ],
+      "description": "The Severson family move to a suburban neighborhood where their neighbors, the Kringles, celebrate Christmas year-round and harbor sinister intentions to hypnotize and indoctrinate them.",
+      "background": "https://images.metahub.space/background/medium/tt42588704/img",
+      "logo": "https://images.metahub.space/logo/medium/tt42588704/img",
+      "runtime": "100 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42588704.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt38534775",
+      "type": "movie",
+      "name": "I've Been Having Dreams",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Thriller",
+        "Family"
+      ],
+      "description": "A psychological thriller, about the unexpected death of a young girl, Max, haunting her older brother Liam through guilt-induced nightmares.",
+      "background": "https://live.metahub.space/background/medium/tt38534775/img",
+      "logo": "https://live.metahub.space/logo/medium/tt38534775/img",
+      "runtime": "79 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38534775.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt37815334",
       "type": "movie",
       "name": "The Eyes of Ghana",
@@ -182,6 +249,24 @@
       "imdbRating": "6.0",
       "runtime": "80 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37018920.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt32261859",
+      "type": "movie",
+      "name": "The Dark Domain: Mickey-vs-Winnie",
+      "releaseInfo": "2026",
+      "genres": [
+        "Horror",
+        "Fantasy",
+        "Thriller"
+      ],
+      "description": "A century after two convicts are swallowed by a cursed forest, a group of ex-reform school survivalists reunite at their decaying Hell camp. Their trip spirals into terror as the convicts rise as mutated twisted childhood icons.",
+      "background": "https://live.metahub.space/background/medium/tt32261859/img",
+      "logo": "https://live.metahub.space/logo/medium/tt32261859/img",
+      "imdbRating": "5.6",
+      "runtime": "114 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32261859.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1009,7 +1094,7 @@
       "description": "It presents a new anthology in which music and sound become a source of terror.",
       "background": "https://images.metahub.space/background/medium/tt43739386/img",
       "logo": "https://images.metahub.space/logo/medium/tt43739386/img",
-      "imdbRating": "4.2",
+      "imdbRating": "6.7",
       "runtime": "98 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43739386.jpg?fallback=true",
       "posterShape": "poster"
@@ -1578,86 +1663,6 @@
       "imdbRating": "6.4",
       "runtime": "90 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46084377.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt44536647",
-      "type": "movie",
-      "name": "A Knight to Remember",
-      "releaseInfo": "2026",
-      "genres": [
-        "Romance",
-        "TV Movie",
-        "Fantasy"
-      ],
-      "description": "A statue of an English knight arrives in Chicago for an art exhibit. While cleaning the statue, museum conservator Emily impulsively kisses the statue, bringing him to life.",
-      "background": "https://live.metahub.space/background/medium/tt44536647/img",
-      "logo": "https://live.metahub.space/logo/medium/tt44536647/img",
-      "imdbRating": "6.6",
-      "runtime": "85 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44536647.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt39119317",
-      "type": "movie",
-      "name": "Safe and Sound",
-      "releaseInfo": "2026",
-      "genres": [
-        "Thriller"
-      ],
-      "description": "A glamorous pop star is abducted by an obsessed fan, who is convinced he can force the terrified singer to fall in love with him. Trapped in a remote house, she must fight to survive her murderous stalker's delusions and escape.",
-      "background": "https://live.metahub.space/background/medium/tt39119317/img",
-      "logo": "https://live.metahub.space/logo/medium/tt39119317/img",
-      "imdbRating": "8.0",
-      "runtime": "104 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39119317.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt46662749",
-      "type": "movie",
-      "name": "Vincent Price: What Keeps Us Alive",
-      "releaseInfo": "2026",
-      "genres": [
-        "Documentary"
-      ],
-      "description": "The fully authorized Vincent Price documentary reveals far more than the man behind Hollywood\u2019s master of the macabre. It traces a life of elegant contradictions: a classically trained actor who redefined screen villainy with charm and intelligence, an erudite art lover and seasoned gourmand who found equal joy in low-budget horror and high culture, and\u2014ironically, in his later years\u2014a warm, avuncular patriarch to generations who grew up on his films, television appearances, and iconic voice. Through rare archives and deeply personal interviews, the film explores how Price embraced this unexpected cultural role, transforming from a suave antagonist into a beloved mentor figure whose presence felt both timeless and reassuring.",
-      "background": "https://live.metahub.space/background/medium/tt46662749/img",
-      "logo": "https://live.metahub.space/logo/medium/tt46662749/img",
-      "imdbRating": "8.1",
-      "runtime": "91 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt46662749.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt33038782",
-      "type": "movie",
-      "name": "Stranglehold",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Crime"
-      ],
-      "description": "Fed up with their lives, barely eking by in small-town Arkansas, a stripper with dreams and her Army vet husband decide to rob the strip club that employs her.",
-      "background": "https://images.metahub.space/background/medium/tt33038782/img",
-      "logo": "https://images.metahub.space/logo/medium/tt33038782/img",
-      "runtime": "105 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt33038782.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt45083950",
-      "type": "movie",
-      "name": "ROH: Michael Bennett's Bachelor Party",
-      "releaseInfo": "2014",
-      "description": "ROH Michael Bennett's Bachelor Party Hosted By Adam Cole was an professional wrestling event produced by Ring of Honor (ROH). It took take place on October 9, 2014 at the 115 Bourbon Street in Chicago, Illinois.",
-      "background": "https://live.metahub.space/background/medium/tt45083950/img",
-      "logo": "https://live.metahub.space/logo/medium/tt45083950/img",
-      "imdbRating": "5.6",
-      "runtime": "180 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt45083950.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
