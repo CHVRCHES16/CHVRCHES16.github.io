@@ -31,22 +31,6 @@
       "posterShape": "poster"
     },
     {
-      "id": "tt37196475",
-      "type": "series",
-      "name": "Frisco King",
-      "releaseInfo": "2027\u2013",
-      "genres": [
-        "Crime",
-        "Drama"
-      ],
-      "description": "Ex-con Russell Lee Washington Jr. befriends Dwight in prison. Sent by the mob to kill him in Tulsa, he's instead inspired to build his own criminal empire in Frisco, Texas.",
-      "background": "https://images.metahub.space/background/medium/tt37196475/img",
-      "logo": "https://images.metahub.space/logo/medium/tt37196475/img",
-      "runtime": "41 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt37196475.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
       "id": "tt36881756",
       "type": "series",
       "name": "Ted: The Animated Series",
@@ -689,7 +673,7 @@
       "description": "Jack Dee, Daisy May Cooper, Phil Wang, Lou Sanders, Reece Shearsmith, Harriet Dyer and Tom Allen face off in a tense mind game, aiming to crack rivals without losing composure. Jimmy Carr returns as host, with Roisin Conaty back a...",
       "background": "https://images.metahub.space/background/medium/tt44385073/img",
       "logo": "https://images.metahub.space/logo/medium/tt44385073/img",
-      "imdbRating": "7.2",
+      "imdbRating": "7.7",
       "runtime": "32 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44385073.jpg?fallback=true",
       "posterShape": "poster"
@@ -1583,6 +1567,21 @@
       "logo": "https://live.metahub.space/logo/medium/tt44842745/img",
       "imdbRating": "7.0",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt44842745.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt43723095",
+      "type": "series",
+      "name": "Meet the Owens",
+      "releaseInfo": "2026\u2013",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "Forget everything you think you know about Michael Owen. This is an action-packed and unexpectedly hilarious year in the life of the footballer-turned-Horse-Racing-Stable-owner & his famous family. Michael juggles a business on the edge with a chaotic home life, while daughter Gemma swaps social media for the saddle to become a jockey. Funny, warm\u2026 and far from boring.",
+      "background": "https://live.metahub.space/background/medium/tt43723095/img",
+      "logo": "https://live.metahub.space/logo/medium/tt43723095/img",
+      "imdbRating": "7.2",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt43723095.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
