@@ -67,7 +67,7 @@
     {
       "type": "movie",
       "id": "curtis-romantic-comedies-to-fall-in-love-with",
-      "name": "Demonic Possession",
+      "name": "Haunted Houses",
       "extra": [
         {
           "name": "skip"
@@ -77,7 +77,7 @@
     {
       "type": "movie",
       "id": "curtis-supernatural-horror",
-      "name": "Galactic Adventures",
+      "name": "Animated Adventures",
       "extra": [
         {
           "name": "skip"
@@ -87,7 +87,7 @@
     {
       "type": "movie",
       "id": "curtis-nightmares-await",
-      "name": "Romantic Fantasy",
+      "name": "Revenge & Stalkers",
       "extra": [
         {
           "name": "skip"
