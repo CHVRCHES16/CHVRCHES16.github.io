@@ -1,6 +1,39 @@
 {
   "metas": [
     {
+      "id": "tt39150093",
+      "type": "movie",
+      "name": "Give Me the Ball!",
+      "releaseInfo": "2026",
+      "genres": [
+        "Documentary"
+      ],
+      "description": "World champion tennis trailblazer Billie Jean King has had a game-changing impact on culture and sports. Rare archive and candid interviews with Billie Jean and those closest to her reveal how one woman put changing the world ahead of saving herself.",
+      "background": "https://live.metahub.space/background/medium/tt39150093/img",
+      "logo": "https://live.metahub.space/logo/medium/tt39150093/img",
+      "imdbRating": "7.8",
+      "runtime": "101 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt39150093.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt14413964",
+      "type": "movie",
+      "name": "Steps",
+      "releaseInfo": "2026",
+      "genres": [
+        "Animation",
+        "Adventure",
+        "Comedy"
+      ],
+      "description": "Blamed for magical mischief at the Royal Ball, stepsister Lilith turns her sister into a frog. She must work with Cinderella and a troll to save the kingdom and prove villains deserve happy endings too.",
+      "background": "https://images.metahub.space/background/medium/tt14413964/img",
+      "logo": "https://images.metahub.space/logo/medium/tt14413964/img",
+      "runtime": "107 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt14413964.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt32400294",
       "type": "movie",
       "name": "Trash's Revenge",
@@ -417,6 +450,21 @@
       "imdbRating": "6.7",
       "runtime": "115 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt34385689.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
+      "id": "tt41634269",
+      "type": "movie",
+      "name": "A Royal Stables Christmas",
+      "releaseInfo": "2026",
+      "genres": [
+        "Romance"
+      ],
+      "description": "At a prestigious equestrian training center, Ella forms a connection with a charming horseman who understands her desire to escape family expectations and forge her own path. But when his surprising royal secret is revealed, Ella must decide whether their Christmas romance can overcome the obstacles standing between them.",
+      "background": "https://live.metahub.space/background/medium/tt41634269/img",
+      "logo": "https://live.metahub.space/logo/medium/tt41634269/img",
+      "imdbRating": "6.0",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt41634269.jpg?fallback=true",
       "posterShape": "poster"
     },
     {
@@ -1072,6 +1120,22 @@
       "posterShape": "poster"
     },
     {
+      "id": "tt38686316",
+      "type": "movie",
+      "name": "Archangel",
+      "releaseInfo": "2026",
+      "genres": [
+        "Action",
+        "Drama"
+      ],
+      "description": "A weapon systems engineer and former Green Beret protects his Wyoming neighbors against a ruthless corporation threatening their rural community.",
+      "background": "https://images.metahub.space/background/medium/tt38686316/img",
+      "logo": "https://images.metahub.space/logo/medium/tt38686316/img",
+      "runtime": "90 min",
+      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38686316.jpg?fallback=true",
+      "posterShape": "poster"
+    },
+    {
       "id": "tt37808582",
       "type": "movie",
       "name": "Trauma or, Monsters All",
@@ -1601,73 +1665,6 @@
       "imdbRating": "5.3",
       "runtime": "96 min",
       "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt32767134.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt36413910",
-      "type": "movie",
-      "name": "The Mosquito Bowl",
-      "releaseInfo": "2026",
-      "genres": [
-        "Drama",
-        "History",
-        "War"
-      ],
-      "description": "After Pearl Harbor, four star college footballers join the Marines. Before facing Okinawa's invasion, they participate in a historic game with legendary players - for many, their final match.",
-      "background": "https://images.metahub.space/background/medium/tt36413910/img",
-      "logo": "https://images.metahub.space/logo/medium/tt36413910/img",
-      "runtime": "129 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt36413910.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt13611778",
-      "type": "movie",
-      "name": "The Mongoose",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Thriller"
-      ],
-      "description": "A highly decorated combat vet, Ryan ''Fang'' Flanagan, is fleeing a murder scene at 130 miles an hour in a Mustang Shelby Super Snake GT350",
-      "background": "https://images.metahub.space/background/medium/tt13611778/img",
-      "logo": "https://images.metahub.space/logo/medium/tt13611778/img",
-      "runtime": "99 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt13611778.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt42588704",
-      "type": "movie",
-      "name": "Christmas at the Kringles",
-      "releaseInfo": "2026",
-      "genres": [
-        "Action",
-        "Comedy",
-        "Horror"
-      ],
-      "description": "The Severson family move to a suburban neighborhood where their neighbors, the Kringles, celebrate Christmas year-round and harbor sinister intentions to hypnotize and indoctrinate them.",
-      "background": "https://images.metahub.space/background/medium/tt42588704/img",
-      "logo": "https://images.metahub.space/logo/medium/tt42588704/img",
-      "runtime": "100 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt42588704.jpg?fallback=true",
-      "posterShape": "poster"
-    },
-    {
-      "id": "tt38534775",
-      "type": "movie",
-      "name": "I've Been Having Dreams",
-      "releaseInfo": "2026",
-      "genres": [
-        "Horror",
-        "Thriller",
-        "Family"
-      ],
-      "description": "A psychological thriller, about the unexpected death of a young girl, Max, haunting her older brother Liam through guilt-induced nightmares.",
-      "background": "https://live.metahub.space/background/medium/tt38534775/img",
-      "logo": "https://live.metahub.space/logo/medium/tt38534775/img",
-      "runtime": "79 min",
-      "poster": "https://api.ratingposterdb.com/t0-free-rpdb-rounded-blocks/imdb/poster-default/tt38534775.jpg?fallback=true",
       "posterShape": "poster"
     }
   ]
